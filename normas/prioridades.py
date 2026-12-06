@@ -34,11 +34,12 @@ def _coincide_patron(texto: str, patrones: list[str]) -> bool:
 
 
 def es_prioritaria(norma: Norma, reglas: dict) -> bool:
-    """True si va en la primera sección: entidad prioritaria (PCM, MEF) o tipo prioritario
+    """True si va en la primera sección: entidad prioritaria (PCM, MEF), organismo regulador o tipo prioritario
     (decreto legislativo), según config/reglas.yml."""
     entidad = normalizar(norma.entidad)
-    if entidad in {normalizar(e) for e in reglas.get("entidades_prioritarias") or []}:
-        return True
+    for lista in ("entidades_prioritarias", "entidades_reguladoras"):
+        if entidad in {normalizar(e) for e in reglas.get(lista) or []}:
+            return True
     return _coincide_tipo(norma.tipo, reglas.get("tipos_prioritarios"))
 
 

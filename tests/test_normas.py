@@ -198,7 +198,8 @@ def test_diseno_no_se_confunde_con_designacion(reglas):
 def test_entidades_prioritarias(dia, reglas):
     prioritarias = [n for n in dia if es_prioritaria(n, reglas)]
     assert sorted(n.entidad for n in prioritarias) == [
-        "ECONOMÍA Y FINANZAS"] * 3 + ["PRESIDENCIA DEL CONSEJO DE MINISTROS"]
+        "ECONOMÍA Y FINANZAS"] * 3 + ["PRESIDENCIA DEL CONSEJO DE MINISTROS"] + [
+        "SUPERINTENDENCIA DE BANCA, SEGUROS Y ADMINISTRADORAS PRIVADAS DE FONDOS DE PENSIONES"]
 
 
 # --- Informe: 8:30 (completo) frente a 12:00 y 15:30 (novedades) ---------------
@@ -213,8 +214,10 @@ def test_completo_secciones_del_dia_real(dia, reglas):
     informe = armar_informe("completo", dia, [], set(), reglas)
     assert informe.revisadas == 45
     assert informe.municipales_omitidas == 3
-    # 1) PCM y MEF siempre en la primera sección, sea cual sea el tipo.
-    assert len(informe.institucional) == 4
+    # 1) PCM, MEF y organismos reguladores (aquí la SBS) siempre en la primera sección.
+    assert len(informe.institucional) == 5
+    sbs = next(i for i in informe.institucional if i.norma.titulo == "RESOLUCIÓN SBS N° 02628-2026")
+    assert sbs.detalle
     viaje_mef = next(i for i in informe.institucional if "510-2026-EF" in i.norma.titulo)
     assert viaje_mef.detalle and viaje_mef.prioridad == BAJA
     ds_mef = next(i for i in informe.institucional if "248-2026-EF" in i.norma.titulo)
@@ -239,7 +242,6 @@ def test_completo_secciones_del_dia_real(dia, reglas):
         "RESOLUCIÓN MINISTERIAL N° 643-2026-MTC/01.02",
         "RESOLUCIÓN N° 000204-2026-P/JNE",                      # autónomos
         "RESOLUCIÓN JEFATURAL N° 000160-2026-JN/ONPE",
-        "RESOLUCIÓN SBS N° 02628-2026",
     }
     sin_detalle = {i.norma.titulo for i in informe.baja if not i.detalle}
     assert "RESOLUCIÓN JEFATURAL N° 00105-2026-CENEPRED/J" in sin_detalle   # adscrito a DEFENSA
@@ -496,7 +498,7 @@ def test_correo_asunto_y_orden_de_secciones(dia, extra, reglas):
     ctx = _ctx(["error de ejemplo"])
     assert correo.asunto(ctx) == "Normas El Peruano — 10/11/2026, 08:52"
     texto, pagina = correo.texto_plano(informe, ctx), correo.html(informe, ctx)
-    orden = ["1. PCM, MEF Y DECRETOS LEGISLATIVOS", "2. EDICIÓN EXTRAORDINARIA DE AYER", "3. PRIORIDAD ALTA",
+    orden = ["1. PCM, MEF, DECRETOS LEGISLATIVOS Y REGULADORES", "2. EDICIÓN EXTRAORDINARIA DE AYER", "3. PRIORIDAD ALTA",
              "4. PRIORIDAD MEDIA", "5. INSTITUCIONES CON MUCHAS NORMAS", "6. PRIORIDAD BAJA"]
     posiciones = [texto.index(t) for t in orden]
     assert posiciones == sorted(posiciones)
@@ -613,7 +615,7 @@ def test_decreto_legislativo_va_a_la_primera_seccion_con_detalle(reglas):
     assert [i.norma.clave for i in informe.institucional] == ["dl1", "dl2"]
     assert all(i.detalle for i in informe.institucional)
     assert [i.norma.clave for i in informe.alta] == ["ley1"]
-    assert "1. PCM, MEF Y DECRETOS LEGISLATIVOS" in correo.texto_plano(informe, _ctx())
+    assert "1. PCM, MEF, DECRETOS LEGISLATIVOS Y REGULADORES" in correo.texto_plano(informe, _ctx())
 
 
 # --- Franjas horarias y respaldos -------------------------------------------------
@@ -639,3 +641,25 @@ def test_franjas_se_reinician_cada_dia(tmp_path):
     assert estado.cargar_franjas_hechas(date(2026, 11, 11), ruta) == ["08:37", "12:09"]
     assert estado.cargar_franjas_hechas(date(2026, 11, 12), ruta) == []
     assert estado.cargar_franjas_hechas(date(2026, 11, 11), tmp_path / "no-existe.json") == []
+
+
+def test_toda_norma_de_un_regulador_va_a_la_primera_seccion_con_detalle(reglas):
+    nombres = {
+        "SUCAMEC": "SUPERINTENDENCIA NACIONAL DE CONTROL DE SERVICIOS DE SEGURIDAD, ARMAS, MUNICIONES Y EXPLOSIVOS DE USO CIVIL",
+        "INDECOPI": "INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL",
+        "OSINERGMIN": "ORGANISMO SUPERVISOR DE LA INVERSIÓN EN ENERGÍA Y MINERÍA",
+        "OSIPTEL": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
+        "OSITRAN": "ORGANISMO SUPERVISOR DE LA INVERSIÓN EN INFRAESTRUCTURA DE TRANSPORTE DE USO PÚBLICO",
+        "SUNASS": "SUPERINTENDENCIA NACIONAL DE SERVICIOS DE SANEAMIENTO",
+        "SMV": "SUPERINTENDENCIA DEL MERCADO DE VALORES",
+    }
+    normas = [norma(entidad=e, titulo=f"RESOLUCIÓN N° {i}-2026-{sigla}", clave=f"reg{i}",
+                    sumilla="Aprueban tarifas y reglamento") for i, (sigla, e) in enumerate(nombres.items())]
+    informe = armar_informe("completo", normas, [], set(), reglas)
+    assert len(informe.institucional) == len(nombres)
+    assert informe.media == informe.alta == informe.baja == []
+    assert all(i.detalle for i in informe.institucional)
+    # Una entidad parecida que no está en la lista (SUTRAN) no entra.
+    otra = norma(entidad="SUPERINTENDENCIA DE TRANSPORTE TERRESTRE DE PERSONAS, CARGA Y MERCANCIAS",
+                 clave="sutran", sumilla="Aprueban directiva")
+    assert armar_informe("completo", [otra], [], set(), reglas).institucional == []

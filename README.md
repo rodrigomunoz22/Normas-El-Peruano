@@ -21,7 +21,7 @@ día ya se atendieron: un respaldo solo actúa si la franja quedó pendiente, y 
 consultar el sitio ni enviar nada. Siguen siendo como máximo tres correos al día. El correo
 muestra la hora real de ejecución y avisa en el pie cuando cubre una franja atrasada.
 
-Orden del correo: 1) PCM, MEF y decretos legislativos, 2) edición extraordinaria de ayer (solo 8:37), 3) prioridad
+Orden del correo: 1) PCM, MEF, decretos legislativos y organismos reguladores, 2) edición extraordinaria de ayer (solo 8:37), 3) prioridad
 alta, 4) prioridad media (incluye gobiernos regionales), 5) instituciones con más de 5 normas en
 un día, 6) prioridad baja agrupada. El pie indica cuántas normas municipales se omitieron,
 cuántas normas se revisaron, la hora real (Lima y UTC) y los errores no fatales.
@@ -81,6 +81,10 @@ muestra la sumilla del listado en lugar del resumen de Claude y lo indica.
 Todo está en [`config/reglas.yml`](config/reglas.yml); no hace falta tocar código:
 
 - `entidades_prioritarias`: entidades de la primera sección (PCM y MEF).
+- `entidades_reguladoras`: organismos reguladores y de supervisión cuyas normas, de cualquier tipo,
+  van en la primera sección y se leen completas (valor inicial: SBS, SUCAMEC, INDECOPI,
+  OSINERGMIN, OSIPTEL, OSITRAN, SUNASS y SMV). Los nombres deben ser los del encabezado de
+  El Peruano.
 - `tipos_prioritarios`: tipos de norma que también van en la primera sección y se leen
   completos, emita quien los emita (valor inicial: Decreto Legislativo).
 - `municipalidades.excepciones`: municipalidades que **no** se excluyen. Valor inicial:

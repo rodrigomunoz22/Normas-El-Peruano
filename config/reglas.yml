@@ -13,6 +13,19 @@ entidades_prioritarias:
 tipos_prioritarios:
   - DECRETO LEGISLATIVO
 
+# Organismos reguladores y de supervisión: TODAS sus normas van en la primera
+# sección y se leen completas, sea cual sea su tipo. Los nombres deben ser los
+# que usa El Peruano como encabezado (verificados en el listado de nov. 2026).
+entidades_reguladoras:
+  - SUPERINTENDENCIA DE BANCA, SEGUROS Y ADMINISTRADORAS PRIVADAS DE FONDOS DE PENSIONES   # SBS
+  - SUPERINTENDENCIA NACIONAL DE CONTROL DE SERVICIOS DE SEGURIDAD, ARMAS, MUNICIONES Y EXPLOSIVOS DE USO CIVIL   # SUCAMEC
+  - INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL   # INDECOPI
+  - ORGANISMO SUPERVISOR DE LA INVERSIÓN EN ENERGÍA Y MINERÍA                        # OSINERGMIN
+  - ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES                 # OSIPTEL
+  - ORGANISMO SUPERVISOR DE LA INVERSIÓN EN INFRAESTRUCTURA DE TRANSPORTE DE USO PÚBLICO   # OSITRAN
+  - SUPERINTENDENCIA NACIONAL DE SERVICIOS DE SANEAMIENTO                            # SUNASS
+  - SUPERINTENDENCIA DEL MERCADO DE VALORES                                          # SMV
+
 # --- Filtro de municipalidades --------------------------------------------
 municipalidades:
   prefijo: MUNICIPALIDAD          # se excluye toda entidad que empiece así
@@ -70,7 +83,8 @@ novedades:
 # --- Revisión detallada ---------------------------------------------------
 # Por defecto el correo muestra solo el título y la sumilla del listado, sin
 # abrir la página de cada norma. Solo en estos casos se abre la página, se lee
-# el texto completo y Claude lo resume: (a) todas las normas de PCM y MEF, y
+# el texto completo y Claude lo resume: (a) todas las normas de PCM, MEF, decretos
+# legislativos y organismos reguladores, y
 # (b) las designaciones, renuncias, encargos y viajes de ministerios, organismos
 # constitucionalmente autónomos y organismos reguladores.
 revision_detallada:
