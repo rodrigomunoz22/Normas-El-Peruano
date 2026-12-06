@@ -1,136 +1,16 @@
 {
  "resumenes": {
-  "2577672-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Resolución Ministerial N° 01595-2026-DE autoriza el viaje a Washington D. C., Estados Unidos de América, en comisión de servicios, de personal del Ministerio de Defensa, con salida el 3 de diciembre y retorno el 5 de diciembre de 2026, para reuniones del 3 y 4 de diciembre vinculadas a la XVII CMDA y a la Junta Interamericana de Defensa. Los gastos de pasajes clase económica (US$ 2,044.45 x 4 personas, total US$ 8,177.80) y viáticos (US$ 440.00 x 4 personas x 2 días, total US$ 3,520.00) se pagan con el presupuesto del Ministerio de Defensa, por un total de US$ 11,697.80. Los nombres de los comisionados figuran en un Anexo que no está incluido en el texto."
-  },
-  "2577689-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Resolución Ministerial N° 430-2026-MINCETUR autoriza el viaje de la señora Cynthia Katherine Melgarejo Yactayo, profesional de PROMPERÚ, a Pekín y Shanghái, República Popular China, del 27 de noviembre al 5 de diciembre de 2026, para participar en el evento Door to Door China 2026. Los gastos se cargan al Pliego 008 de PROMPERÚ: pasaje aéreo clase económica US$ 3 988,04 y viáticos de US$ 500,00 por 5 días, totalizando US$ 2 500,00."
-  },
   "2577713-1": {
    "fecha": "2026-11-26",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "La Resolución Ministerial N° 431-2026-MINCETUR autoriza el viaje de la señora Cecilia Milagros Berrocal Pérez Albela, profesional de PROMPERÚ, a San Francisco, California (EE.UU.), del 30 de noviembre al 5 de diciembre de 2026, para participar en el evento USTOA Annual Conference & Marketplace 2026. Pasaje aéreo clase económica US$ 2 866,13; viáticos US$ 440,00 x 4 días, total US$ 1 760,00, con cargo al Pliego 008 de PROMPERÚ."
   },
-  "2577740-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Resolución Ministerial N° 429-2026-MINCETUR designa a Nancy Karen Guillen Rojas como representante titular y a Andrea Soledad Dávila Salcedo como representante alterna de la sociedad civil ante la Comisión Multisectorial Permanente del PENTUR. Asimismo, actualiza la acreditación de los integrantes de la Comisión y deroga las Resoluciones Ministeriales N° 237-2019-MINCETUR y N° 077-2021-MINCETUR."
-  },
-  "2577755-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Resolución Ministerial N° 1039-2026/MINSA autoriza el viaje a la República de la India, en comisión de servicios, de las químico farmacéuticas Jessica Gricelda Zaravia García y el químico farmacéutico Miguel Angel Sare Cruz, de la DIGEMID, del 23 de noviembre al 20 de diciembre de 2026, para inspeccionar laboratorios en Chennai, Jabalpur y Nagpur. Los gastos se cubren con el presupuesto del Ministerio de Salud: pasajes US$ 16,608.00 (US$ 8,304.00 c/persona, incluido TUUA), viáticos US$ 25,000.00 (US$ 12,500.00 c/persona, incluidos gastos de instalación) y total US$ 41,608.00."
-  },
-  "2577806-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resolución Ministerial N° 734-2026-RE autoriza el viaje en comisión de servicios del Viceministro de Relaciones Exteriores, Embajador Eric Edgardo Guillermo Anderson Machado, a la Ciudad de México, Estados Unidos Mexicanos, del 2 al 4 de diciembre de 2026, para la Reunión del Grupo de Alto Nivel de la Alianza del Pacífico y reuniones previas. Pasaje aéreo económico USD 892.28; viáticos USD 440.00 diarios, 2 + 1 días, total viáticos USD 1 320.00, cubiertos por el pliego del Ministerio de Relaciones Exteriores. Encarga sus funciones al Secretario General Jorge Alejandro Raffo Carbajal."
-  },
-  "2577850-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza el viaje en comisión de servicios del magistrado Rubén Jaime Torres Cortez, miembro titular del Pleno del JNE, a la República del Ecuador, del 26 al 30 de noviembre de 2026, para integrar la Misión de Observación Electoral de UNIORE por las Elecciones Seccionales del 29 de noviembre de 2026. Se le otorga permiso con goce de haber. El JNE cubre un seguro de viaje internacional de S/. 223.20; el texto indica que el boleto aéreo, hospedaje, alimentación y transporte interno los cubre el Consejo Nacional Electoral de Ecuador. No se indican montos de pasajes ni viáticos."
-  },
-  "2577857-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resolución Ministerial N° 1045-2026/MINSA autoriza el viaje en comisión de servicios de las químico farmacéuticos CARMEN ROSA QUINTE ROJAS y BETTY DANY LLANA GAGLIUFFI, de DIGEMID, a Bangalore y Kancheepuram, India, del 27 de noviembre al 13 de diciembre de 2026, para inspeccionar laboratorios solicitados por BONAPHARM S.A.C. para certificación BPM. Pasajes US$ 13,774.60 (US$ 6,887.30 c/persona); viáticos US$ 14,000.00 por 14 días para 2 personas (US$ 7,000.00 c/persona); total US$ 27,774.60."
-  },
-  "2577859-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resolución Ministerial N° 1046-2026/MINSA autoriza el viaje en comisión de servicios de TANIA ZENAIDA OVIEDO LATORRE, SANDY YANNINA TORRES ALVAREZ y LUIS YOHEL PEREZ ESCOBEDO, de DIGEMID, a Navi Mumbai, India, del 27 de noviembre al 20 de diciembre de 2026, para inspeccionar el laboratorio RELIANCE LIFE SCIENCES PVT. LTD., solicitado por DROGUERIA MK LAB S.A.C. Pasajes US$ 22,629.39 (US$ 7,543.13 c/persona); viáticos US$ 31,500.00 por 21 días para 3 personas; total US$ 54,129.39."
-  },
-  "2578002-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza el viaje en comisión de servicios del inspector de la DGAC del MTC, Heverth Enrique Orihuela Yip, a Santiago, República de Chile, el 26 de noviembre de 2026 (ida y retorno), para el chequeo en vuelo bianual de instructor de vuelo en el equipo B-787 a personal aeronáutico de LATAM Airlines Perú S.A. Viáticos: US$ 370.00. El texto no indica monto de pasajes. Los gastos los cubre LATAM Airlines Perú S.A. mediante los recibos de acotación 0014672 y 0014673."
-  },
-  "2578007-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resolución Ministerial N° 000567-2026-MIMP designa a la señora GINA ROXANA SANCHEZ PIMENTEL en el cargo de confianza de Directora de Unidad Funcional de la Unidad de Servicios de Cuidado del Programa Nacional de Servicios Especializados para Personas Adultas Mayores - Gratitud del Ministerio de la Mujer y Poblaciones Vulnerables. El texto no indica una fecha de inicio distinta a la de la resolución (22 de noviembre del 2026)."
-  },
-  "2578022-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resolución Ministerial N° 000568-2026-MIMP designa al señor CESAR AUGUSTO VIGIL VALDIVIA en el cargo de confianza de Jefe de Subunidad de Apoyo de la Subunidad de Infraestructura de la Unidad de Administración del Programa Integral Nacional para el Bienestar Familiar - INABIF del Ministerio de la Mujer y Poblaciones Vulnerables. El texto no indica una fecha de inicio distinta a la de la resolución (22 de noviembre del 2026)."
-  },
-  "2578027-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Da por concluida la designación de ALBINO CESAR NIETO SERPA como representante del Ministerio del Interior ante el Consejo Directivo del Instituto Peruano del Deporte (IPD), dispuesta por la Resolución Ministerial N° 2404-2025-IN. Designa en su reemplazo a VÍCTOR TEÓFILO CAMARENA VALENZUELA como representante del Ministerio del Interior ante dicho Consejo Directivo. El texto no indica una fecha específica de vigencia."
-  },
-  "2578094-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Acepta la renuncia de WILLIAM ELMER ZELADA ESTRAVER al cargo de Presidente de la Comisión Organizadora de la Universidad Nacional del VRAEM, con último día de labores el 29 de octubre de 2026. Encarga el cargo de Presidente a HAIBER POLICARPO ECHEVARRIA RODRIGUEZ, Vicepresidente Académico de la misma comisión, en adición a sus funciones y hasta que se designe al titular. Dispone que la Comisión remita al Ministerio de Educación copia del Informe de Transferencia de Gestión en un plazo de treinta días calendario."
-  },
-  "2578099-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza el viaje al exterior, en comisión de servicio, del Teniente Coronel EP JORGE VALENTIN VASQUEZ ANAYA a Ginebra, Confederación Suiza, para participar en la 23° Reunión de los Estados Partes de la Convención sobre la Prohibición de Minas Antipersonal (23MSP), del 30 de noviembre al 4 de diciembre de 2026, con salida el 28 de noviembre y retorno el 6 de diciembre de 2026. El Ejército del Perú cubre con su Presupuesto Institucional 2026: pasajes aéreos US$ 1,863.80 (1 persona) y viáticos US$ 540.00 x 5 días x 1 persona = US$ 2,700.00, total US$ 4,563.80. El texto indica que los días adicionales no generan gasto al Tesoro Público."
-  },
-  "2578164-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa a la señora KATIA NATALI NOVOA SANCHEZ en el cargo de confianza de Jefa de Unidad de Línea de la Unidad de Asistencia Económica y Acompañamiento del Programa Integral Nacional para el Bienestar Familiar - INABIF del Ministerio de la Mujer y Poblaciones Vulnerables, cargo que se encontraba vacante. El texto no indica una fecha específica de vigencia."
-  },
   "2578176-1": {
    "fecha": "2026-11-26",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Encarga al Vicecontralor de Control Gubernamental las funciones del cargo de Contralor General de la República del 29 al 30 de noviembre de 2026, para atender la participación de César Enrique Aguilar Surichaqui en el Acto de Conmemoración del Día Internacional de la Lucha contra la Corrupción en Bogotá, Colombia, el 30 de noviembre de 2026. Los gastos son financiados con recursos del Pliego 019: viáticos de US$ 370.00 [1 día], gastos de instalación de US$ 370.00 [1 día] y pasajes aéreos de S/ 4,428.02, y la resolución no otorga exoneración de impuestos."
-  },
-  "2578184-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa al señor VLADIMIR IVAN SANCHEZ SAAVEDRA en el cargo de confianza de Asesor I de la Unidad de Administración del Programa Integral Nacional para el Bienestar Familiar - INABIF del Ministerio de la Mujer y Poblaciones Vulnerables, cargo que se encontraba vacante. El texto no indica una fecha específica de vigencia."
-  },
-  "2578185-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa al señor FREDI DANIEL JORGE SALAS en el cargo de confianza de Jefe de Subunidad de Apoyo de la Subunidad de Desarrollo del Talento Humano de la Unidad de Recursos Humanos del Programa Integral Nacional para el Bienestar Familiar - INABIF del Ministerio de la Mujer y Poblaciones Vulnerables, cargo que se encontraba vacante. El texto no indica una fecha específica de vigencia."
-  },
-  "2578187-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resolución Ministerial N° 00411-2026-PRODUCE da por concluidas las designaciones de VANESSA SANCHEZ SANCHEZ (ZED Paita) y MARYBEL VIDAL MATOS (ZED Ilo), agradeciéndoles los servicios prestados. Designa a JUAN CARLOS FAHSBENDER CESPEDES como representante del Ministerio de la Producción ante la Junta de Administración de la ZED Paita y a ANGEL DANIEL CASELLA D'ALASCIO ante la Junta de la ZED Ilo."
-  },
-  "2578189-5": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Resolución Suprema N° 317-2026-PCM designa a la señora Milagros Doris Maravi Sumar como miembro del Consejo Directivo del INDECOPI, en representación de la Presidencia del Consejo de Ministros, quien a su vez presidirá dicho Consejo. La designación es por un periodo adicional de cinco años, a partir del 12 de diciembre de 2026."
-  },
-  "2578190-1": {
-   "fecha": "2026-11-25",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "El Decreto Legislativo N° 1748 reforma el Sistema Penitenciario Nacional para fortalecer la seguridad, la inteligencia y la reinserción social, y su articulación intersectorial. Regula su organización, finalidad, principios, rectoría a cargo del Ministerio de Justicia y Derechos Humanos, conformación con los ministerios y gobiernos regionales y locales, roles del INPE y mecanismos de información. Se aplica a las actuaciones en internamiento, medio libre y etapa postpenitenciaria."
   },
   "2578434-1": {
    "fecha": "2026-11-26",
@@ -618,6 +498,12 @@
    "nota": "",
    "resumen": "Designa a la señora MARIBEL GIOVANNA ARTICA GAMARRA en el cargo de Jefa de la Unidad de Planificación y Presupuesto de la Oficina de Planificación Estratégica y Presupuesto, dependiente de la Secretaría de Planificación Estratégica del Ministerio de Educación, cargo que se encontraba vacante. El texto no indica una fecha desde la que rige la designación."
   },
+  "2581088-1": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución 000317-2026-GG/OSIPTEL aprueba la modificación del Instructivo del Sistema Interoperable, aprobado por Resolución de Gerencia General 008-2022-GG/OSIPTEL. La modificación adecua el instructivo al Reglamento de Reclamos modificado por la Resolución de Consejo Directivo 129-2026-CD/OSIPTEL, que destina el sistema a la elevación de expedientes de apelación y quejas al TRASU. Se dirige a las empresas operadoras y encarga a la Oficina de Comunicaciones y Relaciones Institucionales su publicación en El Peruano."
+  },
   "2581184-1": {
    "fecha": "2026-12-03",
    "modelo": "claude-haiku-5-5",
@@ -702,6 +588,12 @@
    "nota": "",
    "resumen": "Designa a la señora JACKELINE MILENKA OBANDO BRAVO en el puesto de Asesora de Despacho Ministerial del Ministerio de Vivienda, Construcción y Saneamiento, por la Resolución Ministerial N° 442-2026-VIVIENDA, firmada por el ministro Mauricio Fernando Arnillas González. El texto no indica una fecha de inicio de la designación distinta de la fecha de la resolución."
   },
+  "2581525-1": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje de Gerardo Antonio Meza Grillo, Director (e) de la Dirección de Asia, Oceanía y África, a Mole Valley (Reino Unido) y Tokio (Japón), del 8 al 19 de diciembre de 2026, y de cuatro profesionales del Despacho Viceministerial de Comercio Exterior a Tokio, para reuniones del CPTPP. Pasajes: Meza US$ 8 030,46; Lenti Dulong US$ 7 001,62; Huapaya Puicón US$ 7 001,62; Gonzales Arévalo US$ 6 482,26; Gutiérrez Pazos US$ 6 238,28. Viáticos: Meza US$ 4 620,00; Lenti Dulong US$ 3 000,00; Huapaya Puicón US$ 3 000,00; Gonzales Arévalo US$ 2 500,00; Gutiérrez Pazos US$ 2 000,00. Gastos con cargo al Pliego 035."
+  },
   "2581573-1": {
    "fecha": "2026-12-04",
    "modelo": "claude-haiku-5-5",
@@ -762,11 +654,29 @@
    "nota": "",
    "resumen": "La Resolución N° 124-2026-MP-FN-JFS de la Junta de Fiscales Supremos deja sin efecto el Acuerdo N° 145-2026 y la Resolución N° 121-2026-MP-FN-JFS, tras la declinación de Carlos Alberto Pérez Sánchez, y designa al señor abogado Edgar Alfredo Rebaza Vargas, fiscal supremo provisional, como representante titular del Ministerio Público ante el Jurado Nacional de Elecciones. La designación se adoptó mediante Acuerdo N° 149-2026. El texto no indica una fecha de vigencia distinta a la de la resolución."
   },
+  "2581932-1": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por terminada, con eficacia anticipada al 28 de noviembre de 2026, la designación de Carmen Irene Parra Avendaño como Jefa del Órgano de Control Institucional del Ministerio de Transportes y Comunicaciones. La resolución se basa en la renuncia de la señora Parra Avendaño, cuyo último día de labores fue el 27 de noviembre de 2026. La acción de personal se ejecuta sin perjuicio del procedimiento de entrega y recepción de cargo correspondiente."
+  },
   "2581936-1": {
    "fecha": "2026-12-05",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "La RVM N° 193-2026-MINEDU modifica la Norma Técnica Disposiciones para el proceso de encargatura de profesores en áreas de desempeño laboral de la Ley N° 29944, aprobada por RVM N° 098-2025-MINEDU. Modifica varios subnumerales, numerales y los anexos 3-A y 3-B, e incorpora los subnumerales 5.1.14, 5.1.15 y 5.1.16, entre otros, según los Anexos 1 y 2, que no figuran en el texto. Se aplica a los profesores que accedan a encargaturas en áreas de desempeño laboral y se publica en el SIJE del Ministerio de Educación."
+  },
+  "2581939-1": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por terminada, por razones de necesidad del servicio, la designación de quince Jefes de Órganos de Control Institucional de entidades bajo la Gerencia Regional de Control de Lima Metropolitana, con efectividad desde el día siguiente a su publicación. Personas y entidades: Valencia Flores Kelvin Alain (Instituto Catastral de Lima); Santillan Albornoz Darwin Yensen (Municipalidad Distrital de Chaclacayo); Rodriguez Cabada Patricia Yvonne (Fondo Metropolitano de Inversiones - INVERMET); Llosa Llamoca Carlos Vicente (EMMSA); Cruz Ortiz Edgar Dionisio (Municipalidad de Ancon); Zarria Linares Larry Jose (Municipalidad de El Agustino); Arevalo Salas Jessica Elena (Municipalidad de Jesus Maria); Huaman Vilcahuaman Lourdes Elizabeth (Municipalidad de Los Olivos); Villalobos Campo Juan Julio (Hospital Municipal Los Olivos); Villar Vallejos Fernando Martin (Municipalidad de Barranco); Barreto Avalos Juan Manuel (Municipalidad de San Isidro); Espejo Sarmiento Laura Elizabeth (Municipalidad de Miraflores); Zavala Perez Carlos Israel (Municipalidad de San Juan de Lurigancho); Espinoza Pastor de Huanca Martha Eugenia (Municipalidad de Lurigancho); Cunya Acuña Diara Solanch (Municipalidad de Ate)."
+  },
+  "2581955-1": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por terminada, por razones de necesidad del servicio, la designación de siete Jefes de Órganos de Control Institucional de entidades bajo la Gerencia Regional de Control del Callao, con efectividad desde el día siguiente a su publicación. Personas y entidades: Guzman Casallo Julio Remigio (Gobierno Regional del Callao); Flores Fasabi Sadith (Dirección Regional de Salud del Callao); Perez Castillo Javier Jesus (Dirección Regional de Educación del Callao); Olortegui Guevara Jorge Enrique (Hospital Nacional Daniel Alcides Carrión); Rodriguez Macedo Fidel Rafael (Municipalidad Provincial del Callao); Reyes Heredia Janet Amparo (Fondo Municipal de Inversiones del Callao S.A.); Manrique Olivera Cristina (Municipalidad Distrital de La Punta)."
   },
   "2581980-1": {
    "fecha": "2026-12-05",
@@ -815,6 +725,48 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "El Decreto Supremo N° 279-2026-EF aprueba la nueva escala de ingresos mensuales de los servidores del régimen del Decreto Legislativo N° 728 del Despacho Presidencial, con montos que van desde S/ 3 900 (Auxiliar 1) hasta S/ 12 200 (Profesional 7). Solo se reconoce una gratificación por Fiestas Patrias, una por Navidad y una bonificación por escolaridad, y se prohíben otros ingresos adicionales, salvo CTS, Asignación Familiar y lo que se otorgue por negociación colectiva. Deroga el Decreto Supremo N° 335-2013-EF y se financia con el presupuesto institucional del Despacho Presidencial."
+  },
+  "2582033-1": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por concluidas las designaciones de Sebastian Bustamante Edquen (Presidente), Indalecio Enrique Horna Zegarra (Vicepresidente Académico) y Alfonso Ausberto Mendoza Gamarra (Vicepresidente de Investigación) en la Comisión Organizadora de la Universidad Nacional Intercultural Fabiola Salazar Leguía de Bagua. Reconforma la comisión designando a Raul Edgardo Natividad Ferrer (Presidente), Irma Rumela Aguirre Zaquinaula (Vicepresidenta Académica) y Freddy Rogger Mejia Coico (Vicepresidente de Investigación). Ordena remitir al MINEDU copias del Informe de Transferencia de Gestión y del Informe de Entrega de Cargo en un plazo de 30 días calendario."
+  },
+  "2582036-1": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza, en comisión de servicio, el viaje al exterior del personal militar y civil del Ejército del Perú para participar en la Trigésima Tercera Expedición Científica del Perú a la Antártida (ANTAR XXXIII), con destinos y fechas detallados en el Anexo, que no figura en el texto. Los pagos se efectúan con cargo al Presupuesto Institucional del Ejército del Perú. Pasajes, viáticos y compensación del 20% suman un total a pagar de US$ 220 227,59. Se otorga compensación extraordinaria por días reales de servicio en el exterior."
+  },
+  "2582037-1": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución Ministerial 01643-2026-DE autoriza el viaje al exterior, en comisión de servicio, del señor HENRY FRANK DUBOIS CURCIO, Director de la Dirección de Respuesta del INDECI y Punto Focal Operativo INSARAG del Perú, a San Salvador, República de El Salvador, con salida el 6 de diciembre y retorno el 13 de diciembre de 2026, para participar en la Reunión Regional de Puntos Focales UNDAC y el Ejercicio Internacional de Respuesta a Terremotos de las Américas. Pasajes aéreos US$ 2,713.00 y viáticos US$ 315.00 por 7 días, total US$ 4,918.00, con cargo al presupuesto del INDECI."
+  },
+  "2582038-1": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Legislativo 1749 modifica el Decreto Legislativo 1130, que crea MIGRACIONES, para actualizar sus funciones, estructura y atribuciones, y fortalecer la interoperabilidad e intercambio de información migratoria. Crea la Red de Análisis de Riesgos Migratorios, faculta a MIGRACIONES a aprobar y modificar sus procedimientos administrativos mediante Resolución de Superintendencia y dispone la creación de un órgano académico para la formación en materia migratoria. Aplica a MIGRACIONES y a las entidades públicas integrantes de la Red."
+  },
+  "2582038-2": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Legislativo 1750 fortalece el Sistema Integrado de Estadística Agraria y la gestión, actualización y aprovechamiento del Padrón de Productores Agrarios, mediante interoperabilidad, validación y trazabilidad de datos. Aplica al Ministerio de Desarrollo Agrario y Riego, sus organismos adscritos, plataformas sectoriales, y gobiernos regionales y locales del SIEA. Las decisiones que restrinjan el acceso a servicios agrarios deben motivarse, comunicarse y permitir revisión con intervención humana. Se financia sin recursos adicionales al Tesoro Público."
+  },
+  "2582038-3": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Legislativo 1751 modifica la Ley 31410 que crea el Secigra Agrario. Establece que la participación de universidades y unidades receptoras es voluntaria, que su desvinculación durante un ejercicio no las exime de obligaciones asumidas, y que el Ministerio de Desarrollo Agrario y Riego desarrolla mecanismos de asistencia técnica para productores en pobreza y pobreza extrema. Modifica además la emisión del certificado del Secigra Agrario y ordena adecuar el reglamento en noventa días calendario."
+  },
+  "2582038-5": {
+   "fecha": "2026-12-06",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución Suprema 237-2026-JUS designa temporalmente al señor DIEGO JESUS PAJARES ANDONAYRE, Gerente General del Instituto Nacional Penitenciario, para ejercer las funciones de Presidente del Consejo Nacional Penitenciario a partir del 6 de diciembre de 2026, mientras dure la ausencia temporal del titular, señor ABRAHAM ALEJANDRO LESCANO SALAZAR. La designación es en adición a sus funciones de Gerente General y está refrendada por el Ministro de Justicia y Derechos Humanos."
   }
  }
 }
