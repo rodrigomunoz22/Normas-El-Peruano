@@ -83,7 +83,7 @@ Todo está en [`config/reglas.yml`](config/reglas.yml); no hace falta tocar cód
 - `entidades_prioritarias`: entidades de la primera sección (PCM y MEF).
 - `entidades_reguladoras`: organismos reguladores y de supervisión cuyas normas, de cualquier tipo,
   van en la primera sección y se leen completas (valor inicial: SBS, SUCAMEC, INDECOPI,
-  OSINERGMIN, OSIPTEL, OSITRAN, SUNASS y SMV). Los nombres deben ser los del encabezado de
+  OSINERGMIN, OSIPTEL, OSITRAN, SUNASS, SMV, SUTRAN, OECE, SUNAFIL y ATU). Los nombres deben ser los del encabezado de
   El Peruano.
 - `tipos_prioritarios`: tipos de norma que también van en la primera sección y se leen
   completos, emita quien los emita (valor inicial: Decreto Legislativo).

@@ -652,6 +652,10 @@ def test_toda_norma_de_un_regulador_va_a_la_primera_seccion_con_detalle(reglas):
         "OSITRAN": "ORGANISMO SUPERVISOR DE LA INVERSIÓN EN INFRAESTRUCTURA DE TRANSPORTE DE USO PÚBLICO",
         "SUNASS": "SUPERINTENDENCIA NACIONAL DE SERVICIOS DE SANEAMIENTO",
         "SMV": "SUPERINTENDENCIA DEL MERCADO DE VALORES",
+        "SUTRAN": "SUPERINTENDENCIA DE TRANSPORTE TERRESTRE DE PERSONAS, CARGA Y MERCANCIAS",
+        "OECE": "ORGANISMO ESPECIALIZADO PARA LAS CONTRATACIONES PÚBLICAS EFICIENTES",
+        "SUNAFIL": "SUPERINTENDENCIA NACIONAL DE FISCALIZACIÓN LABORAL",
+        "ATU": "AUTORIDAD DE TRANSPORTE URBANO PARA LIMA Y CALLAO",
     }
     normas = [norma(entidad=e, titulo=f"RESOLUCIÓN N° {i}-2026-{sigla}", clave=f"reg{i}",
                     sumilla="Aprueban tarifas y reglamento") for i, (sigla, e) in enumerate(nombres.items())]
@@ -659,7 +663,7 @@ def test_toda_norma_de_un_regulador_va_a_la_primera_seccion_con_detalle(reglas):
     assert len(informe.institucional) == len(nombres)
     assert informe.media == informe.alta == informe.baja == []
     assert all(i.detalle for i in informe.institucional)
-    # Una entidad parecida que no está en la lista (SUTRAN) no entra.
-    otra = norma(entidad="SUPERINTENDENCIA DE TRANSPORTE TERRESTRE DE PERSONAS, CARGA Y MERCANCIAS",
-                 clave="sutran", sumilla="Aprueban directiva")
+    # Una entidad parecida que no está en la lista (SUNAT) no entra.
+    otra = norma(entidad="SUPERINTENDENCIA NACIONAL DE ADUANAS Y DE ADMINISTRACIÓN TRIBUTARIA",
+                 clave="sunat", sumilla="Aprueban directiva")
     assert armar_informe("completo", [otra], [], set(), reglas).institucional == []
