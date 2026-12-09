@@ -1,23 +1,5 @@
 {
  "resumenes": {
-  "2579067-1": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La RM 1724-2026-IN autoriza el viaje en comisión de servicio del Comandante PNP Carlos Rodrigo Peralta de la Peña y del Suboficial Superior PNP Edgar Luis Canchan Barrionuevo a Santiago, República de Chile, del 30 de noviembre al 3 de diciembre de 2026, para ejecutar la extradición activa del ciudadano venezolano Freddy Yeikol Pérez Jiménez. Los gastos se cubren con la UE 002 de la PNP, Pliego 007: viáticos US$ 370.00 por 4 días para 2 personas (US$ 2,960.00), pasajes aéreos de US$ 755.00 para 2 personas (US$ 1,510.00) y pasaje de retorno del extraditable US$ 290.00."
-  },
-  "2579073-1": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La RM 1725-2026-IN autoriza el viaje en comisión de servicio del Coronel PNP Hans Victor Hugo Ruiz Marin y del Suboficial de Primera PNP Jose Natividad Maravi a Madrid, España, del 29 de noviembre al 3 de diciembre de 2026, para ejecutar la extradición activa del ciudadano peruano Batuel Esau Zea Quispe. Los gastos se cubren con la UE 002 de la PNP, Pliego 007: viáticos US$ 540.00 por 5 días para 2 personas (US$ 5,400.00), pasajes aéreos de US$ 2,878.00 para 2 personas (US$ 5,756.00) y pasaje de retorno del extraditable US$ 2,210.00."
-  },
-  "2579123-1": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La RM 000425-2026-MC autoriza el viaje en comisión de servicios de Carlos Alberto Solano Chuquiure, Director de Programa Sectorial IV de la Dirección General de Industrias Culturales y Artes, a Montevideo, Uruguay, del 29 de noviembre al 3 de diciembre de 2026, para participar en reuniones de la CAACI y del Programa IBERMEDIA. Los pasajes aéreos (incluido TUUA) son US$ 1,984.44 con cargo al Pliego 003; el país anfitrión cubre alojamiento, alimentación y traslados internos. El texto no indica viáticos y los considerandos mencionan fechas del 30 de noviembre al 2 de diciembre para los eventos."
-  },
   "2579226-1": {
    "fecha": "2026-11-30",
    "modelo": "claude-haiku-5-5",
@@ -36,71 +18,11 @@
    "nota": "",
    "resumen": "Autoriza el viaje en comisión de servicios de los inspectores de la DGAC Agustin Jose Garcia Franco y Tony Cruz Vilcarromero a Santiago, Chile, del 1 al 5 de diciembre de 2026, de interés institucional. Los gastos, incluidos los viáticos, los cubre JetSmart Airlines Perú S.A.C. mediante las constancias de pago de tasas 055458-0 y 055459-0. El cuadro resumen consigna US$ 1,480.00 por cada inspector."
   },
-  "2579292-1": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La SBS autoriza el viaje del señor Telmo Ricardo Barba Córdova, Jefe de Supervisión de Conducta de Mercado A de la Gerencia de Conducta de Mercado e Inclusión Financiera, del 28 de noviembre al 06 de diciembre de 2026 a la ciudad de Bali, República de Indonesia, para participar en la FinCoNet Annual General Meeting 2026 & International Seminar (02 al 04 de diciembre de 2026). Pasaje aéreo US$ 2 675,64 y viáticos US$ 2 500,00, con cargo al Presupuesto 2026. Deberá presentar un informe detallado dentro de los 10 días hábiles siguientes a su reincorporación."
-  },
   "2579390-1": {
    "fecha": "2026-11-29",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Designa a la señora Gloria Zoila Cadillo Ángeles en el puesto de confianza de gerente de la Gerencia de Supervisión y Fiscalización del Ositrán, a partir del 1 de diciembre de 2026, y dispone su ingreso al régimen de la Ley N° 30057, Ley del Servicio Civil. La resolución reconoce la renuncia del señor Francisco Jaramillo Tarazona al cargo, con último día el 30 de noviembre de 2026, según la Resolución de Gerencia General N° 00118-2026-GG-OSITRAN."
-  },
-  "2579419-1": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa al señor Elías Gustavo Domínguez López en el puesto de Ejecutivo de la Subdirección de Ejecución Contractual de Inversiones de la Dirección de Adquisiciones para Infraestructura de la Autoridad Nacional de Infraestructura (ANIN). La Resolución Jefatural Nº 000186-2026-ANIN/JEF está firmada por Hernan Yaipen Arestegui, Jefe de la ANIN, y fue emitida en Jesús María el 27 de noviembre de 2026. El texto no indica una fecha distinta de inicio al día de publicación."
-  },
-  "2579438-1": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza una Transferencia de Partidas hasta por S/ 30 000 000,00 (TREINTA MILLONES Y 00/100 SOLES), fuente Recursos Ordinarios. Primero, del presupuesto institucional del Ministerio de Defensa a la Reserva de Contingencia del MEF (artículo 1); luego, de esa Reserva a favor del Ministerio de Defensa (artículo 2), para adquirir equipos mecánicos de ingeniería, maquinaria pesada, vehículos de soporte logístico y equipos de soporte técnico frente a los efectos de las lluvias intensas y del Fenómeno El Niño 2026-2027. Los recursos no pueden usarse para fines distintos (artículo 4)."
-  },
-  "2579438-2": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza una Transferencia de Partidas hasta por S/ 517 000,00 (QUINIENTOS DIECISIETE MIL Y 00/100 SOLES), fuente Recursos Ordinarios, del presupuesto institucional del Instituto Nacional de Defensa Civil (INDECI) a favor de doce gobiernos locales. Los fondos financian trece intervenciones priorizadas en el Acta Nº 60 de la Comisión Multisectorial del Fondo para intervenciones ante la ocurrencia de desastres naturales, correspondientes a IOARR de emergencia. El detalle de pliegos y montos se encuentra en un Anexo publicado en la sede digital del MEF. Está refrendado por los ministros de Defensa y de Economía y Finanzas."
-  },
-  "2579441-1": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La RM 535-2026-EF/10 autoriza el viaje en comisión de servicios de Lucy Amparo Hinostroza Ninahuanca y Cintia Carolina Vera Carrasco, de la SMV, a Cartagena de Indias, Colombia, para un seminario sobre finanzas sostenibles. Los pasajes aéreos son US$ 1168.16 por persona, con cargo al presupuesto de la SMV, y AECID cubre otros gastos según los considerandos. El texto indica fechas distintas: del 30 de noviembre al 3 de diciembre en considerandos y del 29 de noviembre al 3 de diciembre en el artículo 1."
-  },
-  "2579443-1": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza un Crédito Suplementario hasta por S/ 1 128 172 153,00 (MIL CIENTO VEINTIOCHO MILLONES CIENTO SETENTA Y DOS MIL CIENTO CINCUENTA Y TRES Y 00/100 SOLES), con cargo a Recursos Ordinarios, a favor del Ministerio del Interior, Ministerio de Defensa, Ministerio Público, RENIEC, Ministerio de Vivienda, Construcción y Saneamiento, Autoridad Nacional de Infraestructura y Fondo Nacional de Desarrollo Pesquero. Según los considerandos, los fondos atienden bonificaciones por alto riesgo a la vida, gastos operativos, bonos habitacionales, proyectos de inversión y la subvención a pescadores artesanales. El detalle por pliego figura en un Anexo publicado en la sede digital del MEF."
-  },
-  "2579444-1": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza una Transferencia de Partidas hasta por S/ 1 667 510,00 (UN MILLÓN SEISCIENTOS SESENTA Y SIETE MIL QUINIENTOS DIEZ Y 00/100 SOLES), fuente Recursos Ordinarios, del presupuesto institucional del Ministerio de Justicia y Derechos Humanos a favor de la Superintendencia Nacional de los Registros Públicos (SUNARP). Los fondos financian la continuidad del proyecto de inversión con CUI Nº 2524178, sobre digitalización de títulos con valor legal de la Zona Registral Nº IX Sede Lima. La norma está refrendada por los ministros de Economía y Finanzas y de Justicia y Derechos Humanos."
-  },
-  "2579444-2": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza dos Transferencias de Partidas, fuente Recursos Ordinarios, con cargo al presupuesto del Ministerio de la Producción. La primera, hasta por S/ 791 278,00 (SETECIENTOS NOVENTA Y UN MIL DOSCIENTOS SETENTA Y OCHO Y 00/100 SOLES), a favor del Instituto Tecnológico de la Producción para prevención y mitigación frente al Fenómeno El Niño 2026-2027 en veintitrés sedes de la Red CITE. La segunda, hasta por S/ 4 900 000,00 (CUATRO MILLONES NOVECIENTOS MIL Y 00/100 SOLES), a favor del Instituto del Mar del Perú para diqueo, mantenimiento, reparación y carena de embarcaciones científicas menores y equipos."
-  },
-  "2579444-3": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "El DS 271-2026-EF autoriza una Transferencia de Partidas hasta por S/ 4 466 275,00 (Recursos Ordinarios) del Pliego 010 Ministerio de Educación al Pliego 521 Universidad Nacional de Piura, para continuar la ejecución del proyecto de inversión CUI 2489011 del comedor universitario en el distrito de Castilla, provincia de Piura. Rige desde su publicación."
-  },
-  "2579445-1": {
-   "fecha": "2026-11-28",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "El DS 272-2026-EF autoriza un Crédito Suplementario hasta por S/ 24 684 940,00 con fuente Recursos Ordinarios, a favor de diversos gobiernos locales, para financiar once inversiones en transporte, agropecuaria y movilidad urbana. El detalle por pliego habilitado figura en un Anexo publicado en la sede digital del MEF."
   },
   "2579456-1": {
    "fecha": "2026-11-29",
@@ -684,6 +606,24 @@
    "nota": "",
    "resumen": "Resolución Ministerial N° D000387-2026-MINAM, emitida en Magdalena del Mar el 4 de diciembre de 2026, designa al señor ISAIAS REATEGUI RUIZ ELDREDGE en el puesto de Asesor de Secretaría General del Ministerio del Ambiente, por encontrarse vacante el puesto. El texto no indica fecha desde la que rige la designación. Lleva la firma de Vladimiro Huaroc Portocarrero, Ministro del Ambiente."
   },
+  "2582222-1": {
+   "fecha": "2026-12-09",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba el Mandato de Compartición de Infraestructura entre Telecable Chiclín del Valle S.A.C. (TCV) y Empresa Regional de Servicio Público de Electricidad Electronoroeste S.A. (ENOSA), emitido por el Osiptel en el marco de la Ley N° 29904 a solicitud de TCV para acceder a infraestructura eléctrica de ENOSA. El mandato consta en el Anexo del Informe N° 000248-2026-DPRC/OSIPTEL y entra en vigencia al día siguiente de su publicación en El Peruano."
+  },
+  "2582223-1": {
+   "fecha": "2026-12-09",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba el Mandato de Interconexión entre FIBERMAX TELECOM S.A.C. y ENTEL PERÚ S.A., que modifica el mandato vigente (aprobado por Resolución N° 42) para incluir la interconexión de servicios de voz, como telefonía fija local y transporte conmutado de larga distancia nacional e internacional. Rige desde el día siguiente de su publicación en El Peruano."
+  },
+  "2582224-1": {
+   "fecha": "2026-12-09",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Amplía en treinta (30) días calendario el plazo para presentar comentarios al Proyecto de Norma de Interconexión establecido en la Resolución N° 000132-2026-CD/OSIPTEL, computado desde el día siguiente al vencimiento del plazo inicial, con vencimiento el 13 de diciembre de 2026. Integratel Perú S.A.A. había pedido treinta (30) días hábiles, y el Osiptel señala que no corresponde extender en esa magnitud."
+  },
   "2582239-1": {
    "fecha": "2026-12-08",
    "modelo": "claude-haiku-5-5",
@@ -701,6 +641,18 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Declara confidencial la información de las columnas “D” a “Q” de la hoja “Salarios (VII)” del archivo remitido por Red de Energía del Perú S.A. (Carta N° CS00096-26031141) en el procedimiento de porcentajes de costos de operación y mantenimiento de transmisión, por dos periodos regulatorios (2027-2033 y 2033-2039). Ordena tachar de oficio los subtotales de la columna “I” y los totales de la fila 20 en la versión pública, y encarga la custodia al Coordinador de Gestión de la Gerencia de Regulación de Tarifas."
+  },
+  "2582330-1": {
+   "fecha": "2026-12-09",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por terminada la designación de los jefes de los Órganos de Control Institucional de la Empresa Nacional de Puertos S.A., Provias Descentralizado, la Autoridad Portuaria Nacional, PRONATEL, SERPOST S.A. y SUTRAN, por razones de necesidad del servicio o interés institucional. Las designaciones concluidas corresponden a Javier Enrique López Manrique, Oscar Raúl Castillo Franco, Felipe Jacobo Chuco Cóndor, Jimy John Romero Vega, Job Josua Alexander Herrera García y Jessica Christine Geiser Bocanegra de Bernuy. Rige desde el día siguiente de su publicación en El Peruano."
+  },
+  "2582340-1": {
+   "fecha": "2026-12-09",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por terminada la designación de la señora Lucia Adriana Benavides Quijandria en el cargo de Jefa del Órgano de Control Institucional de la Municipalidad Provincial de Ica, por razones de necesidad del servicio o interés institucional, según la Resolución de Contraloría N° 087-2025-CG. Rige desde el día siguiente de la publicación en El Peruano."
   },
   "2582375-1": {
    "fecha": "2026-12-08",
@@ -767,6 +719,30 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Decreto Supremo N° 288-2026-EF que autoriza una Transferencia de Partidas 2026 hasta por S/ 114 352 071,00 desde la Reserva de Contingencia del Ministerio de Economía y Finanzas a favor del Ministerio de Defensa, para fortalecer capacidades operativas de Batallones y Compañías de Policía Militar y una Compañía Especial Contraterrorista del Ejército para la seguridad externa de establecimientos penitenciarios en Estado de Emergencia."
+  },
+  "2582384-1": {
+   "fecha": "2026-12-09",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje en comisión de servicios a la ciudad de Santiago, República de Chile, del 9 al 12 de diciembre de 2026, del Ministro Consejero Carlos Fernando Montoya Heredia, Director de Asuntos Aéreos y Espaciales, para participar en la reunión de coordinación sobre el proyecto de Acuerdo de Servicios Aéreos Perú-Chile. Pasaje aéreo clase económica USD 1,294.85; viáticos USD 370.00 por día, 3 + 1 días, total de viáticos USD 480.00, cubiertos por el pliego del Ministerio de Relaciones Exteriores."
+  },
+  "2582391-1": {
+   "fecha": "2026-12-09",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje en comisión de servicio a Madrid, Reino de España, del 13 al 17 de diciembre de 2026, del Capitán PNP Jesus Alberto Dominguez Lopez y del Suboficial de Segunda PNP Piero Israel Quesada Vega, para recibir, custodiar y trasladar al Perú al ciudadano peruano Nick Leonard Magariño Huayra en la extradición activa dispuesta por Resolución Suprema N° 100-2026-JUS. Gastos a cargo de la Unidad Ejecutora 002 de la PNP: pasajes efectivos policiales US$ 2,792.00 por persona (total US$ 5,584.00), pasaje del extraditable US$ 1,948.00, y viáticos US$ 540.00 diarios por 5 días para 2 personas (total US$ 5,400.00)."
+  },
+  "2582392-1": {
+   "fecha": "2026-12-09",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje en comisión de servicio a la ciudad de Santiago de Chile del 11 al 14 de diciembre de 2026, del Comandante PNP Arturo Manuel Duran Guillermo y del Suboficial de Primera PNP Milton Francisco Barreto Curibanco, para recibir, custodiar y trasladar al Perú al ciudadano peruano Juan Luis Gonzales Baca en la extradición activa dispuesta por Resolución Suprema N° 260-2025-JUS. Viáticos de US$ 370.00 por día, 4 días, 2 personas, total US$ 2,960.00, a cargo de la Unidad Ejecutora 002 de la PNP; los pasajes aéreos serían asumidos por el Poder Judicial según los considerandos."
+  },
+  "2582394-1": {
+   "fecha": "2026-12-09",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje al exterior, en comisión de servicio, del 11 al 14 de diciembre de 2026 a la Ciudad Autónoma de Buenos Aires, Argentina, del Comandante PNP JORGE ANTONIO PEREZ CHEPPE y el Suboficial Superior PNP PAUL JOSE HUARIPAITA BENITES, para ejecutar la extradición activa del ciudadano peruano JOE LUIS MARÍN. Los viáticos ascienden a US$ 370,00 por día, por 4 días y 2 personas, total US$ 2 960,00, con cargo a la Unidad Ejecutora 002 de la PNP. El texto indica que los pasajes aéreos los asume el Poder Judicial."
   }
  }
 }
