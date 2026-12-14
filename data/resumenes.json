@@ -1,11 +1,5 @@
 {
  "resumenes": {
-  "2579952-1": {
-   "fecha": "2026-12-03",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza el viaje en comisión de servicios del inspector JORGE WALTER NARRO KRISTEN, de la Dirección General de Aeronáutica Civil del MTC, a Denver, Estados Unidos de América, del 8 al 11 de diciembre de 2026, para realizar el chequeo de verificación de competencia de piloto en simulador de vuelo en el equipo AS-350B3 al personal de SERVICIOS AEREOS DE LOS ANDES S.A.C. Los gastos, incluidos viáticos (US$ 1,320.00 según el cuadro anexo), son cubiertos por la empresa solicitante mediante recibos de acotación. El texto no indica el monto de los pasajes."
-  },
   "2580177-1": {
    "fecha": "2026-12-04",
    "modelo": "claude-haiku-5-5",
@@ -18,41 +12,17 @@
    "nota": "",
    "resumen": "Da por terminada la designación de la señora Sheyla Mitsue Urbina Kcomt en el cargo de Jefa del Órgano de Control Institucional del Instituto Nacional de Radio y Televisión del Perú – IRTP, por razones de necesidad del servicio e interés institucional, según la Resolución N° 564-2026-CG. La acción de personal tiene efectividad desde el día siguiente de la publicación en El Peruano, sin perjuicio de la entrega y recepción del cargo. No se designa a un reemplazo en el texto."
   },
-  "2580728-1": {
-   "fecha": "2026-12-03",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa a DANTE FRANCISCO RAMOS VALDEZ en el cargo de confianza de Jefe de la Oficina de Potencial Humano del Registro Nacional de Identificación y Estado Civil, a partir del 02 de diciembre de 2026. La designación se sustenta en el Cuadro para Asignación de Personal Provisional de la entidad y en el informe que indica que el profesional cumple los requisitos mínimos del cargo."
-  },
   "2580731-1": {
    "fecha": "2026-12-07",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Autoriza el viaje de la señorita Paola Alejandra Alvarado Silva, Analista de Investigación Económica I del Departamento de Investigación Económica de la Gerencia de Estudios Económicos de la SBS, a la ciudad de Frankfurt, República Federal de Alemania, del 08 al 12 de diciembre de 2026, para presentar un documento de trabajo en el NGFS Expert Network on Research & Workstream Scenario Joint Research Workshop del 10 de diciembre de 2026. Pasaje aéreo US$ 2 031,04 y viáticos US$ 1 620,00, con cargo al Presupuesto 2026 de la SBS. Debe presentar un informe dentro de los 10 días hábiles siguientes a su reincorporación."
   },
-  "2580800-1": {
-   "fecha": "2026-12-03",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa a la señora MARIBEL GIOVANNA ARTICA GAMARRA en el cargo de Jefa de la Unidad de Planificación y Presupuesto de la Oficina de Planificación Estratégica y Presupuesto, dependiente de la Secretaría de Planificación Estratégica del Ministerio de Educación, cargo que se encontraba vacante. El texto no indica una fecha desde la que rige la designación."
-  },
   "2581088-1": {
    "fecha": "2026-12-06",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Resolución 000317-2026-GG/OSIPTEL aprueba la modificación del Instructivo del Sistema Interoperable, aprobado por Resolución de Gerencia General 008-2022-GG/OSIPTEL. La modificación adecua el instructivo al Reglamento de Reclamos modificado por la Resolución de Consejo Directivo 129-2026-CD/OSIPTEL, que destina el sistema a la elevación de expedientes de apelación y quejas al TRASU. Se dirige a las empresas operadoras y encarga a la Oficina de Comunicaciones y Relaciones Institucionales su publicación en El Peruano."
-  },
-  "2581184-1": {
-   "fecha": "2026-12-03",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza el viaje de Julio José Chan Sánchez, Coordinador General APEC, y Luis Felipe Acosta Zavaleta, profesional de la Dirección de Asuntos Multilaterales, a la ciudad de Quy Nhon, República Socialista de Vietnam, del 4 al 11 de diciembre de 2026, para participar en reuniones del Foro de Cooperación Económica Asia Pacífico. Pasajes aéreos clase económica: US$ 7 548,42 cada uno; viáticos: US$ 500,00 x 4, total US$ 2 000,00 cada uno, a cargo del Pliego 035 del Ministerio de Comercio Exterior y Turismo. Rendición de cuentas e informe dentro de los quince días calendario siguientes al retorno."
-  },
-  "2581188-1": {
-   "fecha": "2026-12-03",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza el viaje en comisión de servicios del Ministro de Relaciones Exteriores ALFONSO CARLOS ESPA Y GARCES-ALVEAR a la Ciudad de México, Estados Unidos Mexicanos, del 3 al 6 de diciembre de 2026, para participar en la Reunión del Consejo de Ministros de la Alianza del Pacífico y la ceremonia de traspaso de la Presidencia Pro Tempore. Pasajes aéreos: USD 1,829.06; viáticos: USD 440.00 por día (1+1 días), total USD 880.00, con cargo al presupuesto del Ministerio de Relaciones Exteriores. Encarga el Despacho de Relaciones Exteriores a LUIS FERNANDO GALARRETA VELARDE, Presidente del Consejo de Ministros, durante la ausencia del Titular."
   },
   "2581211-1": {
    "fecha": "2026-12-04",
@@ -522,6 +492,18 @@
    "nota": "",
    "resumen": "Decreto Legislativo 1754, dictado con base en la Ley 32743, que modifica la Ley 32441 sobre Asociaciones Público Privadas y Proyectos en Activos. Modifica sus artículos 34, 52 y 59 y la Octava Disposición Complementaria Final, e incorpora una Vigésima Disposición Complementaria Final. Dispone que la entidad titular inicie la adquisición de predios y la liberación de interferencias, permite a Proinversión ejercer como titular del proyecto por delegación y establece que se financia con el presupuesto institucional de las entidades involucradas."
   },
+  "2582765-1": {
+   "fecha": "2026-12-14",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resuelve el recurso de reconsideración de Pluz Energía Perú S.A.A. contra la Resolución 175-2026-OS/CD, que modificó el Plan de Inversiones en Transmisión 2025-2029 en el Área de Demanda 6. Declara fundados en parte los extremos 1, 4 y 6, que incluyen las conexiones en 60 kV de la SET Jorge Basadre con ajuste de recorrido y bajas de tramos, la no aprobación de la SET Quives 220/20 kV (se considera un nuevo alimentador) y hasta cuatro hilos de fibra óptica para el enlace de 220 kV. Declara infundados los extremos 2, 5 y 7, y fundados los extremos 3 y 8 sobre celdas en las SET Maranga, Huaral, Cusco y Mariátegui."
+  },
+  "2582770-1": {
+   "fecha": "2026-12-14",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Modifica el Plan de Inversiones en Transmisión 2025-2029, aprobado por Resolución 112-2024-OS/CD y reemplazado por Resolución 149-2024-OS/CD, en lo correspondiente al Área de Demanda 7, a partir de la solicitud de Luz del Sur S.A.A. Las modificaciones se detallan en la sección 6.4 del Informe Técnico 707-2026-GRT y se consolidarán posteriormente en una resolución complementaria. El texto no detalla en la parte resolutiva los elementos específicos incorporados o modificados."
+  },
   "2582882-1": {
    "fecha": "2026-12-12",
    "modelo": "claude-haiku-5-5",
@@ -533,6 +515,12 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Autoriza el viaje en comisión de servicios de Alejandra Elizabeth Huamán Hidalgo (Jefa de Comisión), Víctor Rául Cabello Reynoso (Supervisor) y Claudia Joannelia Stefanie Moura Gonzales (Integrante) para una visita de control a las Oficinas Consulares de Sevilla y Madrid, Reino de España, por presuntas demoras en la atención a usuarios. El artículo 1 indica del 12 al 18 de diciembre de 2026, mientras la parte considerativa menciona del 14 al 18. Por participante: pasajes aéreos US$ 4,133.54, viáticos US$ 2,700.00 (5 días) y gastos de instalación US$ 1,080.00 (2 días), financiados con el Pliego 019: Contraloría General. No otorga exoneración de impuestos o derechos aduaneros."
+  },
+  "2583058-1": {
+   "fecha": "2026-12-14",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a la señora Gabriela Sedano Barreto en el cargo de Jefa del Órgano de Control Institucional del Ministerio del Ambiente. La designación tiene efectividad desde el día siguiente de su publicación en el diario oficial El Peruano, sin perjuicio de la entrega y recepción del cargo. Dispone que el Ministerio del Ambiente proporcione los medios necesarios para el ejercicio de la función de control."
   },
   "2583161-1": {
    "fecha": "2026-12-13",
@@ -569,6 +557,24 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Autoriza el viaje al exterior, en comisión de servicio, del 15 al 18 de diciembre de 2026 a Bogotá (Colombia) de Capitán PNP EDWIN MILESOKEEFE FIGUEROA GOGNY y Suboficial de Segunda PNP ELIAS ALVARADO ARCE, para recibir, custodiar y trasladar al extraditable venezolano Leonel Leonardo Díaz Pineda. Gastos con cargo a la Unidad Ejecutora 002 de la PNP: pasajes aéreos de los policías US$ 856.00 cada uno (US$ 1,712.00), pasaje de retorno del extraditable US$ 515.00 y viáticos de US$ 370.00 por 4 días para 2 personas (US$ 2,960.00)."
+  },
+  "2583222-1": {
+   "fecha": "2026-12-14",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a la señora TALIA LISSETH RODRÍGUEZ PEÑA en el puesto de Jefa de la Oficina de Administración, con Código AIRHSP N° 000008, de la Autoridad de Transporte Urbano para Lima y Callao - ATU, a partir del 14 de diciembre de 2026. El puesto se encontraba vacante y es de confianza."
+  },
+  "2583223-1": {
+   "fecha": "2026-12-14",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa al señor JOSÉ LUIS ALOR ASTETE en el puesto de Ejecutivo de la Unidad de Abastecimiento de la Oficina de Administración, con Código AIRHSP N° 003934, de la Autoridad de Transporte Urbano para Lima y Callao - ATU, a partir del 14 de diciembre de 2026. El puesto se encontraba vacante y es de confianza."
+  },
+  "2583224-1": {
+   "fecha": "2026-12-14",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa al señor HARRY ARANIBAR ZAMBRANO en el puesto de Jefe de Gestión Documentaria y Archivo de la Oficina de Gestión Documentaria y Archivo de la Oficina General de Atención al Ciudadano del Ministerio de la Producción. Dispone que el servidor presente su Declaración Jurada de Ingresos, Bienes y Rentas y su Declaración Jurada de Intereses. El texto no indica la fecha desde la que rige la designación."
   }
  }
 }
