@@ -18,18 +18,6 @@
    "nota": "",
    "resumen": "Autoriza el viaje de Gerardo Antonio Meza Grillo, Director (e) de la Dirección de Asia, Oceanía y África, a Mole Valley (Reino Unido) y Tokio (Japón), del 8 al 19 de diciembre de 2026, y de cuatro profesionales del Despacho Viceministerial de Comercio Exterior a Tokio, para reuniones del CPTPP. Pasajes: Meza US$ 8 030,46; Lenti Dulong US$ 7 001,62; Huapaya Puicón US$ 7 001,62; Gonzales Arévalo US$ 6 482,26; Gutiérrez Pazos US$ 6 238,28. Viáticos: Meza US$ 4 620,00; Lenti Dulong US$ 3 000,00; Huapaya Puicón US$ 3 000,00; Gonzales Arévalo US$ 2 500,00; Gutiérrez Pazos US$ 2 000,00. Gastos con cargo al Pliego 035."
   },
-  "2581604-1": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Resolución Ministerial N° 01632-2026-DE autoriza el viaje al exterior, en misión de estudios, de la Mayor FAP Julissa Yesenia Coca Pio para participar en el Curso de Comunicaciones Estratégicas (StratCom) en La Haya, Reino de los Países Bajos, del 7 al 11 de diciembre de 2026, con salida el 4 y retorno el 12 de diciembre de 2026. La Fuerza Aérea del Perú pagará viáticos por US$ 540.00 (1 persona x 5 días x 20%) con cargo a su presupuesto institucional 2026, mientras que el Ministerio de Defensa del Reino de los Países Bajos asumirá boletos, alojamiento y alimentación. La Mayor debe presentar un informe en 15 días calendario tras su retorno."
-  },
-  "2581852-3": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Resolución N° 124-2026-MP-FN-JFS de la Junta de Fiscales Supremos deja sin efecto el Acuerdo N° 145-2026 y la Resolución N° 121-2026-MP-FN-JFS, tras la declinación de Carlos Alberto Pérez Sánchez, y designa al señor abogado Edgar Alfredo Rebaza Vargas, fiscal supremo provisional, como representante titular del Ministerio Público ante el Jurado Nacional de Elecciones. La designación se adoptó mediante Acuerdo N° 149-2026. El texto no indica una fecha de vigencia distinta a la de la resolución."
-  },
   "2581856-1": {
    "fecha": "2026-12-10",
    "modelo": "claude-haiku-5-5",
@@ -42,12 +30,6 @@
    "nota": "",
    "resumen": "Da por terminada, con eficacia anticipada al 28 de noviembre de 2026, la designación de Carmen Irene Parra Avendaño como Jefa del Órgano de Control Institucional del Ministerio de Transportes y Comunicaciones. La resolución se basa en la renuncia de la señora Parra Avendaño, cuyo último día de labores fue el 27 de noviembre de 2026. La acción de personal se ejecuta sin perjuicio del procedimiento de entrega y recepción de cargo correspondiente."
   },
-  "2581936-1": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La RVM N° 193-2026-MINEDU modifica la Norma Técnica Disposiciones para el proceso de encargatura de profesores en áreas de desempeño laboral de la Ley N° 29944, aprobada por RVM N° 098-2025-MINEDU. Modifica varios subnumerales, numerales y los anexos 3-A y 3-B, e incorpora los subnumerales 5.1.14, 5.1.15 y 5.1.16, entre otros, según los Anexos 1 y 2, que no figuran en el texto. Se aplica a los profesores que accedan a encargaturas en áreas de desempeño laboral y se publica en el SIJE del Ministerio de Educación."
-  },
   "2581939-1": {
    "fecha": "2026-12-06",
    "modelo": "claude-haiku-5-5",
@@ -59,54 +41,6 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Da por terminada, por razones de necesidad del servicio, la designación de siete Jefes de Órganos de Control Institucional de entidades bajo la Gerencia Regional de Control del Callao, con efectividad desde el día siguiente a su publicación. Personas y entidades: Guzman Casallo Julio Remigio (Gobierno Regional del Callao); Flores Fasabi Sadith (Dirección Regional de Salud del Callao); Perez Castillo Javier Jesus (Dirección Regional de Educación del Callao); Olortegui Guevara Jorge Enrique (Hospital Nacional Daniel Alcides Carrión); Rodriguez Macedo Fidel Rafael (Municipalidad Provincial del Callao); Reyes Heredia Janet Amparo (Fondo Municipal de Inversiones del Callao S.A.); Manrique Olivera Cristina (Municipalidad Distrital de La Punta)."
-  },
-  "2581980-1": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Resolución Ministerial N° 1811-2026-IN designa al señor PERCY ENRIQUE ARELLANO GIRON en el cargo de Jefe de Abastecimiento de la Oficina de Abastecimiento de la Oficina General de Administración y Finanzas del Ministerio del Interior. El texto no indica la fecha desde la que rige la designación. Está firmada por el Ministro del Interior, César Augusto Astudillo Salcedo."
-  },
-  "2582005-1": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Resolución Jefatural N° 007-2026-SEDENA aprueba el Manual de Clasificador de Cargos de la Secretaría de Seguridad y Defensa Nacional (SEDENA), que consta en un anexo que forma parte de la resolución. Dispone su publicación en la Plataforma Digital Única del Estado Peruano (www.gob.pe), en la sede digital de SEDENA y en su Portal de Transparencia, el mismo día de su publicación en El Peruano. Está suscrita por el Jefe de SEDENA, David Guillermo Ojeda Parra."
-  },
-  "2582013-1": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La RM N° 01635-2026-DE autoriza el viaje al exterior, en comisión de servicios, a Mayport, Florida (Estados Unidos), del Contralmirante LUIS ROBERTO LEON CORES (titular) y del Capitán de Navío HUGO LEONARDO RAZZETO DEL CARPIO (suplente, si el titular no puede participar) para la Ceremonia de Clausura del KLE en honor al 22° despliegue del programa DESI, del 16 al 18 de diciembre de 2026, con salida el 15 y retorno el 19 de diciembre de 2026. Pasajes: US$ 3,624.96 por 1 persona; viáticos: US$ 440.00 x 3 días x 1 persona = US$ 1,320.00; total US$ 4,944.96, a cargo de la Marina de Guerra del Perú con su Presupuesto Institucional 2026."
-  },
-  "2582015-1": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La RM N° 01637-2026-DE autoriza el viaje al exterior, en comisión de servicios, de personal de la Fuerza Aérea del Perú para el Intercambio de Especialistas en Comunicaciones (ECOs) SITFAA en Montevideo, República Oriental del Uruguay, del 14 al 18 de diciembre de 2026, con salida el 13 y retorno el 19 de diciembre de 2026. Los nombres del personal figuran en un Anexo que no está incluido en el texto. Pasajes: US$ 2,025.50 x 2 personas = US$ 4,051.00; viáticos: US$ 370.00 x 5 días x 2 personas = US$ 3,700.00; total US$ 7,751.00, con cargo al Presupuesto Institucional 2026 de la Fuerza Aérea del Perú."
-  },
-  "2582024-1": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Resolución Suprema N° 009-2026-MINCETUR designa a los representantes titulares y alternos de entidades públicas y privadas que integran el Consejo Directivo de PROMPERÚ, incluyendo representantes de MINCETUR, RREE, MEF, MIDAGRI, MINCUL, MINAM, PRODUCE, PROINVERSIÓN, gremios empresariales y cámaras de las zonas turísticas. Entre los designados figuran, por ejemplo, Mariella Kasuko Amemiya Siu por ADEX y Henry Miguel Chumbez Aquino por las asociaciones MYPE. Deroga la Resolución Suprema N° 007-2019-MINCETUR y la Resolución Suprema N° 006-2025-MINCETUR."
-  },
-  "2582027-1": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "El Decreto Supremo N° 277-2026-EF autoriza una Transferencia de Partidas en el Presupuesto del Sector Público 2026 hasta por S/ 133 343 948,00 a favor de la Reserva de Contingencia del Ministerio de Economía y Finanzas, con cargo a recursos institucionales de diversos pliegos del Gobierno Nacional, fuente Recursos Ordinarios, según la Décima Cuarta Disposición Complementaria Final de la Ley 32513. El detalle por pliegos figura en un anexo publicado en la sede digital del MEF, y los titulares de los pliegos habilitadores deben aprobar la desagregación por resolución en cinco días calendario."
-  },
-  "2582028-1": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "El Decreto Supremo N° 278-2026-EF autoriza una Transferencia de Partidas hasta por S/ 8 368 390,00 del pliego 011 Ministerio de Salud a favor del Gobierno Regional de Cusco (pliego 446, Hospital Antonio Lorena del Cusco), fuente Recursos Ordinarios, para financiar la operación de ese hospital durante diciembre de 2026. Los recursos no pueden destinarse a fines distintos, y el Gobierno Regional debe publicar un informe técnico de avance físico y financiero hasta el 17 de febrero de 2027. Está refrendado por los ministros de Economía y Finanzas y de Salud."
-  },
-  "2582028-2": {
-   "fecha": "2026-12-05",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "El Decreto Supremo N° 279-2026-EF aprueba la nueva escala de ingresos mensuales de los servidores del régimen del Decreto Legislativo N° 728 del Despacho Presidencial, con montos que van desde S/ 3 900 (Auxiliar 1) hasta S/ 12 200 (Profesional 7). Solo se reconoce una gratificación por Fiestas Patrias, una por Navidad y una bonificación por escolaridad, y se prohíben otros ingresos adicionales, salvo CTS, Asignación Familiar y lo que se otorgue por negociación colectiva. Deroga el Decreto Supremo N° 335-2013-EF y se financia con el presupuesto institucional del Despacho Presidencial."
   },
   "2582033-1": {
    "fecha": "2026-12-06",
@@ -462,11 +396,29 @@
    "nota": "",
    "resumen": "Resuelve la solicitud de confidencialidad presentada por Pluz Energía Perú S.A.A. en el procedimiento de porcentajes de costos de operación y mantenimiento de instalaciones de transmisión del periodo mayo 2027 – abril 2033. Declara confidencial información de vigilancia, seguridad electrónica de SET y datos de personal (celdas indicadas) por dos periodos regulatorios (2027-2033 y 2033-2039), y dispone su resguardo y publicación en El Peruano."
   },
+  "2583345-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por terminada la designación de seis Jefes de Órganos de Control Institucional (OCI) de entidades bajo el ámbito de la Gerencia Regional de Control de Ucayali: Dirección Regional de Educación Ucayali, Gobierno Regional Ucayali, Municipalidad Distrital de Yarinacocha, Municipalidad Provincial de Purus, Universidad Nacional de Ucayali y Universidad Nacional Intercultural de la Amazonía Peruana. Se basa en la reconfiguración de las jefaturas de OCI y la acción tiene efecto desde el día siguiente a su publicación en El Peruano."
+  },
+  "2583372-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Sala Especializada en Defensa de la Competencia del Indecopi, mediante la Resolución 0072-2026/SDC-INDECOPI, confirma la Resolución 200-2025/CDB-INDECOPI. Esta resolución amplía los derechos antidumping sobre cierres de cremallera y sus partes originarios de China a las importaciones procedentes de Indonesia y Tailandia, sean o no declarados originarios de esos países, por práctica de elusión. Se aplica a las importadoras Belzip, Daltex y Helev, y a Corporación Rey como solicitante."
+  },
   "2583422-1": {
    "fecha": "2026-12-15",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Aprueba la Nota Técnica: Registro de Planes y Costos de Operación y Mantenimiento de Unidades Productoras, que establece el procedimiento técnico-metodológico para registrar los Planes y los costos de Operación y Mantenimiento de las Unidades Productoras. La norma entra en vigencia el 01 de enero de 2028, salvo el registro para actividades de operación y mantenimiento financiadas por Obras por Impuestos, que rige desde el día siguiente a su publicación."
+  },
+  "2583524-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Comisión de la Oficina Regional del Indecopi de Ica, mediante la Resolución Final 0010-2026/CEB-INDECOPI-ICA, declara barreras burocráticas ilegales cinco limitaciones y requisitos de nueve procedimientos del TUPA de la Municipalidad Provincial de Chincha sobre autorizaciones de telecomunicaciones en áreas de uso público. Las barreras son el silencio administrativo positivo, el plazo de 30 días hábiles, la carta simple al titular, el cronograma de avance de obra y el permiso de interferencia vial de la GTU de la Municipalidad Metropolitana de Lima. La declaración se basa en que la Municipalidad vulneró el principio de legalidad y la Ley 29022."
   },
   "2583540-1": {
    "fecha": "2026-12-15",
@@ -491,6 +443,12 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Resolución de la Secretaría de Gestión del Riesgo de Desastres N° 007-2026-PCM/SGRD que aprueba la Directiva N° 001-2026-PCM-SGRD, \"Directiva Nacional de Movilización para Situaciones de Emergencia Ocasionadas por Desastres\", como parte integrante de la resolución. Dispone su publicación en el portal de gob.pe de la PCM y del INDECI. El texto publicado no incluye el contenido de la directiva."
+  },
+  "2583640-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución 000162-2026-CD/OSIPTEL aprueba la publicación para comentarios del Proyecto de Reglamento de Solución de Controversias entre Empresas, sin aprobarlo como norma definitiva. Fija un plazo de 20 días calendario desde el día siguiente de su publicación en El Peruano para remitir comentarios por Mesa de Partes Virtual, y encarga a la Secretaría Técnica de Solución de Controversias y Apelaciones su procesamiento."
   },
   "2583679-1": {
    "fecha": "2026-12-15",
@@ -563,6 +521,114 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Da por concluida la designación de Joanna Fischer Battistini como miembro y presidenta del Consejo Directivo del OEFA, efectuada por Resolución Suprema N° 012-2026-MINAM, en cumplimiento de un mandato judicial. Repone en el cargo de miembro y presidente del Consejo Directivo del OEFA a Jaime Puicón Carrillo, según la sentencia del 14 de marzo de 2025 confirmada por sentencia de vista del 27 de enero de 2026."
+  },
+  "2583712-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje en comisión de servicio, del 17 al 23 de diciembre de 2026, a Madrid (Reino de España) de los suboficiales PNP HEINER LUIS ZUÑIGA DEVOTTO (Suboficial Brigadier) y MANUEL ANTONIO LOPEZ RAMIREZ (Suboficial de Primera), para ejecutar la extradición activa del ciudadano SIXTO BERNAL VICUÑA. Viáticos US$ 5,400.00 (US$ 540.00 por 5 días y 2 personas), con cargo a la Unidad Ejecutora 002 de la PNP. El texto indica que los pasajes aéreos serán asumidos por el Poder Judicial, sin precisar un monto."
+  },
+  "2583787-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La SBS declara el sometimiento de la Cooperativa de Ahorro y Crédito LA FABRIL a Régimen de Intervención por pérdida total de su capital social y reserva cooperativa, al registrar un patrimonio neto negativo de -S/ 31,351.02 al 31.12.2025. Designa como interventor principal a Edwin Esquivias Astete (DNI 09751419) y como alterno a Joseph Steven Luyo Serrano (DNI 45274853), y dispone prohibiciones a acreedores y la convocatoria a Asamblea en 10 días."
+  },
+  "2583833-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La SBS encarga a JM&V Consultores S.A.C. la conducción del proceso de liquidación de la Cooperativa de Ahorro y Crédito Aelu en Liquidación, con cargo a los recursos de la entidad en liquidación, y le otorga diversas facultades como transferir activos, refinanciar créditos y ejercer acciones judiciales. Dispone que el Gerente Central de Administración suscriba el contrato de locación de servicios y deja sin efecto resoluciones previas sobre el encargo."
+  },
+  "2583897-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a la señora NELIDA MARIBEL PUCHURI MEDINA en el cargo de confianza de Jefa de Subunidad de Línea de la Subunidad de Desarrollo y Fortalecimiento Familiar de la Unidad de Desarrollo Integral de las Familias del INABIF, Ministerio de la Mujer y Poblaciones Vulnerables, por cargo vacante. El texto no indica la fecha desde la que rige la designación."
+  },
+  "2583907-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a la señora SOLEDAD MILAGROS HUAMANI CANDIA en el cargo de confianza de Asesora I de la Unidad de Desarrollo Integral de las Familias del INABIF, Ministerio de la Mujer y Poblaciones Vulnerables, por cargo vacante. El texto no indica la fecha desde la que rige la designación."
+  },
+  "2583917-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa al señor JUAN PERFECTO MAYTA TAYPE, Jefe de Descentralización de la Oficina de Descentralización de la Oficina General de Planeamiento y Presupuesto del Ministerio de Trabajo y Promoción del Empleo, como delegado suplente del Ministerio ante la Junta Directiva de la Caja de Protección y Asistencia Social Ley N° 10674. Dispone notificar a la Caja y publicar la resolución en la sede digital del Ministerio."
+  },
+  "2583971-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a la señora MARGARITA MILAGRO DELGADO ARROYO en el cargo de Directora General de la Dirección General de Calidad de la Gestión Escolar, dependiente del Despacho Viceministerial de Gestión Institucional del Ministerio de Educación, por cargo vacante. El texto no indica la fecha desde la que rige la designación."
+  },
+  "2583973-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Directoral 0010-2026-EF/52.01 aprueba los Lineamientos para la Gestión de Activos y Pasivos Financieros para las entidades del Sector Público No Financiero, que se aplican a estas entidades y a las empresas comprendidas en el ámbito de FONAFE. Deroga la RD 016-2012-EF/52.03 y sus modificatorias, y dispone que los lineamientos entran en vigor el 01 de julio de 2027. El contenido del Anexo no figura en el texto recibido."
+  },
+  "2583978-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a la señora LIZBETH RAMOS GUILLENA en el cargo de Directora General de la Dirección General de Becas y Crédito Educativo, dependiente del Despacho Viceministerial de Gestión Institucional del Ministerio de Educación, por cargo vacante. El texto no indica la fecha desde la que rige la designación."
+  },
+  "2584020-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Presidencia Ejecutiva 296-2026-ATU/PE modifica, con eficacia anticipada al 17 de noviembre de 2026, el artículo 4 de la RPE 409-2025-ATU/PE, delegando en el/la Jefe/a de la Oficina de Gestión de Recursos Humanos de la ATU, para el Año Fiscal 2026, facultades en materia de recursos humanos. Entre ellas figuran la representación ante ESSALUD, EPS, AFP, MTPE, SUNAFIL y SERVIR, la suscripción de contratos CAS y de Ley 30057, y la autorización de acciones de personal, sin efectuar nombramientos en cargos de confianza."
+  },
+  "2584061-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa al señor JAIME FLORENCIO REYES MIRANDA como representante suplente del Ministerio de Trabajo y Promoción del Empleo ante el Consejo Nacional del SENATI, en reemplazo de la señora DIANA ROCIO TORRES MILLONES, cuya designación se dio por concluida mediante Resolución Ministerial N° 281-2026-TR. Dispone remitir copia al Consejo Nacional del SENATI. No se indica fecha de inicio de la designación."
+  },
+  "2584063-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje al exterior, en comisión de servicios, del General del Aire MARIO RAUL CONTRERAS LEON CARTY y del Mayor General FAP MANUEL ANTONIO PLASENCIA MIRANDA a Greenville, Carolina del Sur (Estados Unidos), el 18 de diciembre de 2026, para visitar las instalaciones de producción del F-16 Fighting Falcon; salida el 17 y retorno el 19 de diciembre de 2026. Pasajes aéreos US$ 8,202.12 (2 personas, incluye TUUA), viáticos US$ 616.00 (70% por un día), total US$ 9,698.12, con cargo al Presupuesto Institucional 2026 de la Fuerza Aérea del Perú. Los traslados internos y alimentación del día de la actividad son asumidos por Lockheed Martin según el texto."
+  },
+  "2584094-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a la señora GIOMARA CLAUDIA DAVALOS QUISPE en el cargo de Jefa de Equipo II (CAP-P N° 969), Nivel F-3, de la Dirección General de Intervenciones Estratégicas en Salud Pública del Ministerio de Salud, cargo clasificado como de confianza. Encarga a la Oficina de Transparencia y Anticorrupción de la Secretaría General la publicación de la resolución en la sede digital del Ministerio. No se indica fecha de inicio de la designación."
+  },
+  "2584143-3": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución Suprema que acepta la renuncia de Jorge Alfredo Rafael Ortiz Sotelo al cargo de Jefe Institucional del Archivo General de la Nación, agradeciéndole los servicios prestados. Está refrendada por el Ministro de Cultura Alberto Ismael Beingolea Delgado. No indica una fecha de vigencia."
+  },
+  "2584143-4": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución Suprema que encarga a Emmanuel Antonio Sheen Merino, Asesor de la Jefatura Institucional, el cargo de Jefe Institucional del Archivo General de la Nación, en adición a sus funciones y en tanto se designe a su titular. No indica una fecha de inicio del encargo."
+  },
+  "2584146-2": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución Suprema que designa al Técnico Jefe EP Juan Reynaldo Celi Añazco (DNI 03652930, CIP 319531700) como Secretario en apoyo a las actividades administrativas y protocolares de la Delegación del Perú ante la Junta Interamericana de Defensa de la OEA en Washington D.C., del 16.12.2026 al 15.12.2028, a órdenes del Ministerio de Relaciones Exteriores. El Ministerio de Defensa puede variar las fechas sin aumentar los días ni cambiar el objeto."
+  },
+  "2584146-3": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución Suprema que da por concluida, por pérdida de confianza, la designación de Jaime Puicón Carrillo como miembro y presidente del Consejo Directivo del OEFA, en el cargo al que fue repuesto por RS N° 026-2026-MINAM. Designa en su lugar a la señora Joanna Fischer Battistini como miembro y presidenta del Consejo Directivo del OEFA."
+  },
+  "2584147-1": {
+   "fecha": "2026-12-16",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El Decreto Supremo 293-2026-EF aprueba el Plan Estratégico Multisectorial 2026-2030 de la Política Nacional de Inclusión Financiera y declara de interés nacional el fomento y desarrollo de las finanzas abiertas en el ámbito de competencia de la SBS. Modifica el artículo 3.1 del DS 029-2014-EF para incorporar al Ministerio del Ambiente en la Comisión Multisectorial de Inclusión Financiera, deroga el DS 112-2021-EF y dispone la adecuación del Reglamento Interno de la Comisión en 90 días calendario."
   }
  }
 }
