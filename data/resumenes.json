@@ -1,22 +1,10 @@
 {
  "resumenes": {
-  "2580731-1": {
-   "fecha": "2026-12-07",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza el viaje de la señorita Paola Alejandra Alvarado Silva, Analista de Investigación Económica I del Departamento de Investigación Económica de la Gerencia de Estudios Económicos de la SBS, a la ciudad de Frankfurt, República Federal de Alemania, del 08 al 12 de diciembre de 2026, para presentar un documento de trabajo en el NGFS Expert Network on Research & Workstream Scenario Joint Research Workshop del 10 de diciembre de 2026. Pasaje aéreo US$ 2 031,04 y viáticos US$ 1 620,00, con cargo al Presupuesto 2026 de la SBS. Debe presentar un informe dentro de los 10 días hábiles siguientes a su reincorporación."
-  },
   "2581856-1": {
    "fecha": "2026-12-10",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "La SBS autoriza la difusión en consulta pública, en su Sede Digital (www.sbs.gob.pe), del proyecto que modifica el Reglamento para la Supervisión Consolidada de los Conglomerados Financieros y Mixtos, aprobado por Resolución SBS N° 11823-2010. El proyecto incorpora requerimientos de exposiciones del grupo consolidable del sistema de seguros en instrumentos de capital o deuda subordinada en empresas del sector real y precisa el tratamiento de utilidades computables; también modifica el Anexo 14-A. Los comentarios pueden remitirse en 15 días calendario desde el día siguiente a la publicación en El Peruano."
-  },
-  "2582044-2": {
-   "fecha": "2026-12-07",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Da por concluida la designación de GASPAR HUMBERTO MORAN FLORES como Jefe del Instituto Nacional de Estadística e Informática - INEI. Designa temporalmente en ese puesto al servidor EDUARDO CANCIO CORILLA BAQUERIZO, en adición a sus funciones y en tanto se designe al titular. No se indica una fecha de inicio de vigencia en el texto."
   },
   "2582056-1": {
    "fecha": "2026-12-08",
@@ -618,6 +606,12 @@
    "nota": "",
    "resumen": "La Resolución N° 000092-2026-PE/OSIPTEL designa a partir del 17 de diciembre de 2026 a la señora Jessica Miluska Tarazona Silva en el puesto de Ejecutivo(a) de Cultura, Clima y Comunicación interna de la Oficina de Recursos Humanos del OSIPTEL, código CA40162. Sus derechos y obligaciones se rigen por la Ley N° 30057 y su reglamento, y se encarga la notificación y publicación."
   },
+  "2584191-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Delega en el/la Director(a) de Planeamiento, Presupuesto y Modernización del OSIPTEL, durante el Ejercicio Fiscal 2027, la facultad del Titular del Pliego 019 para aprobar las modificaciones presupuestarias en el Nivel Funcional Programático, incluidos sus anexos. Dicho funcionario debe informar trimestralmente a la Presidencia Ejecutiva sobre los actos realizados con la delegación."
+  },
   "2584231-1": {
    "fecha": "2026-12-17",
    "modelo": "claude-haiku-5-5",
@@ -654,6 +648,12 @@
    "nota": "",
    "resumen": "La Resolución Ministerial N° 560-2026-EF/52 aprueba la Cuarta Adenda al Contrato de Fideicomiso de Administración de Garantías del Programa Impulso Empresarial MYPE - IMPULSO MYPERU, para implementar el Decreto de Urgencia N° 015-2026 sobre reprogramaciones de créditos MYPE por el Fenómeno El Niño. Autoriza a los directores generales de la Dirección General del Tesoro Público y de la Dirección General de Mercados Financieros y Previsional Privado a suscribirla; el texto de la adenda está en un Anexo que no se incluye."
   },
+  "2584578-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa al señor LUIS ANTONIO GARCIA DIAZ en el puesto de Jefe de Evaluación de Impacto de la Oficina de Evaluación de Impacto de la Oficina General de Evaluación de Impacto y Estudios Económicos del Ministerio de la Producción. Dispone que el servidor presente su Declaración Jurada de Ingresos, Bienes y Rentas y su Declaración Jurada de Intereses conforme a la normativa vigente."
+  },
   "2584593-1": {
    "fecha": "2026-12-17",
    "modelo": "claude-haiku-5-5",
@@ -677,6 +677,102 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Designa al Técnico 1º EP FREDY CHAPPA ROJAS como Asistente en la Sección Logística - Seguridad de Instalaciones, dependiente de la Subsecretaría de Servicios Administrativos y Conferencias (SSAC) de la Secretaría de la Junta Interamericana de Defensa ante la OEA, en Washington D.C., del 16 de diciembre de 2026 al 15 de diciembre de 2028, a órdenes del Ministerio de Relaciones Exteriores. El Ministerio de Defensa puede variar las fechas sin incrementar los días ni cambiar el objeto de la designación."
+  },
+  "2584668-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa al señor WILLBER PEREIRA ARENAS en el cargo de Director de Órgano Desconcentrado de la Dirección Desconcentrada de Cultura de Apurímac del Ministerio de Cultura, cargo calificado como de confianza."
+  },
+  "2584695-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución Viceministerial N° 024-2026-EF/15.01 aprueba los precios de referencia y derechos variables adicionales del Decreto Supremo N° 115-2001-EF, basados en cotizaciones del 1 al 30 de noviembre de 2026. En US$ por T.M.: Maíz, precio de referencia 217 y derecho 0; Azúcar, 507 y 24; Arroz, 596 y 32 (arroz cáscara) o 46 (arroz pilado); Leche entera en polvo, 3 699 y 0."
+  },
+  "2584863-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba las Disposiciones extraordinarias en materia de regulación económica para las empresas prestadoras de agua potable y saneamiento en el marco del fenómeno de El Niño 2026-2027. Establecen ampliación de plazo de hasta 120 días hábiles para solicitar la revisión periódica, suspensión de incrementos tarifarios y un procedimiento de revisión excepcional. También incorpora disposiciones complementarias a las de fiscalización aprobadas por la RCD 048-2026-SUNASS-CD. Entra en vigencia al día siguiente de su publicación."
+  },
+  "2584889-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución de Presidencia N° 002-2026-EF/30.01 designa, por tres años, a CPC Alex Richard Cuzcano Cuzcano como representante titular y a CPC Dora Amalia Mayta Huiza como representante alterna de la Junta de Decanos de Colegios de Contadores Públicos del Perú ante el Consejo Normativo de Contabilidad. La resolución es firmada por Óscar Núñez del Arco Mendoza, Presidente del Consejo Normativo de Contabilidad."
+  },
+  "2584899-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje en comisión de servicios del Ministro de Relaciones Exteriores, Alfonso Carlos Espá y Garcés-Alvear, a Greenville y Atlanta (Estados Unidos de América), del 17 al 20 de diciembre de 2026, para visitar instalaciones de producción del F-16 y reunirse con la comunidad peruana en Atlanta. Pasajes aéreos: USD 3,189.97; viáticos parciales: USD 308.00 (Greenville, 1 día), USD 1,188.00 (Atlanta, 1+1 días según el detalle), total viáticos USD 440.00 con cargo al pliego del Ministerio de Relaciones Exteriores. Los alimentos en Greenville el 18 de diciembre los asume Lockheed Martin. Encarga el Despacho de Relaciones Exteriores al Presidente del Consejo de Ministros, Luis Fernando Galarreta Velarde, desde el 17 de diciembre de 2026."
+  },
+  "2584920-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje en comisión de servicios de los inspectores de la Dirección General de Aeronáutica Civil WALTER CORTEZ ULLOA y TONY CRUZ VILCARROMERO a Miami, Estados Unidos de América, del 18 al 20 de diciembre de 2026, por interés institucional, para la inspección técnica por renovación del certificado de aeronavegabilidad de la aeronave DC8-73F, matrícula OB2231P, solicitada por SKY BUS S.A.C. Los gastos, incluidos viáticos de US$ 1,320.00 por inspector según el anexo, los cubre SKY BUS S.A.C. mediante constancias de pago de tasas. El texto no indica monto de pasajes. Informe en quince días calendario."
+  },
+  "2584998-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje en comisión de servicios del Embajador Roberto Rafael Max Rodríguez Arnillas, Director General de América, a Greenville, Estados Unidos de América, del 17 al 20 de diciembre de 2026, para acompañar al Ministro de Relaciones Exteriores en actividades de seguridad y defensa, incluida la visita a instalaciones de producción del F-16. Pasajes aéreos clase económica por USD 2,386.72 y viáticos según el cuadro (308.00, 1188.00 y 440.00 USD, 1+1 días), con cargo al Ministerio de Relaciones Exteriores; la alimentación del 18 de diciembre en Greenville la asume Lockheed Martin. Informe y rendición de cuentas en quince días calendario."
+  },
+  "2584999-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Acepta la renuncia de Maritza Ivonne Canales Martínez al cargo de Ministra de Estado en el Despacho de Desarrollo e Inclusión Social. La norma no indica una fecha de efectos distinta a la de su emisión, y no se agradece en el texto más allá de los servicios prestados a la Nación."
+  },
+  "2584999-2": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Nombra a Martha Lupe Moyano Delgado como Ministra de Estado en el Despacho de Desarrollo e Inclusión Social. Dispone que su declaración jurada se publique en la página web de la Presidencia del Consejo de Ministros en la fecha de publicación de la resolución."
+  },
+  "2585000-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba el nuevo Monto Único Consolidado (MUC) para servidores del régimen del Decreto Legislativo N° 276 de los grupos Funcionario, Profesional, Técnico y Auxiliar de entidades del Gobierno Nacional y gobiernos regionales, con montos por nivel desde S/ 1 489,00 (SAF) hasta S/ 1 875,00 (F-8). Rige desde el 1 de enero de 2027 y se financia con presupuesto institucional. Deroga el Decreto Supremo N° 328-2025-EF."
+  },
+  "2585000-2": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Supremo N° 295-2026-EF aprueba nuevos montos de la Escala Base del Incentivo Único - CAFAE para servidores y funcionarios del régimen del Decreto Legislativo N° 276 de entidades del Gobierno Nacional y gobiernos regionales: Funcionario S/ 665,00; Profesional S/ 535,00; Técnico S/ 475,00; Auxiliar S/ 455,00. Rige desde el 1 de enero de 2027, se financia con el presupuesto institucional de las entidades sin recursos adicionales del Tesoro Público y deroga el Decreto Supremo N° 003-2022-EF."
+  },
+  "2585001-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Declara el Estado de Emergencia en el distrito de Ascensión, provincia y departamento de Huancavelica, por desastre ante impacto de daños ocasionado por deslizamiento, por 60 días calendario, para medidas de respuesta y rehabilitación. Las acciones las ejecutan el Gobierno Regional de Huancavelica y los gobiernos locales, con coordinación del INDECI y participación de varios ministerios. Los bienes y servicios de donación se rigen por la Ley N° 30498 y el financiamiento se hace con presupuesto institucional sin recursos adicionales del Tesoro Público."
+  },
+  "2585002-1": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Modifica los artículos 1, 2, 3 y 4 e incorpora los artículos 1-A, 6, 7, 8, 9 y 10 a la Ley N° 31071 de compras estatales de alimentos de la agricultura familiar, para optimizar su régimen especial de contratación y fortalecer los servicios de articulación comercial de Agromercado. Establece que las entidades públicas deben adquirir no menos del 30% de alimentos de consumo humano de la agricultura familiar, exime del RNP a los productores y regula sanciones, solución de controversias y apoyo de Agromercado. Deroga la Primera Disposición Complementaria Final de la Ley N° 31872. Financiamiento con presupuesto institucional sin recursos adicionales del Tesoro Público."
+  },
+  "2585002-3": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Supremo N° 296-2026-EF autoriza en el Presupuesto del Sector Público 2026, a favor del Ministerio de Desarrollo e Inclusión Social (MIDIS), para el Bono Extraordinario FEN: un crédito suplementario de S/ 300 000 000,00 a la Reserva de Contingencia del MEF (fuente Recursos por Operaciones Oficiales de Crédito); una transferencia de partidas de S/ 300 000 000,00 desde esa Reserva al MIDIS (Pliego 040, Programa Nacional de Asistencia Solidaria Pensión 65); y un crédito suplementario de S/ 238 170 400,00 con Recursos Ordinarios a favor del MIDIS. Los recursos no pueden destinarse a fines distintos."
+  },
+  "2585002-4": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Supremo N° 297-2026-EF aprueba una operación de endeudamiento externo con el Banco Interamericano de Desarrollo hasta por US$ 50 000 000,00 para financiar parcialmente el Programa de Inversión Mejora de la Calidad de los Servicios de Primera Infancia en el Perú (CUI 2703604), ejecutado por el MIDIS a través del Programa Nacional Cuna Más y del Fondo de Cooperación para el Desarrollo Social. Establece 22 cuotas de amortización desde 2032 hasta 2042, tasa basada en SOFR más un margen, comisiones y facilidades de conversión, y el servicio de deuda lo atiende el MEF."
+  },
+  "2585002-5": {
+   "fecha": "2026-12-18",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución Suprema N° 047-2026-EF da por concluida la designación del señor Germán Alfredo Boza Pró como Presidente Ejecutivo del Banco de la Nación, agradeciéndole sus servicios, y encarga el puesto al señor Erick Wilfredo Lahura Serrano hasta que se designe a su titular. El texto no indica una fecha desde la que rige."
   }
  }
 }
