@@ -1,46 +1,10 @@
 {
  "resumenes": {
-  "2581856-1": {
-   "fecha": "2026-12-10",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La SBS autoriza la difusión en consulta pública, en su Sede Digital (www.sbs.gob.pe), del proyecto que modifica el Reglamento para la Supervisión Consolidada de los Conglomerados Financieros y Mixtos, aprobado por Resolución SBS N° 11823-2010. El proyecto incorpora requerimientos de exposiciones del grupo consolidable del sistema de seguros en instrumentos de capital o deuda subordinada en empresas del sector real y precisa el tratamiento de utilidades computables; también modifica el Anexo 14-A. Los comentarios pueden remitirse en 15 días calendario desde el día siguiente a la publicación en El Peruano."
-  },
   "2582256-1": {
    "fecha": "2026-12-11",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Resolución SBS 02903-2026 que modifica el artículo 2 del Reglamento General de las Cooperativas de Ahorro y Crédito No Autorizadas a Captar Recursos del Público (Coopac) sobre constitución, reorganización y flexibilización temporal de parámetros regulatorios, con plazos y requisitos de información. Incorpora los procedimientos 223 y 224 en el TUPA de la SBS. Entra en vigencia al día siguiente de su publicación en El Peruano."
-  },
-  "2582400-1": {
-   "fecha": "2026-12-10",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Contraloría General da por terminadas, desde el día siguiente a su publicación en El Peruano, las designaciones como Jefe del Órgano de Control Institucional de tres entidades del ámbito de la Subgerencia de Control del Sector Agricultura y Ambiente: Marco Antonio Cuadros Gamboa (Programa Subsectorial de Irrigaciones - PSI), Carlos Alberto Satalaya Rengifo (SERNANP) y Jéssica Milena Rodríguez Guillén (SENAMHI). La medida se sustenta en la reconfiguración de jefaturas de los OCI, conforme al literal d) del numeral 7.1.3.2 de la Directiva de los OCI."
-  },
-  "2582401-1": {
-   "fecha": "2026-12-10",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Contraloría General da por terminadas, desde el día siguiente a su publicación en El Peruano, las designaciones como Jefe/a del Órgano de Control Institucional de veinte entidades de los sectores Seguridad Interna y Externa, Social y Cultura, Justicia, Político y Electoral, Económico y Financiero, y Productivo y Trabajo, entre ellas DINI, INDECI, INDECOPI, ONPE, SBS, SUNAFIL y PETROPERU. Las personas cuyo cese se dispone figuran en el artículo 1 de la resolución. La medida se sustenta en la reconfiguración de jefaturas de los OCI, conforme al literal d) del numeral 7.1.3.2 de la Directiva de los OCI."
-  },
-  "2582402-1": {
-   "fecha": "2026-12-10",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Contraloría General da por terminadas, desde el día siguiente a su publicación en El Peruano, las designaciones como Jefe/a del Órgano de Control Institucional de dieciséis entidades del ámbito de la Gerencia de Control de Servicios Públicos Básicos, entre ellas universidades nacionales, hospitales, SEDAPAL, SENCICO, COFOPRI y Fondo Mivivienda S.A. Las personas cuyo cese se dispone figuran en el artículo 1 de la resolución. La medida se sustenta en la reconfiguración de jefaturas de los OCI, conforme al literal d) del numeral 7.1.3.2 de la Directiva de los OCI."
-  },
-  "2582403-1": {
-   "fecha": "2026-12-10",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Contraloría General da por terminada la designación de Jimmy Joe Puell Baras como Jefe del Órgano de Control Institucional de la Municipalidad Distrital de Nueva Cajamarca, entidad bajo el ámbito de la Gerencia Regional de Control de San Martín. Su efectividad rige desde el día siguiente a la publicación en El Peruano, sin perjuicio de la entrega y recepción de cargo. La medida se sustenta en la reconfiguración de jefaturas de los OCI, conforme al literal d) del numeral 7.1.3.2 de la Directiva de los OCI."
-  },
-  "2582404-1": {
-   "fecha": "2026-12-10",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La Contraloría General da por terminada la designación de Jorge Alexander Quezada Varas como Jefe del Órgano de Control Institucional de la Municipalidad Distrital El Porvenir - Trujillo, entidad bajo el ámbito de la Gerencia Regional de Control de La Libertad. Su efectividad rige desde el día siguiente a la publicación en El Peruano, sin perjuicio de la entrega y recepción de cargo. La medida se sustenta en la reconfiguración de jefaturas de los OCI, conforme al literal d) del numeral 7.1.3.2 de la Directiva de los OCI."
   },
   "2582430-1": {
    "fecha": "2026-12-11",
@@ -630,6 +594,12 @@
    "nota": "",
    "resumen": "Resolución Suprema N° 047-2026-EF da por concluida la designación del señor Germán Alfredo Boza Pró como Presidente Ejecutivo del Banco de la Nación, agradeciéndole sus servicios, y encarga el puesto al señor Erick Wilfredo Lahura Serrano hasta que se designe a su titular. El texto no indica una fecha desde la que rige."
   },
+  "2585027-1": {
+   "fecha": "2026-12-21",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La SBS sustituye los párrafos 52.4 y 52.5 del artículo 52 del Reglamento General de las Cooperativas de Ahorro y Crédito No Autorizadas a Captar Recursos del Público, sobre el reporte de apertura, traslado, conversión o cierre de oficinas y el inventario de oficinas en funcionamiento. Asimismo, modifica los Anexos 2 y 3 de ese Reglamento y los Manuales de Contabilidad de Nivel 1, 2 y 3, incorporando el Anexo 10-A 'Resultados por Oficinas' con periodicidades y plazos de presentación según el nivel de cada Coopac. Entra en vigencia al día siguiente de su publicación."
+  },
   "2585152-1": {
    "fecha": "2026-12-20",
    "modelo": "claude-haiku-5-5",
@@ -648,11 +618,23 @@
    "nota": "",
    "resumen": "Da por concluida, al 31 de diciembre de 2026, la encargatura de las funciones de Director de la Institución Educativa Pública Liceo Naval Almirante Guise conferida a Luis Antonio Alemán Nakamine, Viceministro de Gestión Institucional, mediante la RM 576-2026-MINEDU. Designa a César Ernesto Alfredo Ruiz de Somocurcio Ruiz de Somocurcio como Director de dicha institución educativa a partir del 1 de enero de 2027, con carácter temporal hasta el 31 de diciembre de 2027, como responsable de la reorganización de la gestión educativa."
   },
+  "2585290-1": {
+   "fecha": "2026-12-21",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Mediante Resolución Ministerial N° 397-2026-TR se designa a la señora LUBY VANESSA TIMOTEO CHACMANA en el cargo de Coordinadora en Procesos de Selección y Contratos de la Oficina de Abastecimiento y Servicios Auxiliares de la Oficina General de Administración del Ministerio de Trabajo y Promoción del Empleo. El cargo se encontraba vacante; la norma no indica fecha desde la que rige la designación."
+  },
   "2585336-1": {
    "fecha": "2026-12-20",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Designa como responsables de atender las solicitudes de acceso a la información pública (FRASAI) al gerente de la Oficina de Archivo y Trámite Documentario, a los presidentes de las Juntas de Fiscales Superiores de los treinta y cuatro distritos fiscales y al jefe nacional del Instituto de Medicina Legal y Ciencias Forenses. Designa como FRASAI PRINCIPAL al gerente de la Oficina de Archivo y Trámite Documentario, deja sin efecto las RFN 2361-2013-MP-FN y 3867-2019-MP-FN, y tiene eficacia diferida desde el 4 de enero de 2027."
+  },
+  "2585369-1": {
+   "fecha": "2026-12-21",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La ATU aprueba mediante Resolución de Dirección de Integración de Transporte Urbano y Recaudo las dimensiones del largo y ancho de la identificación externa de las unidades vehiculares del Servicio Público de Transporte Especial en las modalidades de turístico y de trabajadores. Entra en vigencia el 1 de febrero de 2027 y se publica en el Diario Oficial El Peruano y en la sede digital de la ATU."
   },
   "2585385-1": {
    "fecha": "2026-12-19",
@@ -683,6 +665,18 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Autoriza una Transferencia de Partidas del Presupuesto del Sector Público para el Año Fiscal 2026 hasta por S/ 203 392 850,00 a favor de la Reserva de Contingencia del Ministerio de Economía y Finanzas, por la fuente Recursos Ordinarios. Los recursos provienen del presupuesto institucional de diversos pliegos del Gobierno Nacional (S/ 156 093 837,00), gobiernos regionales (S/ 47 282 713,00) y la Municipalidad Distrital de Inkawasi (S/ 16 300,00), conforme a la Décima Cuarta Disposición Complementaria Final de la Ley 32513. Los titulares de los pliegos habilitadores aprueban por resolución la desagregación de los recursos en cinco días calendario."
+  },
+  "2585414-1": {
+   "fecha": "2026-12-21",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Mediante Resolución Suprema N° 047-2026-EM se acepta la renuncia del señor Luis Enrique Santillán Cervantes al puesto de Viceministro de Electricidad del Ministerio de Energía y Minas, designado por Resolución Suprema N° 024-2026-EM. La norma no indica fecha desde la que rige la aceptación."
+  },
+  "2585414-2": {
+   "fecha": "2026-12-21",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Mediante Resolución Suprema N° 048-2026-EM se designa al señor Osterman Bravo Valdivia en el puesto de Viceministro de Electricidad del Ministerio de Energía y Minas, puesto considerado de confianza. El considerando indica que el puesto se encuentra vacante; la norma no indica fecha desde la que rige la designación."
   }
  }
 }
