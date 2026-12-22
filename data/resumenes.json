@@ -1,35 +1,5 @@
 {
  "resumenes": {
-  "2582256-1": {
-   "fecha": "2026-12-11",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resolución SBS 02903-2026 que modifica el artículo 2 del Reglamento General de las Cooperativas de Ahorro y Crédito No Autorizadas a Captar Recursos del Público (Coopac) sobre constitución, reorganización y flexibilización temporal de parámetros regulatorios, con plazos y requisitos de información. Incorpora los procedimientos 223 y 224 en el TUPA de la SBS. Entra en vigencia al día siguiente de su publicación en El Peruano."
-  },
-  "2582430-1": {
-   "fecha": "2026-12-11",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resolución SBS 02912-2026 que autoriza la difusión en consulta pública, en la sede digital de la SBS, del proyecto de la 'Norma para el Registro de Accionistas, Directores, Gerentes y Principales Funcionarios - REDIR'. Los comentarios del público pueden remitirse en un plazo de quince (15) días calendario contados desde el día siguiente de la publicación en El Peruano."
-  },
-  "2582588-1": {
-   "fecha": "2026-12-11",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resolución Ministerial 391-2026-PCM que modifica los numerales 5.1, 5.1.2 y VII (Presupuesto) del Plan de Estrategia Publicitaria Institucional de la PCM - Año 2026. Incorpora S/ 6´079,309.00 para la compra de medios de una campaña multisectorial ante el Fenómeno El Niño 2026-2027, asignado al marco 'Acciones del Estado y expansión de la actividad económica', que pasa de S/ 6´255,629.08 a S/ 12´334,938.08, y el presupuesto total del Plan de S/ 18´250,000.00 a S/ 24´329,309.00."
-  },
-  "2582707-1": {
-   "fecha": "2026-12-11",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resolución Ministerial 712-2026-MTC/01.02 que autoriza el viaje en comisión de servicios de Freddy Ralf Guzmán Milla, inspector de la Dirección General de Aeronáutica Civil del MTC, a Toronto, Canadá, del 12 al 16 de diciembre de 2026, para una evaluación práctica en simulador de vuelo solicitada por AERO TRANSPORTE S.A. El texto indica viáticos de US$ 1 760.00 y señala que los gastos, incluidos los viáticos, son cubiertos por la empresa mediante los recibos de acotación 0015943 y 0015942. El texto no indica el monto de pasajes."
-  },
-  "2582749-1": {
-   "fecha": "2026-12-11",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Decreto Legislativo 1754, dictado con base en la Ley 32743, que modifica la Ley 32441 sobre Asociaciones Público Privadas y Proyectos en Activos. Modifica sus artículos 34, 52 y 59 y la Octava Disposición Complementaria Final, e incorpora una Vigésima Disposición Complementaria Final. Dispone que la entidad titular inicie la adquisición de predios y la liberación de interferencias, permite a Proinversión ejercer como titular del proyecto por delegación y establece que se financia con el presupuesto institucional de las entidades involucradas."
-  },
   "2582765-1": {
    "fecha": "2026-12-14",
    "modelo": "claude-haiku-5-5",
@@ -498,6 +468,12 @@
    "nota": "",
    "resumen": "Designa al Técnico 1º EP FREDY CHAPPA ROJAS como Asistente en la Sección Logística - Seguridad de Instalaciones, dependiente de la Subsecretaría de Servicios Administrativos y Conferencias (SSAC) de la Secretaría de la Junta Interamericana de Defensa ante la OEA, en Washington D.C., del 16 de diciembre de 2026 al 15 de diciembre de 2028, a órdenes del Ministerio de Relaciones Exteriores. El Ministerio de Defensa puede variar las fechas sin incrementar los días ni cambiar el objeto de la designación."
   },
+  "2584659-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 000441-2026-MC designa a la señora Ana Isabel Pari Morales en el cargo de Directora de Programa Sectorial IV de la Dirección General de Ciudadanía Intercultural del Ministerio de Cultura. El cargo está calificado como de confianza y estaba vacante. El texto no indica la fecha desde la que rige la designación."
+  },
   "2584668-1": {
    "fecha": "2026-12-18",
    "modelo": "claude-haiku-5-5",
@@ -624,6 +600,12 @@
    "nota": "",
    "resumen": "Mediante Resolución Ministerial N° 397-2026-TR se designa a la señora LUBY VANESSA TIMOTEO CHACMANA en el cargo de Coordinadora en Procesos de Selección y Contratos de la Oficina de Abastecimiento y Servicios Auxiliares de la Oficina General de Administración del Ministerio de Trabajo y Promoción del Empleo. El cargo se encontraba vacante; la norma no indica fecha desde la que rige la designación."
   },
+  "2585317-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución SBS N° 02967-2026 autoriza la difusión en consulta pública, en la sede digital de la SBS (www.sbs.gob.pe), del proyecto de norma que establece los lineamientos para la autorización de emisión en serie de instrumentos financieros. El público puede remitir comentarios y observaciones en un plazo de quince (15) días calendario, contados desde el día siguiente de la publicación de la resolución en El Peruano."
+  },
   "2585336-1": {
    "fecha": "2026-12-20",
    "modelo": "claude-haiku-5-5",
@@ -677,6 +659,198 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Mediante Resolución Suprema N° 048-2026-EM se designa al señor Osterman Bravo Valdivia en el puesto de Viceministro de Electricidad del Ministerio de Energía y Minas, puesto considerado de confianza. El considerando indica que el puesto se encuentra vacante; la norma no indica fecha desde la que rige la designación."
+  },
+  "2585466-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Contraloría N° 635-2026-CG designa al señor Carlos Elías Chumbiriza Tapia en el cargo de Jefe del Órgano de Control Institucional del Ministerio de Vivienda, Construcción y Saneamiento. La designación tiene efectividad a partir del día siguiente de su publicación en El Peruano, sin perjuicio de la entrega y recepción del cargo. Dispone además que el Ministerio proporcione los medios necesarios para la función de control."
+  },
+  "2585558-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa al señor SILVIO OSWALDO CAMPANA ZEGARRA como miembro del Directorio de la Sociedad de Beneficencia de Cusco, en representación del Ministerio de la Mujer y Poblaciones Vulnerables, conforme al Decreto Legislativo Nº 1411. La resolución no indica fecha de inicio de vigencia distinta a su publicación."
+  },
+  "2585564-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por concluida la designación del señor Guillermo Julio Miranda Hurtado como representante del Ministerio de Trabajo y Promoción del Empleo ante el CONAFOVICER, efectuada por la Resolución Ministerial Nº 314-2026-VIVIENDA, y designa en su reemplazo al señor Jaime Florencio Reyes Miranda como miembro del CONAFOVICER en representación de dicho ministerio. El texto no indica una fecha específica desde la que rige la medida."
+  },
+  "2585628-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Contraloría N° 636-2026-CG da por concluida, a partir del día siguiente de su publicación, la encargatura del señor Edmundo Alberto Guardia Yzaguirre en el cargo de Vocal del Tribunal Superior de Responsabilidades Administrativas de la Contraloría General de la República. La encargatura había sido dispuesta mediante Resolución de Contraloría N° 485-2026-CG del 11 de setiembre de 2026. La resolución también dispone acciones a cargo de las Gerencias de Capital Humano, Administración y Tecnologías de la Información y Gobierno Digital."
+  },
+  "2585679-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje al exterior, en comisión de servicio, del 26 al 30 de diciembre de 2026 a la ciudad de Madrid, Reino de España, del Comandante PNP CARLOS RODRIGO PERALTA DE LA PEÑA y del Suboficial Superior PNP WILLIAM LEONARDO MOSCOSO OLAYA, para recibir, custodiar y trasladar al ciudadano peruano MIGUEL ÁNGEL CASTAÑEDA SALAZAR en el marco de su extradición activa. Los gastos son cubiertos por la Unidad Ejecutora 002 de la PNP, Pliego 007 Ministerio del Interior: viáticos US$ 5 400,00 (2 personas x 5 días a US$ 540.00), pasajes aéreos del personal US$ 5 072,00 y pasaje aéreo de retorno del extraditable US$ 1 218,00."
+  },
+  "2585714-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Viceministerial N° 0012-2026-EF/11.01 aprueba el Cronograma Anual Mensualizado para el pago de remuneraciones y pensiones en la Administración Pública, y de las pensiones del Decreto Ley N° 19990 financiadas con presupuesto institucional de la ONP, a aplicarse durante el Año Fiscal 2027. Sus Anexos 01 y 02 aplican a las Unidades Ejecutoras de los Pliegos del Gobierno Nacional y Gobiernos Regionales, y el Anexo 03 a la Oficina de Normalización Previsional. El texto inicia con un encabezado de Decreto Supremo que no corresponde al cuerpo de la resolución."
+  },
+  "2585727-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje al exterior, en comisión de servicio, del 26 al 30 de diciembre de 2026 a la ciudad de Madrid, Reino de España, de los Suboficial Brigadier PNP TAYLOR CHRISTIAN CABALLERO ENCARNACION y Suboficial de Primera PNP MANUEL HIDALGO PANDURO, para recibir, custodiar y trasladar al ciudadano peruano RICARDO SEGUNDO PACORA BROCCA en el marco de su extradición activa. Pasajes aéreos de ida y retorno y viáticos del personal, y pasaje aéreo de retorno del extraditable, son cubiertos por la Unidad Ejecutora 002 de la PNP, Pliego 007 Ministerio del Interior: pasajes del personal US$ 5 072,00 (2 x US$ 2 536,00), pasaje del extraditable US$ 1 218,00 y viáticos US$ 5 400,00 (2 personas x 5 días a US$ 540,00)."
+  },
+  "2585792-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje del Comandante PNP CLEVER FERNANDO VIDAL DEL CARPIO, Edecán del Presidente del Consejo de Ministros, a la localidad de Extrema, provincia de Nicolás Suárez, departamento de Pando, Bolivia, el 22 de diciembre de 2026, para acompañar al Presidente del Consejo de Ministros en la inauguración del Módulo Temporal Fronterizo San Lorenzo (Perú) - Extrema (Bolivia). El traslado es terrestre desde Puerto Maldonado, con retorno el mismo día. Viáticos: US$ 370.00 por 1 día, total US$ 370.00, con cargo al presupuesto institucional de la Presidencia del Consejo de Ministros. Debe presentar un informe y rendir gastos en 15 días calendario."
+  },
+  "2585804-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a ALEJANDRO KOTZU MEJIA AGUILAR en el cargo de confianza de Subgerente de Unidad Orgánica de Línea de la Subgerencia de Normas de la Gerencia de Estudios y Normas de la Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías - SUTRAN, mediante Resolución D000116-2026-SUTRAN-CD del 21 de diciembre de 2026. El texto no indica una fecha de inicio distinta de su publicación."
+  },
+  "2585806-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa al señor RONALD POWER en el cargo de confianza de Subgerente de Unidad Orgánica de Línea de la Subgerencia de Supervisión Electrónica de la Gerencia de Supervisión y Fiscalización de la SUTRAN, mediante Resolución D000117-2026-SUTRAN-CD del 21 de diciembre de 2026. El texto no indica una fecha de inicio distinta de su publicación."
+  },
+  "2585807-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a la señora ROXANA ISABEL CABALLERO CURAY en el cargo de confianza de Asesora de Órgano de Asesoramiento de la Oficina de Planeamiento y Presupuesto de la SUTRAN, mediante Resolución D000118-2026-SUTRAN-CD del 21 de diciembre de 2026. El texto no indica una fecha de inicio distinta de su publicación."
+  },
+  "2585808-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa al señor PERCY ANTONIO PALOMINO MARÍN en el cargo de confianza de Asesor de Órgano de Línea de la Gerencia de Prevención de la SUTRAN, mediante Resolución D000119-2026-SUTRAN-CD del 21 de diciembre de 2026. El texto no indica una fecha de inicio distinta de su publicación."
+  },
+  "2585814-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Declara por 60 días calendario el Estado de Emergencia en los distritos de El Cenepa y Río Santiago, provincia de Condorcanqui, departamento de Amazonas, para hacer frente a la criminalidad y otras situaciones de violencia. La PNP mantiene el control del orden interno con apoyo de las Fuerzas Armadas. Restringe la inviolabilidad del domicilio, la libertad de tránsito, la libertad de reunión y la libertad y seguridad personales. Crea el Comando Unificado PNP-FFAA, el CCO y comités de apoyo, y establece medidas operativas contra la minería ilegal."
+  },
+  "2585814-2": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Suprema N° 342-2026-IN designa temporalmente a la señora Alicia Matutina Lopez Callirgos como Superintendente Nacional de MIGRACIONES, en adición a sus funciones de Gerente General, el 22 de diciembre de 2026 y mientras dure la ausencia del titular, señor Luis Fares Yunis Herrera. La ausencia se debe a un viaje autorizado por Resolución Ministerial N° 2004-2026-IN a Extrema, Bolivia, para un evento de inauguración del Módulo Temporal Fronterizo. El texto no indica montos de pasajes ni viáticos."
+  },
+  "2585816-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Modifica el Reglamento del Impuesto a las Embarcaciones de Recreo (Decreto Supremo N° 057-2005-EF) para adecuarlo a la Ley N° 32707, que lo denomina Impuesto a las Embarcaciones Náuticas. Establece una tasa de 3 % y un plazo de seis años, incorpora la no afectación de embarcaciones a vela menores a ocho metros y una depreciación anual de 10 % en la base imponible. Entra en vigor el 1 de enero de 2027."
+  },
+  "2585816-12": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Otorga licencia sin goce de haber a GUILLERMO SHINNO HUAMANI, Ministro de Estado en el Despacho de Energía y Minas, del 23 de diciembre de 2026 al 3 de enero de 2027, por motivos personales. Encarga el Despacho de Energía y Minas a JUAN CARLOS REQUEJO ALEMAN, Ministro de la Producción, del 23 al 28 de diciembre de 2026, y a ROGERS MARTIN VALENCIA ESPINOZA, Ministro de Comercio Exterior y Turismo, a partir del 29 de diciembre de 2026 mientras dure la ausencia del titular."
+  },
+  "2585816-13": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje en comisión de servicios de ALFONSO CARLOS ESPA Y GARCES-ALVEAR, Ministro de Estado en el Despacho de Relaciones Exteriores, a Extrema, provincia de Nicolás Suárez, Pando, Bolivia, el 22 de diciembre de 2026, para acompañar al Presidente del Consejo de Ministros en la inauguración del Módulo Temporal Fronterizo. El traslado es terrestre desde Puerto Maldonado, con retorno el mismo día. Viáticos: US$ 370.00 por 1 día, total US$ 370.00, cubiertos por el pliego del Ministerio de Relaciones Exteriores. Encarga el Despacho de Relaciones Exteriores a MARCO ANTONIO VINELLI RUIZ, Ministro de Desarrollo Agrario y Riego, desde el 22 de diciembre de 2026."
+  },
+  "2585816-14": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje de LUIS FERNANDO GALARRETA VELARDE, Presidente del Consejo de Ministros, a Extrema, provincia de Nicolás Suárez, Pando, Bolivia, el 22 de diciembre de 2026, para participar en la inauguración del Módulo Temporal Fronterizo, por delegación de la Presidenta de la República. El traslado es terrestre desde Puerto Maldonado, con retorno el mismo día. Encarga el Despacho de la Presidencia del Consejo de Ministros a RAFAEL JORGE BELAUNDE LLOSA, Ministro de Estado en el Despacho de Defensa, desde el 22 de diciembre de 2026 mientras dure la ausencia del titular. El texto no indica montos de pasajes ni viáticos."
+  },
+  "2585816-2": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba un incremento mensual de S/ 60,00 para servidores, directivos y funcionarios del régimen de la Ley N° 30057, Ley del Servicio Civil, con un tope de ingreso mensual total de S/ 15 600,00. Consolida los incrementos de los Decretos Supremos N° 311-2022-EF, 313-2023-EF, 265-2024-EF, 279-2024-EF y 327-2025-EF y el nuevo incremento bajo el concepto Incremento mensual Ley 30057, por S/ 365,21. El concepto es remunerativo, pensionable y se financia con presupuestos institucionales. Rige desde el 1 de enero de 2027 y deroga los extremos de aprobación de esos decretos."
+  },
+  "2585816-3": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba incrementos mensuales para servidores, directivos y funcionarios del régimen del Decreto Legislativo N° 1057 del Gobierno nacional y de los gobiernos regionales: S/ 153,00, S/ 125,00 o S/ 60,00 según el ingreso mensual sea menor o igual a S/ 2 364,19, mayor a S/ 2 364,19 y hasta S/ 4 364,19, o mayor a S/ 4 364,19. Consolida los incrementos bajo el concepto Incremento mensual CAS - GN y GR, con montos de S/ 517,19, S/ 489,19 y S/ 424,19 según tramos de ingreso. Tiene tope de S/ 15 600,00, rige desde el 1 de enero de 2027 y deroga los extremos de aprobación de decretos anteriores."
+  },
+  "2585816-4": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba un incremento mensual de S/ 125,00 para servidores, directivos y funcionarios del régimen del Decreto Legislativo N° 1057 de los gobiernos locales, con tope de S/ 15 600,00 en el ingreso mensual total. Consolida los incrementos bajo el concepto “Incremento mensual CAS - GL” por S/ 489,19, de naturaleza remunerativa y pensionable, vigente desde el 1 de enero de 2027, y deroga extremos de decretos supremos anteriores referidos al régimen 1057."
+  },
+  "2585816-5": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza una Transferencia de Partidas en el Año Fiscal 2026 hasta por S/ 270 000 000,00, con cargo a la Reserva de Contingencia del Ministerio de Economía y Finanzas, a favor del Ministerio del Interior. Los recursos financian los fines del Fondo Especial para la Seguridad Ciudadana, incluyendo las inversiones del artículo 8 de la Ley N° 32744, en fuente Recursos Ordinarios. Los titulares de pliego aprueban la desagregación programática por resolución en cinco días calendario."
+  },
+  "2585816-6": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza una Transferencia de Partidas en el Año Fiscal 2026 hasta por S/ 1 427 806,00, en fuente Recursos Ordinarios, del presupuesto institucional del Ministerio de Educación a favor de la Municipalidad Distrital de Layo. Los recursos financian la continuidad del proyecto de inversión con Código Único de Inversiones N° 2355273, “Mejoramiento y ampliación del servicio de educación primaria de la I.E. N 56134 en el centro poblado Urinsaya Ccollana, provincia de Canas - Cusco”, conforme a la Quinta Disposición Complementaria Final de la Ley N° 32618."
+  },
+  "2585816-7": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba el incremento mensual “Negociación colectiva centralizada 2026-2027” de S/ 125,00 para servidores del régimen del Decreto Legislativo N° 276 de los gobiernos locales, de los grupos funcionario, profesional, técnico y auxiliar, con tope de S/ 15 600,00. Consolida los incrementos bajo el concepto “Incremento mensual 276 - GL” con montos por nivel, vigente desde el 1 de enero de 2027, y regula la implementación de la estructura de ingresos con el MUC del Decreto Supremo N° 294-2026-EF."
+  },
+  "2585817-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Prorroga por 60 días calendario, a partir del 27 de diciembre de 2026, el Estado de Emergencia declarado por el D.S. N° 121-2026-PCM y prorrogado por el D.S. N° 143-2026-PCM en los distritos de Tambopata, Inambari, Las Piedras y Laberinto (provincia de Tambopata) y Madre de Dios y Huepetuhe (provincia de Manu), Madre de Dios. La Policía Nacional mantiene el control del orden interno con apoyo de las Fuerzas Armadas; se restringen derechos de inviolabilidad del domicilio, libertad de tránsito, reunión y libertad y seguridad personales."
+  },
+  "2585817-2": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Prorroga por 60 días calendario, a partir del 27 de diciembre de 2026, el Estado de Emergencia declarado por el D.S. N° 123-2026-PCM en Lima Metropolitana y la Provincia Constitucional del Callao, para hacer frente a la criminalidad y otras situaciones de violencia. La Policía Nacional mantiene el control del orden interno con apoyo de las Fuerzas Armadas; se restringen derechos de inviolabilidad del domicilio, libertad de tránsito, reunión y libertad y seguridad personales."
+  },
+  "2585817-3": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Prorroga por 60 días calendario, a partir del 27 de diciembre de 2026, el Estado de Emergencia declarado por el D.S. N° 120-2026-PCM en distritos de las provincias de Cajamarca, Cajabamba, Celendín, Hualgayoc, San Ignacio y Jaén (Cajamarca), por la persistencia de la minería ilegal y delitos conexos y otras situaciones de violencia. La Policía Nacional mantiene el control del orden interno con apoyo de las Fuerzas Armadas; se restringen derechos constitucionales de domicilio, tránsito, reunión y libertad y seguridad personales."
+  },
+  "2585817-4": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Prorroga por 60 días calendario, a partir del 4 de enero de 2027, el Estado de Emergencia declarado por el D.S. N° 125-2026-PCM y prorrogado por el D.S. N° 146-2026-PCM en distritos de Satipo (Junín), La Convención (Cusco) y La Mar (Ayacucho), por delitos como el tráfico ilícito de drogas y otras situaciones de violencia. Se excluyen de su ámbito los centros poblados Puerto Ocopa, Quiteni y Kiteni, y las franjas Eje Energético del Gas de Camisea y Corredor Operacional Fluvial-Terrestre del Ene, sujetas al D.S. N° 152-2026-PCM. El Comando Conjunto de las Fuerzas Armadas canaliza el apoyo a la Policía Nacional."
+  },
+  "2585817-5": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Prorroga por 60 días calendario, a partir del 4 de enero de 2027, el Estado de Emergencia declarado por el D.S. N° 126-2026-PCM y prorrogado por el D.S. N° 147-2026-PCM en distritos de Piura, Sullana y provincias de Paita y Talara (Piura), para hacer frente a la criminalidad y otras situaciones de violencia. La Policía Nacional mantiene el control del orden interno con apoyo de las Fuerzas Armadas."
+  },
+  "2585817-6": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba una operación de endeudamiento interno entre el MEF y el Banco de la Nación hasta por S/ 237 000 000,00 para financiar parcialmente dos proyectos de inversión del Ministerio de Defensa a través de la Marina de Guerra del Perú, con cargo al destino defensa nacional de la Ley N° 32515. Aprueba su refinanciación mediante un Bono Soberano con vida media no mayor de 10 años, con colocación y vigencia desde el 31 de marzo de 2029; el pago único de principal e intereses está previsto para esa misma fecha."
+  },
+  "2585818-1": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Permite, por única vez durante el año 2027, que las entidades con garantía nominal del artículo 159 de la Ley General de Aduanas que importen combustibles para consumo renueven dicha garantía con una nueva, aun con ejecuciones pendientes de honrar. El mismo tratamiento se aplica a otros bienes cuyo sector declare emergencia por el Fenómeno El Niño 2026-2027. Entra en vigor al día siguiente de su publicación."
+  },
+  "2585819-2": {
+   "fecha": "2026-12-22",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Modifica el literal c) del numeral 33.3 del artículo 33 del Reglamento del Decreto Legislativo N° 1565, aprobado por DS N° 023-2025-PCM. Fija que la aplicación obligatoria del AIR Ex Ante a las demás normas de carácter general de menor jerarquía será exigible desde el 1 de enero de 2029, en lugar de enero de 2027. El encabezado del texto menciona una prórroga de Estado de Emergencia en Madre de Dios, pero su parte dispositiva trata solo del AIR Ex Ante."
   }
  }
 }
