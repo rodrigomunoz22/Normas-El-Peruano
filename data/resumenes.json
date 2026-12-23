@@ -12,18 +12,6 @@
    "nota": "",
    "resumen": "Modifica el Plan de Inversiones en Transmisión 2025-2029, aprobado por Resolución 112-2024-OS/CD y reemplazado por Resolución 149-2024-OS/CD, en lo correspondiente al Área de Demanda 7, a partir de la solicitud de Luz del Sur S.A.A. Las modificaciones se detallan en la sección 6.4 del Informe Técnico 707-2026-GRT y se consolidarán posteriormente en una resolución complementaria. El texto no detalla en la parte resolutiva los elementos específicos incorporados o modificados."
   },
-  "2582882-1": {
-   "fecha": "2026-12-12",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Declara el sometimiento de la COOPERATIVA DE AHORRO Y CRÉDITO EL DORADO LTDA a Régimen de Intervención por pérdida total del capital social y de la reserva cooperativa, con patrimonio negativo de -S/ 326,727.98 al 31.10.2026. Designa como interventor principal a Alayn Frank Valer Ttito (DNI 42117020) y alterno a Aldo Mera Prada (DNI 46020686). Prohíbe, entre otros, iniciar cobros contra la cooperativa y constituir medidas cautelares sobre sus bienes, y dispone convocar a Asamblea General dentro de los diez días siguientes al inicio de la intervención."
-  },
-  "2583053-1": {
-   "fecha": "2026-12-12",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza el viaje en comisión de servicios de Alejandra Elizabeth Huamán Hidalgo (Jefa de Comisión), Víctor Rául Cabello Reynoso (Supervisor) y Claudia Joannelia Stefanie Moura Gonzales (Integrante) para una visita de control a las Oficinas Consulares de Sevilla y Madrid, Reino de España, por presuntas demoras en la atención a usuarios. El artículo 1 indica del 12 al 18 de diciembre de 2026, mientras la parte considerativa menciona del 14 al 18. Por participante: pasajes aéreos US$ 4,133.54, viáticos US$ 2,700.00 (5 días) y gastos de instalación US$ 1,080.00 (2 días), financiados con el Pliego 019: Contraloría General. No otorga exoneración de impuestos o derechos aduaneros."
-  },
   "2583058-1": {
    "fecha": "2026-12-14",
    "modelo": "claude-haiku-5-5",
@@ -41,12 +29,6 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Da por terminada, desde el día siguiente a su publicación, la designación del señor Henry Vladimir Luján Medina como Jefe del Órgano de Control Institucional de la Oficina de Normalización Previsional. La causa señalada es la culminación del período de designación, según el literal c) del numeral 7.1.3.2 de la Directiva de los OCI; su designación fue dispuesta por la Resolución de Contraloría N° 293-2021-CG."
-  },
-  "2583205-2": {
-   "fecha": "2026-12-12",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa a la señora VERÓNICA VIOLETA ROJAS MONTES como miembro del Consejo Directivo del Instituto Nacional de Calidad (INACAL) en representación del INDECOPI. El texto indica que la designación anterior, de GABRIELA ROSA GUTIERREZ HEMALA (RS N° 023-2021-PCM), culminó su período sin designación adicional. La resolución es refrendada por el Presidente del Consejo de Ministros, LUIS FERNANDO GALARRETA VELARDE."
   },
   "2583213-1": {
    "fecha": "2026-12-13",
@@ -666,6 +648,12 @@
    "nota": "",
    "resumen": "La Resolución de Contraloría N° 635-2026-CG designa al señor Carlos Elías Chumbiriza Tapia en el cargo de Jefe del Órgano de Control Institucional del Ministerio de Vivienda, Construcción y Saneamiento. La designación tiene efectividad a partir del día siguiente de su publicación en El Peruano, sin perjuicio de la entrega y recepción del cargo. Dispone además que el Ministerio proporcione los medios necesarios para la función de control."
   },
+  "2585505-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución SBS N° 02972-2026 autoriza la difusión en consulta pública, en la sede digital de la SBS, del proyecto que modifica el Reglamento de Participación de las Cajas Municipales de Ahorro y Crédito en la Ley que impulsa la inversión pública regional y local con participación del sector privado. El proyecto busca facilitar la participación de las CMAC en el mecanismo de Obras por Impuestos. Los comentarios se reciben en un plazo de quince días calendario desde el día siguiente a la publicación en El Peruano."
+  },
   "2585558-1": {
    "fecha": "2026-12-22",
    "modelo": "claude-haiku-5-5",
@@ -684,11 +672,23 @@
    "nota": "",
    "resumen": "La Resolución de Contraloría N° 636-2026-CG da por concluida, a partir del día siguiente de su publicación, la encargatura del señor Edmundo Alberto Guardia Yzaguirre en el cargo de Vocal del Tribunal Superior de Responsabilidades Administrativas de la Contraloría General de la República. La encargatura había sido dispuesta mediante Resolución de Contraloría N° 485-2026-CG del 11 de setiembre de 2026. La resolución también dispone acciones a cargo de las Gerencias de Capital Humano, Administración y Tecnologías de la Información y Gobierno Digital."
   },
+  "2585633-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución N° 000168-2026-CD/OSIPTEL aprueba el Mandato de Compartición de Infraestructura entre ESERSEC S.A.C. y Electro Sur Este S.A.A., en el marco de la Ley N° 29904. El mandato está contenido en un Anexo del Informe N° 268-2026-DPRC/OSIPTEL, que no figura en el texto. Entra en vigencia al día siguiente de su publicación en El Peruano."
+  },
   "2585679-1": {
    "fecha": "2026-12-22",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Autoriza el viaje al exterior, en comisión de servicio, del 26 al 30 de diciembre de 2026 a la ciudad de Madrid, Reino de España, del Comandante PNP CARLOS RODRIGO PERALTA DE LA PEÑA y del Suboficial Superior PNP WILLIAM LEONARDO MOSCOSO OLAYA, para recibir, custodiar y trasladar al ciudadano peruano MIGUEL ÁNGEL CASTAÑEDA SALAZAR en el marco de su extradición activa. Los gastos son cubiertos por la Unidad Ejecutora 002 de la PNP, Pliego 007 Ministerio del Interior: viáticos US$ 5 400,00 (2 personas x 5 días a US$ 540.00), pasajes aéreos del personal US$ 5 072,00 y pasaje aéreo de retorno del extraditable US$ 1 218,00."
+  },
+  "2585685-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución N° 000123-2026-PRE/INDECOPI formaliza la designación del señor Carlos Martín Ramírez Rodríguez como miembro de la Comisión de Dumping, Subsidios y Eliminación de Barreras Comerciales No Arancelarias del INDECOPI, según el Acuerdo N° 060-2026 del Consejo Directivo. La resolución está firmada por la Presidenta Ejecutiva, Milagros Doris Maravi Sumar. El texto no indica fecha de inicio de la designación."
   },
   "2585714-1": {
    "fecha": "2026-12-22",
@@ -702,17 +702,65 @@
    "nota": "",
    "resumen": "Autoriza el viaje al exterior, en comisión de servicio, del 26 al 30 de diciembre de 2026 a la ciudad de Madrid, Reino de España, de los Suboficial Brigadier PNP TAYLOR CHRISTIAN CABALLERO ENCARNACION y Suboficial de Primera PNP MANUEL HIDALGO PANDURO, para recibir, custodiar y trasladar al ciudadano peruano RICARDO SEGUNDO PACORA BROCCA en el marco de su extradición activa. Pasajes aéreos de ida y retorno y viáticos del personal, y pasaje aéreo de retorno del extraditable, son cubiertos por la Unidad Ejecutora 002 de la PNP, Pliego 007 Ministerio del Interior: pasajes del personal US$ 5 072,00 (2 x US$ 2 536,00), pasaje del extraditable US$ 1 218,00 y viáticos US$ 5 400,00 (2 personas x 5 días a US$ 540,00)."
   },
+  "2585729-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución N° 000176-2026-GEG/INDECOPI designa, con efectividad al 1 de enero de 2027, al señor Eric Camilo Gutiérrez Sáez como Asesor de la Gerencia General del INDECOPI (CAP 13, cargo de confianza). El texto no indica a quién reemplaza. Está firmada por la Gerente General, Verónica Violeta Rojas Montes."
+  },
+  "2585750-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa, a partir del día siguiente de la notificación de la resolución, a la señora Marissa Alicia Chávez Chávez en el cargo de confianza de Jefa del Órgano de Control Institucional del Ministerio de Trabajo y Promoción del Empleo. La acción de personal tiene efectividad desde el día siguiente de su publicación en El Peruano, sin perjuicio de la entrega y recepción del cargo."
+  },
+  "2585755-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa, a partir del día siguiente de la notificación de la resolución, al señor Raúl Carlos Ramírez Aguirre en el cargo de Jefe del Órgano de Control Institucional del Ministerio de Relaciones Exteriores. La acción de personal tiene efectividad desde el día siguiente de su publicación en El Peruano, sin perjuicio de la entrega y recepción del cargo."
+  },
+  "2585759-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa, a partir del día siguiente de la notificación de la resolución, al señor Carlos Augusto Morales Durand en el cargo de Jefe del Órgano de Control Institucional del Ministerio de Desarrollo e Inclusión Social. La acción de personal tiene efectividad desde el día siguiente de su publicación en El Peruano, sin perjuicio de la entrega y recepción del cargo."
+  },
+  "2585762-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por terminada, con eficacia anticipada al 18 de diciembre de 2026, la designación del señor Tomás Tello Benzaquen como Jefe del Órgano de Control Institucional de la Empresa Regional de Servicio Público de Electricidad del Norte S.A., siendo su último día en el cargo el 17 de diciembre de 2026. La medida se justifica en la reconfiguración de las jefaturas de los OCI, según el literal d) del numeral 7.1.3.2 de la Directiva de los OCI."
+  },
+  "2585781-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por terminadas las designaciones de Rosa Luz Sandoval Guzmán como Jefa del OCI del Seguro Social de Salud - ESSALUD y de Ximenna Marcela Chino Salas como Jefa del OCI de la Superintendencia Nacional de Salud. Designa a Ximenna Marcela Chino Salas como Jefa del OCI de ESSALUD, con efectividad desde el día siguiente de la publicación en El Peruano, por reconfiguración de las jefaturas de los OCI."
+  },
   "2585792-1": {
    "fecha": "2026-12-22",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Autoriza el viaje del Comandante PNP CLEVER FERNANDO VIDAL DEL CARPIO, Edecán del Presidente del Consejo de Ministros, a la localidad de Extrema, provincia de Nicolás Suárez, departamento de Pando, Bolivia, el 22 de diciembre de 2026, para acompañar al Presidente del Consejo de Ministros en la inauguración del Módulo Temporal Fronterizo San Lorenzo (Perú) - Extrema (Bolivia). El traslado es terrestre desde Puerto Maldonado, con retorno el mismo día. Viáticos: US$ 370.00 por 1 día, total US$ 370.00, con cargo al presupuesto institucional de la Presidencia del Consejo de Ministros. Debe presentar un informe y rendir gastos en 15 días calendario."
   },
+  "2585802-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Encarga al señor Felix Li Padilla el cargo de Vocal del Tribunal Superior de Responsabilidades Administrativas de la Contraloría General de la República, a partir del día siguiente de la publicación de la resolución. La medida se sustenta en el Reglamento del Procedimiento Administrativo Sancionador y rige hasta el nombramiento de vocales elegidos por concurso público de méritos."
+  },
   "2585804-1": {
    "fecha": "2026-12-22",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Designa a ALEJANDRO KOTZU MEJIA AGUILAR en el cargo de confianza de Subgerente de Unidad Orgánica de Línea de la Subgerencia de Normas de la Gerencia de Estudios y Normas de la Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías - SUTRAN, mediante Resolución D000116-2026-SUTRAN-CD del 21 de diciembre de 2026. El texto no indica una fecha de inicio distinta de su publicación."
+  },
+  "2585805-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por terminada la designación de la señora Claudia Andrea Cevallos Zamora como Jefa del Órgano de Control Institucional del Proyecto Especial Olmos Tinajones, con efectividad a partir del día siguiente de la publicación en el Diario Oficial El Peruano. El texto señala como motivo la reconfiguración de las jefaturas de algunos Órganos de Control Institucional, conforme al literal d) del numeral 7.1.3.2 de la Directiva N° 020-2020-CG/NORM."
   },
   "2585806-1": {
    "fecha": "2026-12-22",
@@ -851,6 +899,78 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Modifica el literal c) del numeral 33.3 del artículo 33 del Reglamento del Decreto Legislativo N° 1565, aprobado por DS N° 023-2025-PCM. Fija que la aplicación obligatoria del AIR Ex Ante a las demás normas de carácter general de menor jerarquía será exigible desde el 1 de enero de 2029, en lugar de enero de 2027. El encabezado del texto menciona una prórroga de Estado de Emergencia en Madre de Dios, pero su parte dispositiva trata solo del AIR Ex Ante."
+  },
+  "2585845-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a JUAN JOSE SERRANO HERRERA en el puesto de confianza de Director de Sanciones de la SUCAMEC, por vacancia del puesto. Rige desde la fecha de publicación; el texto no indica una fecha de inicio distinta. Firma el Superintendente Nacional, Eswin Alexander Manay Guerrero."
+  },
+  "2585846-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 455-2026-MINCETUR autoriza el viaje de la Viceministra de Comercio Exterior, Diana Sayuri Bayona Matsuda, a Extrema (Pando, Bolivia) el 22 de diciembre de 2026, para participar en la inauguración del Módulo Temporal Fronterizo Extrema – San Lorenzo. El texto indica que el viaje no irroga gastos por pasajes aéreos internacionales al MINCETUR. Los viáticos son US$ 370,00 por 1 día (total US$ 370,00), a cargo del Pliego 035. Se encargan las funciones del Despacho Viceministerial a Liz Blanca Chirinos Cuadros desde el 22 de diciembre de 2026."
+  },
+  "2585910-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 565-2026-EF/50 aprueba los índices de distribución de la regalía minera correspondientes al mes de noviembre de 2026, aplicables a gobiernos regionales, gobiernos locales y universidades nacionales beneficiados. Los índices figuran en un Anexo que no aparece en el texto entregado."
+  },
+  "2586011-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje en comisión de servicios a Roma, Italia, del 26 al 30 de diciembre de 2026, del Suboficial Superior PNP JOSE SEGUNDO TORRES GUERRA y del Suboficial de Segunda PNP JOSE CASTINALDO CARRASCO RUIZ, para ejecutar la extradición activa del ciudadano SERGIO IVÁN NOGUERA RAMOS. Pasajes aéreos de los efectivos US$ 2 812,00 (2 personas, total US$ 5 624,00); pasajes del extraditable US$ 1 473,00; viáticos US$ 540,00 por día (5 días, 2 personas, total US$ 5 400,00). Gastos con cargo a la UE 002 de la DEPF PNP, Pliego 007."
+  },
+  "2586104-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje en comisión de servicios a la Antártida, del 25 de diciembre de 2026 al 2 de febrero de 2027, de doce servidores del IMARPE para la ANTAR XXXIII: ROBERTO CARLOS QUESQUEN LIZA, KATHERINE ROSSANA NATIVIDAD HILARES, GABRIELA FAARESH CAZORLA CAZORLA, DANY MICHAEL ULLOA ESPEJO, CARLOS ALEXANDER VALDEZ MEGO, CARLOS JORGE PAULINO ROJAS, KEVIN JEFFERSON DIAZ RUIZ, YHORDAN GIANFRANCO VIZCARRA PIEROLA, JOSE ALEXIS HUAMANI GALINDO, MARIO MANUEL POLAR PEREZ, SARA REGINA PURCA CUICAPUSA y FEDERICO AUGUSTO VELAZCO CASTILLO. Pasajes aéreos (incluido TUUA) US$ 1 958,20 y viáticos US$ 1 480,00 (4 días a US$ 370,00 por día) por persona, con cargo al pliego 240 IMARPE."
+  },
+  "2586197-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a GISSELA MAGUIÑA SAN YEN MAN en el cargo de Directora General de Gobierno Interior de la Dirección General de Gobierno Interior del Despacho Viceministerial de Orden Interno del Ministerio del Interior, cargo que se encontraba vacante. El texto no indica fecha desde la que rige la designación."
+  },
+  "2586252-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba el Cuadro de Plazos de la Fase de Ejecución Presupuestaria para el Año Fiscal 2027 y los Clasificadores Presupuestarios 2027 (económico de ingresos y gastos, institucional, fuentes de financiamiento y rubros, y geográfico), dirigidos a pliegos del gobierno nacional, gobiernos regionales y locales. También deja sin efecto los lineamientos b) y c) de la R.D. N° 0004-2026-EF/50.01 y fija plazos de publicación y vigencia."
+  },
+  "2586261-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba la Enmienda al Contrato de Locación de Servicios suscrito el 09 de noviembre de 2026 entre la República del Perú y la firma Davis Polk & Wardwell LLP como asesor legal internacional, por una modificación del importe de honorarios. Autoriza a la Directora General del Tesoro Público a suscribirla en representación del MEF. El texto no indica el nuevo monto de los honorarios."
+  },
+  "2586278-1": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba un incremento mensual de S/ 125,00 para los servidores sujetos al régimen laboral especial de la Ley N° 31991 (Cuerpo de Guardaparques del Perú) y una nueva escala remunerativa, con remuneración bruta mensual de S/ 3 390,00 (Guardaparque Experto, nivel 3) y S/ 2 990,00 (Guardaparque, nivel 2). Deroga el D.S. N° 200-2025-EF y entra en vigencia el 1 de enero de 2027."
+  },
+  "2586278-2": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 por S/ 23 836 448,00, con cargo a la Reserva de Contingencia del MEF (Recursos Ordinarios), a favor del Gobierno Regional de San Martín. Los recursos financian la inversión con CUI N° 2454755 sobre mejoramiento de la transitabilidad del camino vecinal en San Martín y Picota, y no pueden destinarse a otros fines."
+  },
+  "2586278-3": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba un incremento mensual de S/ 150,00 para servidores, directivos y funcionarios del régimen del D. Leg. N° 728 de los gobiernos locales, con tope de S/ 15 600,00 en el ingreso mensual total. Consolida los incrementos anteriores bajo el concepto “Incremento mensual 728 - GL” por S/ 501,11 y deroga disposiciones de los D.S. N° 311-2022-EF, 313-2023-EF, 265-2024-EF, 279-2024-EF y 325-2025-EF. Rige desde el 1 de enero de 2027."
+  },
+  "2586278-5": {
+   "fecha": "2026-12-23",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por concluida la designación de CATY VASQUEZ ASENCIOS como Directora Ejecutiva del Programa Nacional de Asistencia Solidaria Pensión 65 del Ministerio de Desarrollo e Inclusión Social, dispuesta por la Resolución Suprema N° 020-2026-MIDIS. Encarga el puesto a VIRGINIA EMILIA LEIVA ALE, en adición a sus funciones de Jefa de Gabinete de Asesores del Despacho Ministerial, en tanto se designe a su titular. El texto no indica fecha de inicio de la medida."
   }
  }
 }
