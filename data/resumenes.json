@@ -1,41 +1,5 @@
 {
  "resumenes": {
-  "2582765-1": {
-   "fecha": "2026-12-14",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Resuelve el recurso de reconsideración de Pluz Energía Perú S.A.A. contra la Resolución 175-2026-OS/CD, que modificó el Plan de Inversiones en Transmisión 2025-2029 en el Área de Demanda 6. Declara fundados en parte los extremos 1, 4 y 6, que incluyen las conexiones en 60 kV de la SET Jorge Basadre con ajuste de recorrido y bajas de tramos, la no aprobación de la SET Quives 220/20 kV (se considera un nuevo alimentador) y hasta cuatro hilos de fibra óptica para el enlace de 220 kV. Declara infundados los extremos 2, 5 y 7, y fundados los extremos 3 y 8 sobre celdas en las SET Maranga, Huaral, Cusco y Mariátegui."
-  },
-  "2582770-1": {
-   "fecha": "2026-12-14",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Modifica el Plan de Inversiones en Transmisión 2025-2029, aprobado por Resolución 112-2024-OS/CD y reemplazado por Resolución 149-2024-OS/CD, en lo correspondiente al Área de Demanda 7, a partir de la solicitud de Luz del Sur S.A.A. Las modificaciones se detallan en la sección 6.4 del Informe Técnico 707-2026-GRT y se consolidarán posteriormente en una resolución complementaria. El texto no detalla en la parte resolutiva los elementos específicos incorporados o modificados."
-  },
-  "2583058-1": {
-   "fecha": "2026-12-14",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa a la señora Gabriela Sedano Barreto en el cargo de Jefa del Órgano de Control Institucional del Ministerio del Ambiente. La designación tiene efectividad desde el día siguiente de su publicación en el diario oficial El Peruano, sin perjuicio de la entrega y recepción del cargo. Dispone que el Ministerio del Ambiente proporcione los medios necesarios para el ejercicio de la función de control."
-  },
-  "2583222-1": {
-   "fecha": "2026-12-14",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa a la señora TALIA LISSETH RODRÍGUEZ PEÑA en el puesto de Jefa de la Oficina de Administración, con Código AIRHSP N° 000008, de la Autoridad de Transporte Urbano para Lima y Callao - ATU, a partir del 14 de diciembre de 2026. El puesto se encontraba vacante y es de confianza."
-  },
-  "2583223-1": {
-   "fecha": "2026-12-14",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa al señor JOSÉ LUIS ALOR ASTETE en el puesto de Ejecutivo de la Unidad de Abastecimiento de la Oficina de Administración, con Código AIRHSP N° 003934, de la Autoridad de Transporte Urbano para Lima y Callao - ATU, a partir del 14 de diciembre de 2026. El puesto se encontraba vacante y es de confianza."
-  },
-  "2583224-1": {
-   "fecha": "2026-12-14",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa al señor HARRY ARANIBAR ZAMBRANO en el puesto de Jefe de Gestión Documentaria y Archivo de la Oficina de Gestión Documentaria y Archivo de la Oficina General de Atención al Ciudadano del Ministerio de la Producción. Dispone que el servidor presente su Declaración Jurada de Ingresos, Bienes y Rentas y su Declaración Jurada de Intereses. El texto no indica la fecha desde la que rige la designación."
-  },
   "2583249-1": {
    "fecha": "2026-12-15",
    "modelo": "claude-haiku-5-5",
@@ -1044,6 +1008,12 @@
    "nota": "",
    "resumen": "Designa a la señora KATTIA DEL PILAR ROSARIO QUIROZ en el cargo de Ejecutiva Adjunta I (CAP - P N° 968), Nivel F-4, de la Dirección General de Intervenciones Estratégicas en Salud Pública del Ministerio de Salud. El cargo fue clasificado como de confianza mediante Resolución Directoral N° D001314-2026-OGGRH-MINSA. La norma no indica una fecha de inicio de la designación."
   },
+  "2586572-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución 000173-2026-CD/OSIPTEL aprueba la Norma que modifica el «Procedimiento de emisión de mandato para la liberación de interferencias asociadas a la prestación de servicios públicos de telecomunicaciones para la ejecución de obras de infraestructura», aprobado por la Resolución 000283-2023-CD/OSIPTEL. La modificación busca adecuarlo al marco legal vigente, incluidos los Decretos Legislativos 1726 y 1759. Encarga a la Oficina de Comunicaciones y Relaciones Institucionales su publicación en El Peruano y en la sede digital del Osiptel."
+  },
   "2586586-1": {
    "fecha": "2026-12-24",
    "modelo": "claude-haiku-5-5",
@@ -1181,6 +1151,90 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Resolución Suprema N° 351-2026-IN del Ministerio del Interior da por concluida la designación del señor Iván Demetrio Lozano Ruíz como Prefecto Regional de Ucayali, designado previamente por Resolución Suprema N° 053-2026-IN. En su reemplazo designa a la señora LALY LAZO GARCÍA en el mismo cargo. El texto no indica una fecha de inicio distinta a la de su expedición."
+  },
+  "2586753-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Cancela por causal de renuncia el título de notaria del distrito de Santiago de Chuco, Distrito Notarial de La Libertad, otorgado a Cynthia Lizbeth Labrin Pimentel, por la aceptación de su renuncia el 11 de noviembre de 2026. Asimismo, nombra a la misma persona notaria del distrito de Chiclayo, Distrito Notarial de Lambayeque, por haber ganado la plaza notarial N° 130101003 en el concurso público de méritos correspondiente."
+  },
+  "2586817-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje al exterior, en comisión de servicio, de personal de la Fuerza Aérea del Perú detallado en su Anexo, para participar en la Trigésima Tercera Expedición Científica del Perú a la Antártida (ANTAR XXXIII), en la Isla Rey Jorge, del 26 de diciembre de 2026 al 2 de marzo de 2027. Fija viáticos de US$ 111,000.00 en total, según los conceptos del artículo 3 (DIRMA US$ 9,620.00; GRUP8 US$ 56,980.00; GRUP3 US$ 44,400.00) y compensación extraordinaria de US$ 15,599.33 para el personal nombrado, con cargo al presupuesto institucional de la Fuerza Aérea del Perú."
+  },
+  "2586819-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Varía el período de la designación del Coronel FAP Guido Adolfo Castillo Perrigo como Asesor en la Secretaría de la Junta Interamericana de Defensa ante la OEA, en Washington D.C., al período del 29 de diciembre de 2026 al 28 de diciembre de 2028, y autoriza su viaje en comisión especial en el exterior, con salida el 28 de diciembre de 2026 y retorno el 29 de diciembre de 2028. Según el artículo 3, la Fuerza Aérea del Perú paga US$ 32,922.78 en total, que incluye pasaje aéreo de ida (US$ 10,500.30 para 5 personas), gastos de traslado (US$ 21,387.60) y compensación extraordinaria (US$ 1,034.88)."
+  },
+  "2586840-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Presidencia Ejecutiva 300-2026-ATU/PE autoriza a la ATU una transferencia financiera hasta por S/ 194,934.75 (Ciento Noventa y Cuatro Mil Novecientos Treinta y Cuatro y 75/100 Soles), correspondiente a la décima liquidación 2026, a favor de municipalidades distritales de Lima y del Callao con convenios de fiscalización del transporte terrestre de personas. Se financia con el Pliego 203, Partida de Gasto 2.4.1. Según su Anexo, la transferencia por municipalidad se detalla en 22 ítems."
+  },
+  "2586843-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Presidencia Ejecutiva 301-2026-ATU/PE autoriza a la ATU una transferencia financiera hasta por S/ 301,933.50 (Trescientos Un Mil Novecientos Treinta y Tres y 50/100 Soles), correspondiente a la undécima liquidación 2026, a favor de municipalidades distritales de Lima y del Callao con convenios de fiscalización del transporte terrestre de personas. Se financia con el Pliego 203, Partida de Gasto 2.4.1. Los recursos no pueden destinarse a fines distintos, y la Dirección de Fiscalización y Sanción monitorea su cumplimiento."
+  },
+  "2586856-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución 224-2026-OS/CD, del Consejo Directivo de Osinergmin, modifica el Valor Nuevo de Reemplazo de las Instalaciones de Distribución Eléctrica al 31 de diciembre de 2025, fijado por la Resolución 184-2026-OS/CD, como consecuencia de recursos de reconsideración. Los nuevos valores (miles S/) son: Luz del Sur 7 698 458.78; Electro Dunas 589 232.88; CVC Energía 114 394.81. Incorpora el Informe Técnico 753-2026-GRT/OS y dispone su publicación en El Peruano y en la web institucional."
+  },
+  "2586899-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Establece la Programación de Compromisos Anual (PCA) del Año Fiscal 2027 para los pliegos del Gobierno Nacional, gobiernos regionales y gobiernos locales, por S/ 245 981 323 138,00 en toda fuente de financiamiento. Los anexos detallan los montos por nivel de gobierno y pliego. Precisa que la PCA no convalida actos irregulares ni sustenta modificaciones presupuestarias funcionales programáticas, y que los pliegos deben prever ingresos de fuentes distintas a Recursos Ordinarios para sus compromisos."
+  },
+  "2586940-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba los \"Lineamientos para la elaboración del Estudio de Diagnóstico y Zonificación (EDZ)\", que como anexo forman parte de la resolución, y dispone su publicación en El Peruano y en la sede digital de la PCM. Se aplica a la elaboración del EDZ dentro del Sistema Nacional de Demarcación Territorial, que identifica acciones de demarcación territorial intradepartamentales de una provincia."
+  },
+  "2586944-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Dicta disposiciones del Sistema Nacional de Tesorería sobre los Recursos Directamente Recaudados de tasas, multas e ingresos no tributarios que perciban entidades desde el 1 de enero de 2027, los cuales se centralizan en la Cuenta Única del Tesoro Público. Regula también los ingresos percibidos hasta el 31 de diciembre de 2026, la devolución de Asignaciones Financieras Excepcionales conforme a la Tercera Disposición Complementaria Transitoria de la Ley N° 32750, y deroga la Directiva N° 0001-2022-EF/52.06 a partir del 1 de enero de 2027."
+  },
+  "2586951-2": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Suprema 019-2026-MIDAGRI designa temporalmente a Adriana Romo Quispe, actual Asesora de la Dirección Ejecutiva del SERFOR, para desempeñar las funciones de Directora Ejecutiva del SERFOR a partir del 04 de enero de 2027, en adición a sus funciones. La designación dura mientras el titular, Desiderio Erasmo Otarola Acevedo, esté ausente por descanso vacacional, que según el texto corresponde al 04 al 10 de enero de 2027. La norma es refrendada por el Ministro de Desarrollo Agrario y Riego."
+  },
+  "2586964-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Suprema 022-2026-PRODUCE da por concluida la encargatura de Renato Carol Guevara Carrasco, Asesor II del Despacho Viceministerial de Pesca y Acuicultura, en las funciones de Presidente Ejecutivo del IMARPE, encargada mediante la Resolución Suprema 012-2026-PRODUCE. Luego encarga esas mismas funciones al mismo señor Guevara Carrasco, en adición a sus funciones y hasta que se designe a su titular. El texto no indica la fecha desde la que rige."
+  },
+  "2586967-2": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza un Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 hasta por S/ 90 000 000,00, con cargo a Recursos Ordinarios, a favor del Ministerio de Salud (Pliego 011), para financiar la continuidad de la gestión y operatividad de sus Unidades Ejecutoras. Los recursos se destinan al gasto corriente de bienes y servicios y no pueden usarse para fines distintos. El Titular del pliego debe aprobar la desagregación programática en cinco días calendario."
+  },
+  "2586968-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje del Capitán de Fragata de la Marina de Guerra del Perú RAUL FERNANDO COELLO VEGA, Edecán del Presidente del Consejo de Ministros, a Palm Beach, Estados Unidos de América, del 29 al 30 de diciembre de 2026, para acompañar al Presidente del Consejo de Ministros. Los pasajes aéreos (US$ 404.27, incluida la TUUA) y los viáticos (US$ 440.00 por día, 1+1 días, total US$ 880.00) se cubren con cargo al presupuesto institucional de la PCM. Exonera de impuestos y derechos aduaneros no otorga derecho alguno, y exige un informe y rendición de gastos dentro de los 15 días calendario posteriores al viaje."
+  },
+  "2586975-1": {
+   "fecha": "2026-12-25",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje de LUIS FERNANDO GALARRETA VELARDE, Presidente del Consejo de Ministros, a Palm Beach, Estados Unidos de América, del 29 al 30 de diciembre de 2026, para participar en la Cena de Líderes del Escudo de las Américas, en representación de la Presidenta de la República. Los pasajes aéreos (US$ 404.27) y los viáticos (US$ 440.00 por día, 1+1 días, total US$ 880.00) se cubren con cargo al presupuesto institucional de la PCM. Encarga el Despacho de la Presidencia del Consejo de Ministros a RAFAEL JORGE BELAUNDE LLOSA, Ministro de Estado en el Despacho de Defensa, a partir del 29 de diciembre de 2026 y en tanto dure la ausencia del titular."
   }
  }
 }
