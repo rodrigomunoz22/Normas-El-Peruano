@@ -12,24 +12,6 @@
    "nota": "",
    "resumen": "La SBS sustituye los párrafos 52.4 y 52.5 del artículo 52 del Reglamento General de las Cooperativas de Ahorro y Crédito No Autorizadas a Captar Recursos del Público, sobre el reporte de apertura, traslado, conversión o cierre de oficinas y el inventario de oficinas en funcionamiento. Asimismo, modifica los Anexos 2 y 3 de ese Reglamento y los Manuales de Contabilidad de Nivel 1, 2 y 3, incorporando el Anexo 10-A 'Resultados por Oficinas' con periodicidades y plazos de presentación según el nivel de cada Coopac. Entra en vigencia al día siguiente de su publicación."
   },
-  "2585152-1": {
-   "fecha": "2026-12-20",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Da por terminada la designación de tres Jefes de Órganos de Control Institucional: Silvia Lisbeth Muchaypiña Angulo (Hospital Regional de Ica), Wilfredo Jorge Ramos Huaura (Municipalidad Provincial de Pisco) y Hugo Martin Padilla Estela (Dirección Regional de Salud Ica). La medida se sustenta en razones de necesidad del servicio o interés institucional de la Contraloría y tiene efectividad desde el día siguiente a la publicación de la resolución en El Peruano."
-  },
-  "2585156-1": {
-   "fecha": "2026-12-20",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Da por terminada la designación de tres Jefes de Órganos de Control Institucional: Noe Samuel Garcia Serna (Municipalidad Provincial de Pacasmayo), Dolores de Jesús Rimachi Cruz (Dirección Regional de Salud Amazonas) y Alirián Alevorith Valles Valles (Universidad Nacional de San Martín - Tarapoto). La medida se fundamenta en las renuncias presentadas por cada uno y tiene efectividad desde el día siguiente a la publicación de la resolución en El Peruano."
-  },
-  "2585287-1": {
-   "fecha": "2026-12-20",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Da por concluida, al 31 de diciembre de 2026, la encargatura de las funciones de Director de la Institución Educativa Pública Liceo Naval Almirante Guise conferida a Luis Antonio Alemán Nakamine, Viceministro de Gestión Institucional, mediante la RM 576-2026-MINEDU. Designa a César Ernesto Alfredo Ruiz de Somocurcio Ruiz de Somocurcio como Director de dicha institución educativa a partir del 1 de enero de 2027, con carácter temporal hasta el 31 de diciembre de 2027, como responsable de la reorganización de la gestión educativa."
-  },
   "2585290-1": {
    "fecha": "2026-12-21",
    "modelo": "claude-haiku-5-5",
@@ -42,29 +24,11 @@
    "nota": "",
    "resumen": "La Resolución SBS N° 02967-2026 autoriza la difusión en consulta pública, en la sede digital de la SBS (www.sbs.gob.pe), del proyecto de norma que establece los lineamientos para la autorización de emisión en serie de instrumentos financieros. El público puede remitir comentarios y observaciones en un plazo de quince (15) días calendario, contados desde el día siguiente de la publicación de la resolución en El Peruano."
   },
-  "2585336-1": {
-   "fecha": "2026-12-20",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Designa como responsables de atender las solicitudes de acceso a la información pública (FRASAI) al gerente de la Oficina de Archivo y Trámite Documentario, a los presidentes de las Juntas de Fiscales Superiores de los treinta y cuatro distritos fiscales y al jefe nacional del Instituto de Medicina Legal y Ciencias Forenses. Designa como FRASAI PRINCIPAL al gerente de la Oficina de Archivo y Trámite Documentario, deja sin efecto las RFN 2361-2013-MP-FN y 3867-2019-MP-FN, y tiene eficacia diferida desde el 4 de enero de 2027."
-  },
   "2585369-1": {
    "fecha": "2026-12-21",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "La ATU aprueba mediante Resolución de Dirección de Integración de Transporte Urbano y Recaudo las dimensiones del largo y ancho de la identificación externa de las unidades vehiculares del Servicio Público de Transporte Especial en las modalidades de turístico y de trabajadores. Entra en vigencia el 1 de febrero de 2027 y se publica en el Diario Oficial El Peruano y en la sede digital de la ATU."
-  },
-  "2585407-1": {
-   "fecha": "2026-12-20",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza el viaje al exterior, en comisión de servicio, del 20 al 23 de diciembre de 2026 a la Ciudad Autónoma de Buenos Aires, Argentina, de los Suboficiales Técnicos de Tercera PNP Rick Jheyson Ramal Alvarez y Eduardo Guerrero de la Cruz, para ejecutar la extradición activa del ciudadano peruano Leonardo Daniel Flores Beltrán. Los viáticos son de US$ 370,00 por 4 días por persona, con un total de US$ 2 960,00, con cargo a la Unidad Ejecutora 002 de la PNP, Pliego 007 M. del Interior; el texto indica que los pasajes aéreos son asumidos por el Poder Judicial. Los policías deben presentar un informe y rendir cuentas en quince días calendario tras su retorno."
-  },
-  "2585411-1": {
-   "fecha": "2026-12-20",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Autoriza una Transferencia de Partidas del Presupuesto del Sector Público para el Año Fiscal 2026 hasta por S/ 203 392 850,00 a favor de la Reserva de Contingencia del Ministerio de Economía y Finanzas, por la fuente Recursos Ordinarios. Los recursos provienen del presupuesto institucional de diversos pliegos del Gobierno Nacional (S/ 156 093 837,00), gobiernos regionales (S/ 47 282 713,00) y la Municipalidad Distrital de Inkawasi (S/ 16 300,00), conforme a la Décima Cuarta Disposición Complementaria Final de la Ley 32513. Los titulares de los pliegos habilitadores aprueban por resolución la desagregación de los recursos en cinco días calendario."
   },
   "2585414-1": {
    "fecha": "2026-12-21",
@@ -900,6 +864,18 @@
    "nota": "",
    "resumen": "Aprueba la Directiva de Disposiciones de Austeridad, Disciplina y Calidad en el Gasto Público y de Ingresos del Personal de la Sunass para el año fiscal 2027, con vigencia desde el 1 de enero de 2027 y de cumplimiento obligatorio para todas sus unidades de organización. Regula el ingreso de personal mediante concurso público para posiciones vacantes y presupuestadas del CPE, las modificaciones presupuestarias en partidas de personal, CAS, consultorías y publicidad, la adquisición de vehículos y las anulaciones en gastos de inversión."
   },
+  "2587242-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución de Intendencia General de Investigación e Innovación de la SMV que otorga a Carlos Antonio Adauto Barzola y a CAB Negocios E.I.R.L. la autorización de organización de la sociedad administradora de plataforma de financiamiento participativo financiero denominada MAUI Capital Sociedad Administradora de Plataforma de Financiamiento Participativo Financiero S.A.C., con participaciones de 1% y 99% respectivamente. La vigencia es improrrogable de un año desde la notificación y no faculta a realizar la actividad sin autorización de funcionamiento posterior."
+  },
+  "2587244-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución de Intendencia General de Investigación e Innovación de la SMV que rectifica dos errores materiales de la Resolución N° 01-2026-SMV/12.1: la identificación de la unidad que emite la resolución en su encabezamiento y la redacción del cuarto considerando, que pasa a decir «corresponde otorgar la autorización de organización solicitada». La resolución no altera el sentido de la decisión original."
+  },
   "2587299-1": {
    "fecha": "2026-12-29",
    "modelo": "claude-haiku-5-5",
@@ -1020,6 +996,18 @@
    "nota": "",
    "resumen": "Aprueba el Listado de entidades que podrán ser exceptuadas de la percepción del Impuesto General a las Ventas (IGV), a que se refiere el artículo 11 de la Ley N° 29173. El listado se publica en la sede digital del Ministerio de Economía y Finanzas y rige a partir del primer día calendario del mes siguiente a su publicación, según el texto, aplicable a enero de 2027."
   },
+  "2587420-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba medidas extraordinarias para la gestión de siniestros y continuidad de operaciones de las empresas de seguros, activables ante Estado de Emergencia o Emergencia Sectorial. Suspende plazos de aviso de siniestros, permite ampliar plazos de aclaración, admite medios simplificados de acreditación, facilita pagos de primas y pagos a cuenta, y flexibiliza oficinas. Además, permite comercializar seguros paramétricos por 120 días sin inscripción previa de pólizas."
+  },
+  "2587446-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Modifica el literal m) del numeral 2 del Anexo de la Norma sobre personas expuestas políticamente (PEP) aprobada por Resolución SBS N° 4349-2016, en materia de prevención del lavado de activos y financiamiento del terrorismo. Suprime la mención a candidatos a cargos de elección popular y mantiene como PEP a fundadores, miembros de órganos directivos, representantes legales, contador y tesorero de partidos políticos o alianzas electorales. Rige desde el día siguiente de su publicación."
+  },
   "2587451-1": {
    "fecha": "2026-12-30",
    "modelo": "claude-haiku-5-5",
@@ -1050,6 +1038,12 @@
    "nota": "",
    "resumen": "Aprueba la Directiva de Medidas de Austeridad, Disciplina y Calidad en el Gasto Público del OSIPTEL para el Ejercicio Fiscal 2027, de cumplimiento obligatorio para todas las Unidades Organizacionales y todo el personal del Pliego 019, con vigencia desde el 1 de enero de 2027. Regula personal (ingresos sujetos a la Ley 32750 y la Ley 30057 solo en puestos vacantes del CPE), modificaciones presupuestarias, bienes y servicios (viajes al exterior, telefonía móvil con tope de S/ 120.00 por equipo, vehículos) y gastos de inversión."
   },
+  "2587633-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución de Gerencia General del OSITRAN que delega en la Jefa de la Gerencia de Administración la aprobación de expedientes de contratación de determinados procedimientos de selección, la verificación de certificación de compradores públicos y la autorización de ampliación de plazo contractual; y en el Ejecutivo de la Jefatura de Logística y Control Patrimonial la notificación al contratista de la decisión sobre ampliación de plazo en 12 días hábiles. Las delegaciones rigen durante el Año Fiscal 2027, dejan sin efecto la Resolución de Gerencia General N° 0171-2025-GG-OSITRAN y entran en vigencia al día siguiente de su publicación."
+  },
   "2587680-1": {
    "fecha": "2026-12-30",
    "modelo": "claude-haiku-5-5",
@@ -1073,6 +1067,12 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Resolución Ministerial del MIMP que designa a la señora JULIA CAROLINA MORALES RAZURI en el cargo de confianza de Directora de Unidad Funcional de la Unidad de Promoción, Prevención y Capacitación del Programa Nacional de Servicios Especializados para Personas Adultas Mayores - GRATITUD del Ministerio de la Mujer y Poblaciones Vulnerables. El cargo se encontraba vacante."
+  },
+  "2587742-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución de la Sala Especializada en Eliminación de Barreras Burocráticas del INDECOPI que declara barrera burocrática ilegal la limitación de la Municipalidad Distrital de Madre de Dios que impedía remitir documentos por su mesa de partes virtual después de las 17:00 horas de un día hábil, bajo apercibimiento de considerarlos presentados el día hábil siguiente. El fundamento invoca el artículo 123 del TUO de la Ley 27444 y señala que la autonomía administrativa de la Municipalidad no se desconoce."
   },
   "2587752-1": {
    "fecha": "2026-12-30",
@@ -1157,6 +1157,210 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "El DS 327-2026-EF autoriza transferencias de partidas del Presupuesto 2026 con fuente Recursos Ordinarios: S/ 117 073 145,00 a favor de la Reserva de Contingencia del MEF con cargo a saldos de los Ministerios de Defensa, del Interior y de Desarrollo Agrario y Riego; y S/ 103 665 929,00 a favor de esos ministerios con cargo a la Reserva de Contingencia. Defensa recibe fondos para asignación por 25, 30 y 35 años de servicios, sepelio y luto, aguinaldos y cargas sociales; Interior para obligaciones financieras por compromisos internacionales; y Midagri para el Fenómeno El Niño 2026-2027 y el XVI Congreso Forestal Mundial 2028."
+  },
+  "2587847-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Designa a la señora LISSETTE VASQUEZ NOBLECILLA, Asesora del Despacho Ministerial, como representante titular, y al señor CESAR AUGUSTO CALMET DELGADO, Asesor del Despacho Ministerial, como representante alterno, del Ministerio del Ambiente ante el Consejo Directivo del SENACE. Deja sin efecto la Resolución Ministerial N° D000106-2026-MINAM-DM."
+  },
+  "2587894-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Modifica el Reglamento de Gestión de Activos y Pasivos para Empresas de Seguros (Resolución SBS N° 1660-2025). Para el ejercicio 2027 establece tratamiento diferenciado de límites de indicadores de duración y sensibilidad a tasas de interés para determinados grupos homogéneos, exceptúa a las reservas de seguros de vida con componente de ahorro y/o inversión, fija plazo de 30 días calendario tras cada trimestre para presentar anexos, y regula una medida complementaria con requerimiento de capital adicional. Rige desde el día siguiente de su publicación."
+  },
+  "2587929-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución Ministerial N° D000537-2026-MIDAGRI-DM designa a la señora Natalia Kelly Urbano Ramírez en el puesto de Jefa General de Gestión de Recursos Humanos de la Oficina General de Gestión de Recursos Humanos del Ministerio de Desarrollo Agrario y Riego, a partir del 01 de enero de 2027, por encontrarse vacante el puesto."
+  },
+  "2587996-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 575-2026-EF/43 aprueba la contratación, como proveedor único, del servicio de información financiera Bloomberg Terminal con Bloomberg Finance L.P., para la Dirección de Planificación Financiera, Análisis y Estrategia de la Dirección General del Tesoro Público. Autoriza al Jefe de la Oficina General de Administración a suscribir el contrato y dispone remitir la información de la contratación a la Comisión Bicameral y a la Contraloría dentro de 45 días hábiles."
+  },
+  "2587998-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución de Presidencia Ejecutiva de la ATU que dispone la prepublicación del proyecto de Resolución que aprueba el Reglamento del Servicio Público de Transporte Terrestre Ferroviario de Personas en Lima y Callao, sus anexos y su exposición de motivos, en la sede digital de la ATU y en El Peruano. Se otorga un plazo de treinta (30) días calendario para recibir comentarios, remitidos a la Dirección de Integración de Transporte Urbano y Recaudo o a normas@atu.gob.pe, y encarga a la Subdirección de Regulación su recepción y evaluación."
+  },
+  "2587999-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución Ministerial N° 860-2026-RE da término a la designación del señor Carlos Alberto Ormeño Calderón en el cargo de confianza de Asesor en la Secretaría General del Ministerio de Relaciones Exteriores, siendo el 31 de diciembre de 2026 su último día de desempeño de funciones en dicho cargo."
+  },
+  "2588004-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje al exterior, en comisión de servicio, del Teniente Primero ALBERTO ALFONSO PLASENCIA PLASENCIA (titular) y del Teniente Primero DIEGO AUGUSTO PACHECO FLORES (suplente), de la Marina de Guerra del Perú, para ser Oficial de Logística en el Regimiento de Logística de Combate N° 2 en Camp Lejeune, Carolina del Norte, EE.UU., del 1 de enero de 2027 al 31 de diciembre de 2028, con salida el 31 de diciembre de 2026 y retorno el 1 de enero de 2029. Los pagos se efectúan con cargo al Presupuesto Institucional de la Marina en el Año Fiscal 2027: pasajes aéreos US$ 10,060.85, gastos de traslado US$ 12,832.56, compensación extraordinaria US$ 76,995.36; total US$ 99,888.77."
+  },
+  "2588014-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución de Presidencia Ejecutiva del OECE que delega facultades en el Gerente General, el Jefe de la Oficina de Administración, el Jefe de la Oficina de Recursos Humanos y el Jefe de la Oficina de Tecnologías de la Información durante el Año Fiscal 2027, en materias presupuestarias, de contrataciones, contables, de tesorería, archivísticas, de defensa jurídica, de recursos humanos y de certificados digitales. Incluye también el deber de rendir cuentas trimestralmente y la publicación en la sede digital y en el portal de transparencia."
+  },
+  "2588019-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba medidas de austeridad, racionalidad, disciplina en el gasto y de ingreso de personal aplicables en la SBS para el ejercicio 2027, vigentes desde el 1 de enero de 2027. Incluye un incremento de hasta 5% adicional de plazas en el CIAP al cierre de 2027, restricción de publicidad y viajes al exterior solo para casos específicos (máximo dos personas por capacitación, pasajes en categoría económica). Las excepciones las aprueba el Titular, salvo las de viajes (Gerente Central de Administración)."
+  },
+  "2588122-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba la ejecución de la expropiación de un área de 113,500.45 m² (11.3500 ha) del inmueble con código 2501225-MOT-A1R-499, afectado por el proyecto de creación del servicio de protección en riberas del río Motupe en cinco distritos de Lambayeque, y aprueba su valor de tasación de S/ 294,315.70. Ordena consignar ese monto en el Banco de la Nación a favor de los sujetos pasivos, la inscripción del área a favor de la Autoridad Nacional de Infraestructura ante SUNARP y la desocupación en diez días hábiles."
+  },
+  "2588125-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución de Contraloría N° 673-2026-CG designa a la colaboradora Katterin Huasasquiche Huyhua en el cargo de Jefa del Órgano de Control Institucional del Organismo de Evaluación y Fiscalización Ambiental - OEFA. La designación rige desde el día siguiente de la notificación de la resolución, y la acción de personal tiene efectividad desde el día siguiente de su publicación en El Peruano, sin perjuicio de la entrega y recepción del cargo."
+  },
+  "2588133-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Supremo N° 326-2026-EF aprueba una nueva escala remunerativa para los servidores sujetos al régimen del Decreto Legislativo N° 728 de la SUNAT, con montos mínimos y máximos por nivel, desde D-7 Superintendente Nacional (S/ 28 000) hasta A-1 Auxiliar. Solo se reconoce la escala, una gratificación por Fiestas Patrias, una por Navidad y una bonificación por escolaridad, y se prohíben otros ingresos adicionales. Se financia con el presupuesto institucional de la SUNAT y deroga el Decreto Supremo N° 093-2012-EF."
+  },
+  "2588133-2": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Supremo N° 328-2026-EF aprueba una nueva escala remunerativa para los trabajadores bajo el régimen del Decreto Legislativo N° 728 del Instituto Peruano de Energía Nuclear (IPEN), con montos por grupo ocupacional y nivel, desde Directivo 6 (S/ 15 600,00) hasta Auxiliar 1 (S/ 3 100,00). Solo se reconoce la escala, una gratificación por Fiestas Patrias, una por Navidad y una bonificación por escolaridad, y se prohíben otros ingresos adicionales. Rige desde el 31 de diciembre de 2026, se financia con el presupuesto institucional del IPEN y deroga los Decretos Supremos N° 105-2001-EF y N° 151-2001-EF."
+  },
+  "2588133-3": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Supremo N° 329-2026-EF autoriza una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 hasta por S/ 11 211 900,00 (ONCE MILLONES DOSCIENTOS ONCE MIL NOVECIENTOS Y 00/100 SOLES), con fuente Recursos Ordinarios, del Ministerio de Educación a favor de los gobiernos regionales. Los fondos financian una bonificación extraordinaria de S/ 300,00 al personal administrativo sujeto al Decreto Legislativo N° 276 de instancias educativas indicadas, según la Ley N° 32744. El Ministerio de Educación monitorea el cumplimiento de los fines y los recursos no pueden destinarse a otros fines."
+  },
+  "2588133-4": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Supremo N° 330-2026-EF autoriza una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 hasta por S/ 32 176 083,00 (TREINTA Y DOS MILLONES CIENTO SETENTA Y SEIS MIL OCHENTA Y TRES Y 00/100 SOLES), con fuente Recursos Ordinarios, del Ministerio de Educación a favor de diversos gobiernos locales. Los fondos financian la continuidad de la ejecución de quince proyectos de inversión en infraestructura educativa. Los detalles por pliego se encuentran en los Anexos I y II, publicados en las sedes digitales del Ministerio de Educación y del Ministerio de Economía y Finanzas."
+  },
+  "2588133-5": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Supremo N° 331-2026-EF autoriza una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 hasta por S/ 4 459 502,00 (CUATRO MILLONES CUATROCIENTOS CINCUENTA Y NUEVE MIL QUINIENTOS DOS Y 00/100 SOLES), con fuente Recursos Ordinarios, del Ministerio de Educación a favor de la Universidad Nacional de Juliaca. Los fondos financian la continuidad de la ejecución del proyecto de inversión con CUI N° 2568244 de mejoramiento y ampliación del servicio de formación de pregrado en la Sede Ayabacas, en el Distrito de San Miguel, Provincia de San Román, Departamento de Puno. Los recursos no pueden destinarse a fines distintos."
+  },
+  "2588133-6": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El DS 332-2026-EF autoriza una Transferencia de Partidas 2026 por S/ 10 934 337,00 (Recursos Ordinarios) del presupuesto institucional del Gobierno Regional de Ayacucho a la Reserva de Contingencia del MEF, y luego desde esa Reserva a favor del mismo Gobierno Regional para la continuidad de los proyectos de inversión con CUI 2194679 (S/ 3 000 000,00) y CUI 2194680 (S/ 7 934 337,00), ambos de infraestructura de salud."
+  },
+  "2588133-7": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El DS 333-2026-EF aprueba el monto de la Bonificación Especial por prestar servicio de apoyo administrativo en política exterior en el Perú para el personal del régimen del DL 276 del Ministerio de Relaciones Exteriores que presta servicios en el Perú: S/ 7 717,72 para Funcionario y Profesional, S/ 6 873,74 para Técnico y S/ 6 029,76 para Auxiliar, según nivel. Se financia con el presupuesto institucional del MRE y es incompatible con la bonificación del DS 331-2025-EF."
+  },
+  "2588140-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución N° 037-2026-OS/GRT de Osinergmin fija la Banda de Precios del Petróleo Industrial 6 utilizado en generación eléctrica en sistemas aislados, con límite superior de 8,28 y límite inferior de 8,18 soles por galón, vigente del 1 de enero al 25 de febrero de 2027, y su Margen Comercial. También fija las Bandas del Diésel B5 de uso vehicular, con límites de 13,78 y 13,68 soles por galón, vigentes del 1 al 28 de enero de 2027, y sus Márgenes Comerciales, cuyos valores están en Informes que no se reproducen en el texto."
+  },
+  "2588165-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Directoral N° 0055-2026-EF/54.01 modifica la Directiva N° 0009-2025-EF/54.01 sobre adquisición de predios y disposición final de bienes inmuebles, reemplazando su Cuarta Disposición Complementaria Final sobre autorización de uso temporal de áreas de bienes inmuebles. Se autoriza a otra entidad pública por hasta 30 días calendario, a entidades públicas o privadas para máquinas expendedoras por hasta 3 años prorrogables, y a un Estado cooperante por hasta 6 años prorrogables."
+  },
+  "2588183-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Delega facultades y atribuciones en el Viceministro de Gobernanza Territorial, el Secretario General, el Secretario de Comunicación Social, el Secretario Administrativo, y los jefes de las oficinas generales de Administración, de Abastecimiento, de Planeamiento y Presupuesto y de Recursos Humanos de la PCM, para el Año Fiscal 2027. Comprende materias de descentralización, administrativa, presupuestal, de inversión pública, de transformación digital, de publicidad estatal, de contrataciones y de personal, con vigencia durante dicho año fiscal."
+  },
+  "2588202-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Resolución de Contraloría N° 674-2026-CG da por terminada la designación de la señora Hilary Lizeth Bernales Flores como Jefa del Órgano de Control Institucional de la Municipalidad Provincial de Coronel Portillo, por razones de necesidad del servicio o interés institucional de la Contraloría. La acción de personal tiene efectividad desde el día siguiente de la publicación en El Peruano, sin perjuicio de la entrega y recepción del cargo."
+  },
+  "2588227-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 577-2026-EF/10 delega para el año 2027 diversas facultades del titular del Ministerio de Economía y Finanzas en Viceministros, el Secretario General, el Jefe de la Oficina General de Administración, el Jefe de la Oficina General de Recursos Humanos, la Procuradora Pública y otros jefes de órganos. Las materias son Fondo de Apoyo Gerencial, contratación pública, bienes muebles, inversión pública, presupuesto, contabilidad, tesorería, recursos humanos y administración."
+  },
+  "2588247-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Secretaría General N° 100-2026-EF/13 aprueba la modificación de las Secciones N° 1 y N° 2 del Manual de Perfiles de Puestos (MPP) del Ministerio de Economía y Finanzas, según su Anexo, y dispone la publicación de la resolución y del Anexo en la sede digital del MEF. El contenido del Anexo no figura en el texto."
+  },
+  "2588274-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza una transferencia financiera de S/ 45 920 691,00 a favor del PNUD para ejecutar el Proyecto PNUD 00087555 - ID 00094512 “Acercando el Estado al Ciudadano”, en el marco de la Adenda al Convenio y del Plan de Trabajo 2027. El egreso se afecta a la Unidad Ejecutora 003 de la PCM, con cargo a la Meta 0051, Fuente de Financiamiento Recursos Ordinarios y Específica de Gasto 2.4.1 2.1 99; los saldos no utilizados deben devolverse al Tesoro Público."
+  },
+  "2588284-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Superintendencia N° D000081-2026-SUTRAN-SP delega para el Año Fiscal 2027 facultades de la Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías (SUTRAN). Al Gerente General se delega aprobar contrataciones no competitivas de los literales b), c) y k) del numeral 55.1 del artículo 55 de la Ley N° 32069; al Jefe de la Oficina de Planeamiento y Presupuesto, la formalización de modificaciones presupuestarias; y al Jefe de la Oficina de Administración, gestiones administrativas ante entidades, sin representación legal general."
+  },
+  "2588288-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Decreto Supremo N° 334-2026-EF autoriza una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 hasta por S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES), con fuente Recursos Ordinarios, del pliego 036 Ministerio de Transportes y Comunicaciones a favor del pliego 203 Autoridad de Transporte Urbano para Lima y Callao (ATU), para financiar parcialmente el pago de la primera armada de indemnizaciones derivadas de acuerdos complementarios del Decreto Legislativo N° 1678. Los recursos no pueden usarse para fines distintos, y los pliegos deben aprobar por resolución la desagregación hasta el 31 de diciembre de 2026."
+  },
+  "2588290-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El DS 168-2026-PCM establece medidas laborales temporales en el sector público ante El Niño, con vigencia del 1 de enero al 31 de marzo de 2027: horario presencial de 07:00 a 15:00 horas en zonas de altas temperaturas (según Anexo), flexibilización de vestimenta, programación de vacaciones en enero, febrero y marzo de 2027, y apagado de equipos no esenciales desde las 15:00 horas. El Anexo con las zonas no está disponible en el texto."
+  },
+  "2588290-2": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El DS 169-2026-PCM declara el Estado de Emergencia por sesenta días calendario en varios distritos de algunas provincias de Amazonas, Áncash, Apurímac, Arequipa, Ayacucho, Cajamarca, Cusco, Huancavelica, Huánuco, Junín, La Libertad, Lambayeque, Lima, Loreto, Moquegua, Pasco, Piura, Puno, San Martín, Tacna, Tumbes y Ucayali, por daños de intensas precipitaciones asociadas al Fenómeno El Niño 2026-2027. Los gobiernos regionales y locales ejecutan acciones de respuesta y rehabilitación, financiadas con sus presupuestos institucionales; el Anexo con la lista completa de distritos está incompleto en el texto."
+  },
+  "2588290-3": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El DS 170-2026-PCM declara el Estado de Emergencia por sesenta días calendario en los establecimientos penitenciarios de alta peligrosidad a nivel nacional, a cargo del INPE, por perturbación del orden interno, con la PNP controlando el orden con apoyo de las Fuerzas Armadas en seguridad externa. El artículo 2 lo limita a Challapalca, Cochamarca, Miguel Castro Castro, Ancón I y Trujillo Varones, y el artículo 3 restringe derechos de tránsito, reunión y seguridad personal en su ámbito."
+  },
+  "2588290-4": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Dispone que la notificación vía casilla electrónica de los actos y actuaciones administrativas emitidas por SERVIR (en procedimientos, servicios en exclusividad, fiscalización, procedimientos sancionadores y actuaciones de sus unidades de organización) es obligatoria, aplicable a SERVIR y a los administrados que participan en sus procedimientos. Regula la asignación gratuita de la casilla, las obligaciones de usuarios y de SERVIR, los plazos de acuse de recibo y la adecuación de procedimientos en trámite, con implementación progresiva mediante directiva."
+  },
+  "2588291-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El DS 335-2026-EF autoriza una Transferencia de Partidas 2026 por S/ 2 874 008,00 (Recursos Ordinarios) del presupuesto institucional del Ministerio de Educación a favor de diversos gobiernos regionales, para complementar el financiamiento de dieciséis intervenciones y acciones pedagógicas hasta diciembre de 2026. Los detalles por pliego se remiten a los Anexos I a V, que no figuran en el texto."
+  },
+  "2588292-1": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Modifica el Reglamento de la Ley N° 30498, aprobado por Decreto Supremo N° 055-2017-EF, para adecuarlo a la Ley N° 32749, que amplía el tratamiento tributario de la donación de bienes y prestación de servicios gratuitos en estados de emergencia por peligro inminente o desastre de origen natural. Modifica el título, el inciso a) del artículo 1, el título del capítulo III y los artículos 4, 8 y 9 del reglamento, dirigido a donantes, prestadores de servicios y entidades perceptoras."
+  },
+  "2588292-2": {
+   "fecha": "2026-12-31",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Aprueba la actualización de las Tablas Aduaneras aplicables a la importación de Maíz, Azúcar y Lácteos incluidos en el Sistema de Franja de Precios, con vigencia del 1 de enero al 31 de diciembre de 2027, según el Anexo que el texto menciona. Dispone que la Tabla de Arroz aprobada por el Decreto Supremo N° 338-2025-EF mantenga su vigencia hasta el 31 de diciembre de 2027, y prorroga la vigencia de los artículos 4 y 6 del Decreto Supremo N° 382-2021-EF hasta esa fecha."
   }
  }
 }
