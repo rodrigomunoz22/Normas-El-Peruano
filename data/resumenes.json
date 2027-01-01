@@ -6,41 +6,11 @@
    "nota": "",
    "resumen": "La Resolución Ministerial N° 000441-2026-MC designa a la señora Ana Isabel Pari Morales en el cargo de Directora de Programa Sectorial IV de la Dirección General de Ciudadanía Intercultural del Ministerio de Cultura. El cargo está calificado como de confianza y estaba vacante. El texto no indica la fecha desde la que rige la designación."
   },
-  "2585027-1": {
-   "fecha": "2026-12-21",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La SBS sustituye los párrafos 52.4 y 52.5 del artículo 52 del Reglamento General de las Cooperativas de Ahorro y Crédito No Autorizadas a Captar Recursos del Público, sobre el reporte de apertura, traslado, conversión o cierre de oficinas y el inventario de oficinas en funcionamiento. Asimismo, modifica los Anexos 2 y 3 de ese Reglamento y los Manuales de Contabilidad de Nivel 1, 2 y 3, incorporando el Anexo 10-A 'Resultados por Oficinas' con periodicidades y plazos de presentación según el nivel de cada Coopac. Entra en vigencia al día siguiente de su publicación."
-  },
-  "2585290-1": {
-   "fecha": "2026-12-21",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Mediante Resolución Ministerial N° 397-2026-TR se designa a la señora LUBY VANESSA TIMOTEO CHACMANA en el cargo de Coordinadora en Procesos de Selección y Contratos de la Oficina de Abastecimiento y Servicios Auxiliares de la Oficina General de Administración del Ministerio de Trabajo y Promoción del Empleo. El cargo se encontraba vacante; la norma no indica fecha desde la que rige la designación."
-  },
   "2585317-1": {
    "fecha": "2026-12-22",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "La Resolución SBS N° 02967-2026 autoriza la difusión en consulta pública, en la sede digital de la SBS (www.sbs.gob.pe), del proyecto de norma que establece los lineamientos para la autorización de emisión en serie de instrumentos financieros. El público puede remitir comentarios y observaciones en un plazo de quince (15) días calendario, contados desde el día siguiente de la publicación de la resolución en El Peruano."
-  },
-  "2585369-1": {
-   "fecha": "2026-12-21",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "La ATU aprueba mediante Resolución de Dirección de Integración de Transporte Urbano y Recaudo las dimensiones del largo y ancho de la identificación externa de las unidades vehiculares del Servicio Público de Transporte Especial en las modalidades de turístico y de trabajadores. Entra en vigencia el 1 de febrero de 2027 y se publica en el Diario Oficial El Peruano y en la sede digital de la ATU."
-  },
-  "2585414-1": {
-   "fecha": "2026-12-21",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Mediante Resolución Suprema N° 047-2026-EM se acepta la renuncia del señor Luis Enrique Santillán Cervantes al puesto de Viceministro de Electricidad del Ministerio de Energía y Minas, designado por Resolución Suprema N° 024-2026-EM. La norma no indica fecha desde la que rige la aceptación."
-  },
-  "2585414-2": {
-   "fecha": "2026-12-21",
-   "modelo": "claude-haiku-5-5",
-   "nota": "",
-   "resumen": "Mediante Resolución Suprema N° 048-2026-EM se designa al señor Osterman Bravo Valdivia en el puesto de Viceministro de Electricidad del Ministerio de Energía y Minas, puesto considerado de confianza. El considerando indica que el puesto se encuentra vacante; la norma no indica fecha desde la que rige la designación."
   },
   "2585466-1": {
    "fecha": "2026-12-22",
@@ -1212,11 +1182,23 @@
    "nota": "",
    "resumen": "Aprueba medidas de austeridad, racionalidad, disciplina en el gasto y de ingreso de personal aplicables en la SBS para el ejercicio 2027, vigentes desde el 1 de enero de 2027. Incluye un incremento de hasta 5% adicional de plazas en el CIAP al cierre de 2027, restricción de publicidad y viajes al exterior solo para casos específicos (máximo dos personas por capacitación, pasajes en categoría económica). Las excepciones las aprueba el Titular, salvo las de viajes (Gerente Central de Administración)."
   },
+  "2588096-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución N° 000182-2026-CD/OSIPTEL aprueba el Mandato de Compartición de Infraestructura eléctrica entre Ucayali Telecomunicaciones S.A.C. (UCATEL) y la Empresa Concesionaria de Electricidad de Ucayali S.A., en el marco de la Ley N° 29904. El mandato está contenido en el Anexo del Informe N° 284-2026-DPRC/OSIPTEL y entra en vigencia al día siguiente de su publicación en El Peruano."
+  },
   "2588122-1": {
    "fecha": "2026-12-31",
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Aprueba la ejecución de la expropiación de un área de 113,500.45 m² (11.3500 ha) del inmueble con código 2501225-MOT-A1R-499, afectado por el proyecto de creación del servicio de protección en riberas del río Motupe en cinco distritos de Lambayeque, y aprueba su valor de tasación de S/ 294,315.70. Ordena consignar ese monto en el Banco de la Nación a favor de los sujetos pasivos, la inscripción del área a favor de la Autoridad Nacional de Infraestructura ante SUNARP y la desocupación en diez días hábiles."
+  },
+  "2588124-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Presidencia Ejecutiva N° 312-2026-ATU/PE designa a la señora TAMARA CUSI ALVA OLORTEGUI como Directora de la Dirección de Integración de Transporte Urbano y Recaudo, con Código AIRHSP N° 003630 de la Autoridad de Transporte Urbano para Lima y Callao - ATU, a partir del 01 de enero de 2027. El puesto figuraba como vacante y es de confianza."
   },
   "2588125-1": {
    "fecha": "2026-12-31",
@@ -1266,6 +1248,12 @@
    "nota": "",
    "resumen": "El DS 333-2026-EF aprueba el monto de la Bonificación Especial por prestar servicio de apoyo administrativo en política exterior en el Perú para el personal del régimen del DL 276 del Ministerio de Relaciones Exteriores que presta servicios en el Perú: S/ 7 717,72 para Funcionario y Profesional, S/ 6 873,74 para Técnico y S/ 6 029,76 para Auxiliar, según nivel. Se financia con el presupuesto institucional del MRE y es incompatible con la bonificación del DS 331-2025-EF."
   },
+  "2588136-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución N° 00256-2026-GSF-OSITRAN aprueba la difusión del Proyecto de Modificación del Reglamento de Acceso a la Infraestructura del Aeropuerto Internacional Jorge Chávez, presentado por Lima Airport Partners S.R.L. - LAP. Dispone su publicación en El Peruano y en las páginas web de OSITRAN y de LAP. Los Usuarios Intermedios tienen quince (15) días hábiles, contados desde el día siguiente de la publicación, para remitir comentarios y observaciones."
+  },
   "2588140-1": {
    "fecha": "2026-12-31",
    "modelo": "claude-haiku-5-5",
@@ -1284,6 +1272,12 @@
    "nota": "",
    "resumen": "Delega facultades y atribuciones en el Viceministro de Gobernanza Territorial, el Secretario General, el Secretario de Comunicación Social, el Secretario Administrativo, y los jefes de las oficinas generales de Administración, de Abastecimiento, de Planeamiento y Presupuesto y de Recursos Humanos de la PCM, para el Año Fiscal 2027. Comprende materias de descentralización, administrativa, presupuestal, de inversión pública, de transformación digital, de publicidad estatal, de contrataciones y de personal, con vigencia durante dicho año fiscal."
   },
+  "2588195-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Presidencia Ejecutiva N° 313-2026-ATU/PE designa al señor JAIME ALFONSO URTECHO MALDONADO como Asesor de Fiscalización y Sanción de la Dirección de Fiscalización y Sanción, con Código AIRHSP N° 004832 de la ATU, a partir del 01 de enero de 2027. El puesto figuraba como vacante y es de confianza."
+  },
   "2588202-1": {
    "fecha": "2026-12-31",
    "modelo": "claude-haiku-5-5",
@@ -1301,6 +1295,18 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "La Resolución de Secretaría General N° 100-2026-EF/13 aprueba la modificación de las Secciones N° 1 y N° 2 del Manual de Perfiles de Puestos (MPP) del Ministerio de Economía y Finanzas, según su Anexo, y dispone la publicación de la resolución y del Anexo en la sede digital del MEF. El contenido del Anexo no figura en el texto."
+  },
+  "2588261-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Presidencia N° 0057-2026-PD-OSITRAN delega para el Año Fiscal 2027 atribuciones de la Presidencia Ejecutiva en el Gerente General (14 atribuciones en contrataciones, recursos humanos, tesorería, contabilidad y presupuesto) y en la Jefa de la Gerencia de Administración (2 atribuciones de contrataciones). Deja sin efecto la Resolución de Presidencia N° 0095-2025-PD-OSITRAN y exige informar trimestralmente a la Presidencia Ejecutiva."
+  },
+  "2588270-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Presidencia Ejecutiva N° 314-2026-ATU/PE designa al señor MARIO ALDO BOLAÑOS CHAVARRI como Ejecutivo de la Subdirección de Sanción de la Dirección de Fiscalización y Sanción, con Código AIRHSP N° 003422 de la ATU, a partir del 01 de enero de 2027. El puesto figuraba como vacante y es de confianza."
   },
   "2588274-1": {
    "fecha": "2026-12-31",
@@ -1361,6 +1367,192 @@
    "modelo": "claude-haiku-5-5",
    "nota": "",
    "resumen": "Aprueba la actualización de las Tablas Aduaneras aplicables a la importación de Maíz, Azúcar y Lácteos incluidos en el Sistema de Franja de Precios, con vigencia del 1 de enero al 31 de diciembre de 2027, según el Anexo que el texto menciona. Dispone que la Tabla de Arroz aprobada por el Decreto Supremo N° 338-2025-EF mantenga su vigencia hasta el 31 de diciembre de 2027, y prorroga la vigencia de los artículos 4 y 6 del Decreto Supremo N° 382-2021-EF hasta esa fecha."
+  },
+  "2588303-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Superintendencia N° 000256-2026-SUNAFIL designa temporalmente a Sergio Ramírez Carranza, contratado bajo el Decreto Legislativo N° 1057, en el puesto de Auxiliar Coactivo de la Unidad de Cobranza y Ejecución Coactiva de la Oficina de Administración de la SUNAFIL. La designación rige del 1 de enero al 30 de junio de 2027, o hasta la incorporación del titular del puesto, lo que ocurra primero, con dedicación exclusiva y sin acumular sus funciones de Especialista Legal."
+  },
+  "2588304-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Superintendencia N° 000257-2026-SUNAFIL designa temporalmente a Natalia Ruth Alcántara Zegarra, contratada bajo el Decreto Legislativo N° 1057, en el puesto de Auxiliar Coactivo de la Unidad de Cobranza y Ejecución Coactiva de la Oficina de Administración de la SUNAFIL. La designación rige del 1 de enero al 30 de junio de 2027, o hasta la incorporación del titular del puesto, lo que ocurra primero, con dedicación exclusiva y sin acumular sus funciones de Analista Legal."
+  },
+  "2588373-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Jefatural N° 000204-2026-ANIN/JEF acepta, con último día de labores el 31-12-2026, las renuncias de Erick Daniel Monzón Castillo, Mayume Ponce Loarte, Shaylee Yuriko Cazorla Abad de Ruiz, Ivan Delgado Mondragon, Gerson Rodríguez Panduro y Ana Paola Durand Velásquez. Desde el 1 de enero de 2027 designa en puestos de la Autoridad Nacional de Infraestructura a Lissette Yesenia Alba Ocas, Ana Paola Durand Velásquez, Ivan Delgado Mondragon, Gerson Rodríguez Panduro y Marco Antonio Ruiz Orrego."
+  },
+  "2588376-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 1121-2026/MINSA designa a la señora SUSAN ANCHAYHUA ARESTEGUI en el cargo de Ejecutiva Adjunta I (CAP - P N° 009), Nivel F-4, del Despacho Ministerial del Ministerio de Salud, cargo clasificado como de confianza y en condición de vacante. Encarga a la Oficina de Transparencia y Anticorrupción de la Secretaría General la publicación de la resolución en la sede digital del Ministerio de Salud."
+  },
+  "2588407-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Acepta la renuncia de Bernardo Juan Pachas Serrano al cargo de confianza de Gerente General de la ONPE, exonerándosele del plazo de ley, con último día de labores el 30 de diciembre de 2026. Designa a Luigino Pilotto Carreño en el mismo cargo, a partir del 31 de diciembre de 2026."
+  },
+  "2588411-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Da por concluida la designación de Héctor Martín Rojas Aliaga como secretario general de la ONPE, con último día de labores el 30 de diciembre de 2026. Designa a José Antonio Chilet Manco en el cargo de confianza de secretario general de la ONPE, a partir del 31 de diciembre de 2026."
+  },
+  "2588415-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Gerencia General D000223-2026-SUTRAN-GG delega para el Año Fiscal 2027, en el marco de la Ley N° 32069 y su Reglamento, funciones de contratación pública al Jefe de la Oficina de Administración (artículo 1, 26 funciones) y al Jefe de la Unidad de Abastecimiento (artículo 2, 7 facultades) de la SUTRAN. Ambos deben informar trimestralmente a la Gerencia General."
+  },
+  "2588416-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Jefatural N° 000197-2026-JN/ONPE da por concluida, con último día el 30 de diciembre de 2026, la designación de Susana Luzmila Vital Reyes como gerente de la Gerencia de Información y Educación Electoral de la ONPE. Designa, a partir del 31 de diciembre de 2026, a Roque David Bejarano Romero en el mismo cargo de confianza. Dispone la notificación a la servidora saliente y la publicación de la resolución."
+  },
+  "2588417-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Gerencia General N° D000110-2026-OECE-GG delega en el Jefe de la Oficina de Administración facultades de la Ley N° 32069 y su Reglamento, como aprobar expedientes de contratación, designar comités, autorizar prestaciones adicionales y suscribir convenios, además de aprobar modificaciones del Cuadro Multianual de Necesidades. Delega en el Jefe de la Oficina de Planeamiento, Presupuesto y Modernización asegurar la implementación de la Norma Técnica N° 001-2022-PCM-SGP. Vigencia Año Fiscal 2027; deja sin efecto el Memorando N° D000441-2026-OECE-GG."
+  },
+  "2588443-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 000617-2026-MIMP designa al señor ORESTES MARTIN VARGAS ORTIZ en el cargo de Director Ejecutivo del Programa Nacional de Servicios Especializados para Personas Adultas Mayores - GRATITUD del Ministerio de la Mujer y Poblaciones Vulnerables, por encontrarse vacante el cargo."
+  },
+  "2588464-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 579-2026-EF/49 designa a Edgar Leonidas Zamalloa Gallegos en el puesto vacante de Asesor de Gabinete de Asesores del Despacho Ministerial del Ministerio de Economía y Finanzas. El texto no indica la fecha desde la que rige la designación."
+  },
+  "2588466-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Gerencia General N° D-000-170-2026-ATU/GG delega facultades en materia de contrataciones públicas, durante el Año Fiscal 2027. Al Jefe de la Oficina de Administración se le delegan las facultades del artículo 1 (como aprobar expedientes de contratación, suscribir contratos y resolverlos) y al Jefe de la Unidad de Abastecimiento las del artículo 2 (contratos de Catálogo Electrónico de Acuerdo Marco y contratos menores). Deben reportar semestralmente a la Gerencia General."
+  },
+  "2588469-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 2056-2026-IN designa al señor CESAR AUGUSTO QUINO CELI en el cargo de Director General de Información para la Seguridad de la Dirección General de Información para la Seguridad del Despacho Viceministerial de Seguridad Pública del Ministerio del Interior, por encontrarse vacante el cargo."
+  },
+  "2588473-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 2057-2026-IN designa al señor JORGE LUIS CASTILLO VARGAS como Director Ejecutivo del Programa Nacional denominado Programa de Reducción de Cultivos Ilegales en el Perú (PRECIP), cargo que se encontraba vacante. Dispone la notificación al designado y la remisión de copias al Despacho Viceministerial de Orden Interno y a la Oficina General de Gestión de Recursos Humanos, y la publicación en la sede digital del Ministerio del Interior."
+  },
+  "2588475-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 2058-2026-IN designa al señor SANTIAGO ROSENDO ABARCA LEON en el cargo de Presidente del Tribunal de Disciplina Policial del Ministerio del Interior, por encontrarse vacante el cargo."
+  },
+  "2588514-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje al exterior, en misión de estudios, del Comandante FAP Juan Pablo Vassallo Vasquez (titular) y del Comandante FAP Guillermo Ricardo Gil Perez (suplente, supeditado a la imposibilidad del titular) a Río de Janeiro, Brasil, para el curso CAICB y el CCEM, del 4 de enero al 3 de diciembre de 2027, con salida el 3 de enero y retorno el 4 de diciembre de 2027. Pasaje de ida US$ 2,295.22; gastos de traslado US$ 12,544.18; total a pagar US$ 83,832.53, con cargo al presupuesto de la Fuerza Aérea del Perú."
+  },
+  "2588519-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Autoriza el viaje al exterior, en misión de estudios, del Teniente Primero Christian Ricardo Rivas Osorio al curso de Operaciones Anfibias Expedicionarias en Cartagena, Murcia, Reino de España, del 11 de enero al 18 de marzo de 2027, con salida el 9 de enero y retorno el 19 de marzo de 2027. Pasajes aéreos US$ 3,866.00; compensación extraordinaria total € 9,507.40, con cargo al presupuesto de la Marina de Guerra del Perú."
+  },
+  "2588533-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Jefatural N° 000060-2026-OEDI/JEF delega en el Jefe de la Oficina de Planeamiento, Presupuesto y Modernización del OEDI, durante el Año Fiscal 2027, la facultad de aprobar mediante resolución la formalización de las modificaciones presupuestarias en el nivel funcional programático dentro de la Unidad Ejecutora 1760 del Pliego 031. La delegación no exime del cumplimiento de los requisitos legales, y la oficina debe informar a la Jefatura dentro de los quince primeros días hábiles posteriores al cierre de cada semestre."
+  },
+  "2588547-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Jefatural N° 000206-2026-ANIN/JEF aprueba la ejecución de la expropiación del área afectada de 226.23 m2 del predio con código 2500094-ZAÑA-C01PQ06PRR-186, para el proyecto de protección contra inundaciones del río Zaña, y fija un valor de tasación de S/ 950.17. Ordena consignar ese monto en el Banco de la Nación, inscribir el área a favor de la ANIN en SUNARP y requerir la desocupación en diez días hábiles. El anexo no está disponible en el texto."
+  },
+  "2588592-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Acepta la renuncia de Saul Bermejo Paredes al cargo de Presidente de la Comisión Organizadora de la Universidad Nacional Tecnológica Intercultural de Pomata. Encarga a Elmer Benito Rivera Mansilla, Vicepresidente Académico, la Presidencia de dicha comisión, en adición a sus funciones y hasta que se designe al titular, y dispone remitir copia del Informe de Transferencia de Gestión en 30 días."
+  },
+  "2588593-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Acepta la renuncia de Miguel Aristides Adrianzen Huancas al cargo de Vicepresidente Académico de la Comisión Organizadora de la Universidad Nacional de Huancabamba. Encarga a Julio Enrique Lopez Castillo, Presidente de la comisión, la Vicepresidencia Académica, en adición a sus funciones y hasta que se designe al titular, y dispone remitir copia del Informe de Entrega de Cargo en 30 días."
+  },
+  "2588594-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Viceministerial N° 203-2026-MINEDU acepta la renuncia de JAIME ANTONIO MARTINEZ HERNANDEZ al cargo de Vicepresidente Académico de la Comisión Organizadora de la Universidad Nacional Científica y Tecnológica del Ejército Peruano. Encarga a NESTOR ADOLFO MAMANI MACEDO, Presidente de dicha Comisión, el cargo de Vicepresidente Académico, en adición a sus funciones, en tanto se designe al titular. Dispone que el Presidente remita a la DICOPRO del MINEDU copia del Informe de Entrega de Cargo en un plazo máximo de treinta días calendario."
+  },
+  "2588605-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "Mediante Resolución Ministerial N° 754-2026-MTC/01, del 31 de diciembre de 2026, el Ministerio de Transportes y Comunicaciones designa a la señora IRENE SUAREZ QUIROZ en el cargo de Asesor II de la Secretaría General del Ministerio, por encontrarse vacante dicho cargo. La norma está firmada por el ministro José Angello Tangherlini Casal."
+  },
+  "2588611-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución de Presidencia Ejecutiva N° 316-2026-ATU/PE delega en el Gerente General, en el Jefe de la Oficina de Administración, en el Jefe de la Unidad de Abastecimiento, en el Jefe de la Oficina de Gestión de Recursos Humanos, en el Jefe de la Oficina de Planeamiento y Presupuesto y en directores de la ATU funciones del Titular de la Entidad durante el Año Fiscal 2027. Incluye designar cuentas bancarias, aprobar directivas, suscribir convenios, resolver contrataciones, autorizar acciones de personal y aprobar modificaciones presupuestarias."
+  },
+  "2588647-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "La Resolución Ministerial N° 866-2026-RE da término, al 31 de diciembre de 2026, a la designación de Isaac Marciano Espinoza de la Cruz en el cargo de confianza de Asesor de la Oficina General de Administración del Ministerio de Relaciones Exteriores. La norma indica como motivo que el servidor alcanzó los setenta años de edad, causal de extinción del Contrato Administrativo de Servicios aplicable a cargos de confianza, y agradece los servicios prestados."
+  },
+  "2588650-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El Decreto Supremo N° 172-2026-PCM declara por 60 días calendario el Estado de Emergencia en varios distritos de algunas provincias de varios departamentos y de la Provincia Constitucional del Callao, por peligro inminente ante intensas precipitaciones pluviales asociadas al Fenómeno El Niño 2026-2027. Los gobiernos regionales y locales ejecutan las medidas de excepción con coordinación del INDECI, financiadas con el presupuesto institucional de los pliegos involucrados, sin recursos adicionales del Tesoro Público."
+  },
+  "2588651-1": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El Decreto Supremo N° 338-2026-EF modifica el Nuevo Apéndice III del TUO de la Ley del IGV e ISC. Dispone que, hasta el 30 de abril de 2027, se reduce en 50% el Impuesto Selectivo al Consumo aplicable a las gasolinas para motores de distintos rangos de octanaje y a determinados gasoils y mezclas de diésel con biodiésel indicados por partida arancelaria. Entra en vigencia el primer día calendario del mes siguiente a su publicación."
+  },
+  "2588651-2": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El Decreto Supremo N° 339-2026-EF aprueba un incremento mensual de remuneración de S/125,00 para servidores, directivos y funcionarios del régimen del Decreto Legislativo N° 728 de entidades que no implementaron nuevas escalas entre el 1 de enero de 2023 y el 30 de noviembre de 2026, y de S/60,00 para las que sí lo hicieron. Con un tope de ingreso mensual de S/ 15 600,00, consolida incrementos anteriores en escalas de ingresos, rige desde el 1 de enero de 2027, y el texto recibido no incluye el contenido del anexo de escalas."
+  },
+  "2588651-3": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El Decreto Supremo N° 340-2026-EF modifica el Nuevo Apéndice IV del TUO de la Ley del IGV e ISC. Excluye la partida 2203.00.00.00 del Literal B e incluye esa partida en la tabla del Literal D, con tasas del Impuesto Selectivo al Consumo según grado alcohólico de los líquidos alcohólicos. Además, excluye del ISC a ciertas terapias florales de las subpartidas 2208.90.90.00 y 2202.99.00.00. Entra en vigencia el primer día calendario del mes siguiente a su publicación."
+  },
+  "2588651-4": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El Decreto Supremo N° 341-2026-EF aprueba el Reglamento para la aplicación de la Primera Disposición Complementaria Final de la Ley N° 31980, sobre el Centro Histórico de Lima. Establece la asignación del 3% del IGV generado en el Cercado de Lima a la Municipalidad Metropolitana de Lima y del 3% del IGV generado en el distrito del Rímac a la Municipalidad Distrital del Rímac, destinados a proyectos de inversión pública e IOARR del Plan Maestro, con hasta 20% para vivienda de interés social. Deroga el Decreto Supremo N° 226-2024-EF."
+  },
+  "2588651-5": {
+   "fecha": "2027-01-01",
+   "modelo": "claude-haiku-5-5",
+   "nota": "",
+   "resumen": "El Decreto Supremo N° 342-2026-EF aprueba la Línea de Crédito Condicional para Proyectos de Inversión “Transición Energética Justa en la Amazonía Peruana” con el BID, hasta por US$ 200 000 000,00, y una operación de endeudamiento externo hasta por US$ 70 000 000,00 para financiar parcialmente el Programa de Electrificación Rural Sostenible y Productivo en la Amazonía Peruana, a cargo del Ministerio de Energía y Minas mediante el Viceministerio de Electricidad. La amortización se pagará en cuotas semestrales desde el 15 de mayo de 2032 hasta el 15 de noviembre de 2042."
   }
  }
 }
